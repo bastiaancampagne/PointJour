@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:02:58.243478+00:00",
+  "generated_at": "2026-11-28T22:55:39.785212+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,7 +8,7 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-11-28T15:24:08+00:00",
+      "publishedAt": "2026-11-28T18:24:06+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
@@ -10231,19 +10231,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "BMW Série 3 G50 (2026). La génération thermique refuse de disparaître",
-      "url": "https://www.largus.fr/actualite-automobile/bmw-serie-3-g50-2026-la-generation-thermique-refuse-de-disparaitre-40008408.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Alors que la BMW i3 inaugure la Série 3 électrique, la marque bavaroise ne renonce pas au thermique. La preuve avec cette nouvelle génération (G50) reposant sur une architecture conventionnelle tout en adoptant le visage et l’habitacle de la Neue Klasse. Nous avons pu la découvrir en avant-première.",
-      "publishedAt": "2026-09-29T22:01:00+00:00",
-      "discoveredAt": "2026-09-29T22:37:30.764482+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "fonctionnalités DSN à votre espace connecté",
       "url": "https://www.net-entreprises.fr/decouvrez-votre-nouvel-espace-connecte-net-entreprises/",
@@ -12505,11 +12492,6 @@
     {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
