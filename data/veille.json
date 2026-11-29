@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-11-29T03:53:09.334278+00:00",
+  "generated_at": "2026-11-29T13:39:58.220239+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-11-29T12:24:12+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "“On va faire comme un rôti” : Philippe Etchebest livre sa recette pour réinterpréter la fameuse dinde aux marrons de Noël",
+      "url": "https://www.750g.com/on-va-faire-comme-un-roti-philippe-etchebest-livre-sa-recette-pour-reinterpreter-la-fameuse-dinde-aux-marrons-de-noel-a44934.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Fan de la dinde aux marrons quand arrive le repas de Noël ? Philippe Etchebest a revisité cette recette emblématique en la transformant en rôti. Vous allez adorer !",
+      "publishedAt": "2026-11-29T05:30:00+00:00",
+      "discoveredAt": "2026-11-29T13:39:36.051570+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Actualité - L’impact environnemental des Ford Puma Gen-E, BYD Dolphin G DM-i, Audi Q3 e-hybrid et Toyota C-HR 2.0 Hybride Rechargeable",
@@ -10,20 +35,6 @@
       "summary": "Difficile pour les automobilistes d’évaluer l’efficacité énergétique et l’autonomie réelle d’une voiture avant son achat. L’organisme Green NCAP répond à ce besoin en mesurant la consommation d’énergie, la vitesse de recharge, les performances et l’impact environnemental des véhicules sur leur durée de vie totale. La nouvelle fournée des tests de Green NCAP concerne les Ford Puma Gen-E BYD Dolphin G DM-i, Audi Q3 e-hybrid et Toyota C-HR 2.0 Hybride Rechargeable.",
       "publishedAt": "2026-11-29T02:00:00+00:00",
       "discoveredAt": "2026-11-29T03:52:21.947305+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-11-28T18:24:06+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
@@ -293,6 +304,17 @@
       "topics": [
         "Ruptures"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-11-26T17:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -1210,17 +1232,6 @@
       "topics": [
         "Four"
       ]
-    },
-    {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-11-19T16:30:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
-      "topics": []
     },
     {
       "theme": "Paie",
@@ -10181,19 +10192,6 @@
       "publishedAt": "2026-09-30T12:00:04.730000+00:00",
       "discoveredAt": "2026-10-02T13:42:15.945877+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Billet de la présidente - Jeux vidéo - Les joueurs ne sont pas des consommateurs de seconde zone !",
-      "url": "https://www.quechoisir.org/billet-de-la-presidente-jeux-video-les-joueurs-ne-sont-pas-des-consommateurs-de-seconde-zone-n178590/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "En 2024, avec nos homologues européens, nous avons alerté les autorités sur les pratiques de sept grands éditeurs de jeux vidéo. Notre cible était alors les monnaies virtuelles payantes, ces « Robux », « V-bucks » ou « Minecoins » qui brouillent la perception du prix réel des contenus virtuels achetés dans les jeux (armes, costumes, accessoires, etc.). L’annonce d’aujourd’hui par le réseau européen des autorités de protection des consommateurs (CPC), dont fait partie la DGCCRF, d’une action coordonnée à l’encontre d’une dizaine d’éditeurs constitue une avancée majeure. Elle montre que les autorités prennent enfin la mesure des problèmes auxquels sont confrontés les joueurs en France et en Europe.",
-      "publishedAt": "2026-09-30T11:30:00+00:00",
-      "discoveredAt": "2026-09-30T12:48:29.763424+00:00",
-      "topics": [
-        "Achat"
-      ]
     },
     {
       "theme": "Paie",
