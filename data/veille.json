@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:54:51.051266+00:00",
+  "generated_at": "2026-11-30T03:37:44.555397+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -9945,17 +9945,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Actualité - Le nouveau vaccin à ARNm contre la grippe sera-t-il plus efficace ?",
-      "url": "https://www.quechoisir.org/actualite-le-nouveau-vaccin-a-arnm-contre-la-grippe-sera-t-il-plus-efficace-n178598/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Un vaccin contre la grippe utilisant la technologie à ARN messager vient d’être autorisé aux États-Unis. Plus rapide à produire, il pourrait mieux s’adapter aux souches en circulation et donc être potentiellement plus efficace. Mais les données disponibles permettent-elles vraiment de conclure à sa supériorité ? Et que peut-on en attendre en France ?",
-      "publishedAt": "2026-10-01T01:00:00+00:00",
-      "discoveredAt": "2026-10-01T01:37:55.185027+00:00",
-      "topics": []
-    },
-    {
       "theme": "Cuisine",
       "title": "Voir les autres ingrédients du mois",
       "url": "https://www.750g.com/ingredients/octobre.htm",
@@ -12493,6 +12482,11 @@
     {
       "theme": "Auto",
       "source": "ADEME",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
