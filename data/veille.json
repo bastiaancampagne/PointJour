@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-11-30T03:37:44.555397+00:00",
+  "generated_at": "2026-11-30T15:54:08.100505+00:00",
   "items": [
+    {
+      "theme": "Cuisine",
+      "title": "Pancakes : la recette facile, rapide et moelleuse",
+      "url": "https://www.750g.com/pancakes-r12530.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez la recette de Pancakes : la recette facile, rapide et moelleuse à faire en 15 minutes. Dans un saladier, mettre la farine, le sucre, le sucre vanillé, le sel et la levure et faire un puits. Séparez les blancs des jaunes et monter les blancs en neige. Ajouter 15 cl de lait très progressivement sur les ingrédients secs. Fouetter. Ajouter le",
+      "publishedAt": null,
+      "discoveredAt": "2026-11-30T15:53:40.468857+00:00",
+      "topics": [
+        "Rapide"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,11 +21,286 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-11-29T18:23:55+00:00",
+      "publishedAt": "2026-11-30T15:24:05+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Prix Aion UT et V (2026). Gamme et autonomie de la compacte et du SUV électriques",
+      "url": "https://www.largus.fr/actualite-automobile/prix-aion-ut-et-v-2026-gamme-et-autonomie-de-la-compacte-et-du-suv-electriques-40019361.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Premiers modèles du groupe chinois GAC en France, les Aion UT et V sont disponibles à la commande. La compacte débute à 26 990 €, le SUV à 35 990 €. Tous deux profitent d’un équipement de série pléthorique mais offrent des performances électriques en deçà des références.",
+      "publishedAt": "2026-11-30T13:27:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:19.010717+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Volkswagen ID.Up (2027). Le nom de la future citadine électrique à moins de 20 000 € se précise",
+      "url": "https://www.largus.fr/actualite-automobile/volkswagen-id-up-2027-le-nom-de-la-future-citadine-electrique-a-moins-de-20-000-e-se-precise-40019311.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Volkswagen a déposé le nom ID. Up auprès de l’Office de l’Union européenne pour la propriété intellectuelle. Ce choix s’inscrit dans la dynamique des récents modèles employant des noms connus (ID. Polo, ID. Cross, ID. Tiguan) et annonce le retour en 2027 de la petite citadine en version électrique.",
+      "publishedAt": "2026-11-30T11:32:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:19.010945+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Clause de non démarchage de clientèle ou clause de non-concurrence ?",
+      "url": "https://www.legisocial.fr/jurisprudences-sociales/1709-clause-demarchage-clientele-clause-concurrence.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La clause qui interdit au salarié de démarcher la clientèle auprès de laquelle il intervenait lorsqu’il était au service de son ancien employeur est une clause de non-concurrence.",
+      "publishedAt": "2026-11-30T11:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.460337+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "30 novembre 10h40 Licenciement d’un lanceur d’alerte : à quelle date se placer pour déterminer si la loi « Waserman » s’applique ? Social Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/licenciement-d-un-lanceur-d-alerte-a-quelle-date-se-placer-pour-determiner-si-la-loi-waserman-s-applique",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La loi du 21 mars 2022, dite loi « Waserman », s'applique au salarié lanceur d’alerte licencié postérieurement à son entrée en",
+      "publishedAt": "2026-11-30T09:40:53+00:00",
+      "discoveredAt": "2026-11-30T15:53:08.173616+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "30 novembre 10h12 Le plafond mensuel de la sécurité sociale est officiellement porté à 4 075 € pour 2027 Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/le-plafond-mensuel-de-la-securite-sociale-est-officiellement-porte-a-4-075-pour-2027",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le plafond de la sécurité sociale pour 2027 vient d'être officiellement fixé par un arrêté publié au Journal officiel du 28 novembre",
+      "publishedAt": "2026-11-30T09:12:09+00:00",
+      "discoveredAt": "2026-11-30T15:53:10.930791+00:00",
+      "topics": [
+        "PMSS"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Conventions collectives : les grilles de salaires au 1er décembre 2026",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/conventions-collectives-les-dernieres-grilles-des-salaires",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-11-30T09:06:00+00:00",
+      "discoveredAt": "2026-09-28T08:40:09.840577+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Essai Kia Seltos hybride (2026) : un nouveau SUV compact chez Kia, pour quoi faire ?",
+      "url": "https://www.largus.fr/actualite-automobile/essai-kia-seltos-hybride-2026-un-nouveau-suv-compact-chez-kia-pour-quoi-faire-40019064.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Si la première génération du Kia Seltos n’avait pas franchi les frontières de l’Europe, cette nouvelle itération 2026 du SUV coréen arrive en France avec une motorisation hybride. Pour se faire un nom, le troisième SUV compact de Kia mise sur son habitabilité, sa sobriété et sa polyvalence.",
+      "publishedAt": "2026-11-30T09:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:19.011131+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Plafond de la Sécurité sociale 2027",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/plafond-de-la-securite-sociale-2026",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:13.977965+00:00",
+      "topics": [
+        "PMSS"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Tous en cuisine : Cyril Lignac dévoile 5 jours de recettes festives pour préparer son menu de fêtes",
+      "url": "https://www.750g.com/tous-en-cuisine-cyril-lignac-devoile-5-jours-de-recettes-festives-pour-preparer-son-menu-de-fetes-a44958.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "À l'approche des fêtes, Cyril Lignac reprend les fourneaux dans Tous en cuisine avec cinq jours de recettes festives. Pour ne rien oublier au moment de faire les courses et préparer de bons repas de Noël, découvrez la liste des ingrédients à prévoir1",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:38.567360+00:00",
+      "topics": [
+        "Four"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "13e mois : impact de l’arrêt maladie",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/13e-mois-impact-de-l-arret-maladie",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-11-30T07:23:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:13.978063+00:00",
+      "topics": [
+        "IJSS"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Un plaisir de Noël : faire son panettone maison, c'est possible avec notre recette facile pas à pas !",
+      "url": "https://www.750g.com/un-plaisir-de-noel-faire-son-panettone-maison-c-est-possible-avec-notre-recette-facile-pas-a-pas-a44935.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Envie de concocter un dessert 100% italien pour les fêtes ? Voici notre recette préférée de panettone, la plus plébiscitée par les lecteurs de 750g. À vos tabliers !",
+      "publishedAt": "2026-11-30T05:30:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:38.775893+00:00",
+      "topics": [
+        "Desserts"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Activité partielle 2027 : indemnité maximale de 33,78 €",
+      "url": "https://www.legisocial.fr/reperes-sociaux/activite-partielle-2027-indemnite-maximale-3378.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "33,78 € par heure chômée : tel est le plafond de l’indemnité d’activité partielle de droit commun calculé avec un SMIC horaire de 12,51 €. Le salarié perçoit 60 % de sa rémunération brute de référence et l’employeur reçoit une allocation de 36 %. En APLD, ces taux sont respectivement de 70 % et 60 %. Les planchers des allocations versées aux employeurs sont de 8,57 € en droit commun et de 9,52 € en APLD.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.460544+00:00",
+      "topics": [
+        "SMIC"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Le versement mobilité (VM)",
+      "url": "https://www.legisocial.fr/paie/cotisations-sociales/versement-mobilite.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Qu'est-ce que le versement mobilité et quelles entreprises doivent le payer ? Comment trouver le bon taux selon la commune de l'établissement ? Retrouvez dans cette fiche les conditions d'assujettissement, le lissage du seuil de 11 salariés et le nouveau versement mobilité régional et rural (VMRR).",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.460713+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Cotisations Agirc-Arrco : un nouveau service en ligne pour les entreprises",
+      "url": "https://www.legisocial.fr/actualites-sociales/8267-cotisations-agirc-arrco-nouveau-service-ligne-entreprises.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L’Agirc-Arrco propose aux entreprises « Cotisations », un service gratuit pour consulter en temps réel leur solde de cotisations de retraite complémentaire, suivre les opérations de leur compte et accéder au paiement en ligne.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.460890+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Période d’essai : quelles sont les limites du pouvoir de rupture de l’employeur ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/8231-periode-quelles-sont-limites-pouvoir-rupture-employeur.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La période d’essai constitue une phase particulière de la relation de travail permettant à l’employeur d’évaluer les compétences professionnelles du salarié et à ce dernier de vérifier que les fonctions occupées lui conviennent. Si elle offre une certaine souplesse aux parties, son régime juridique est strictement encadré par le Code du travail et la jurisprudence.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.461103+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Calendrier DSN 2027 : dates limites de dépôt du 5 et du 15",
+      "url": "https://www.legisocial.fr/reperes-sociaux/calendrier-dsn-2027-dates-limites-depot-5-15.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, la DSN doit être déposée chaque mois, en principe le 5 ou le 15 du mois suivant la période d’emploi. Retrouvez les dates limites de janvier à décembre selon l’effectif et la date de paie. Plusieurs échéances sont reportées en raison d’un week-end ou d’un jour férié : celle du 15 mai est notamment fixée au mardi 18 mai 2027.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.461292+00:00",
+      "topics": [
+        "DSN"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Réductions de cotisations selon l’effectif en 2027 : seuils de 11, 20 et 50 salariés",
+      "url": "https://www.legisocial.fr/reperes-sociaux/reductions-cotisations-effectif-2027-seuils-11-20-50-salaries.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "11, 20 et 50 salariés : ces seuils modifient plusieurs règles de cotisations en 2027. Le montant de la déduction patronale sur les heures supplémentaires dépend notamment du seuil de 20 salariés, tandis que le coefficient maximal de la RGDU varie à partir de 50 salariés. Retrouvez également les taux de FNAL et de formation professionnelle, le versement mobilité et les coefficients de la contribution liée à l’obligation d’emploi.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.461599+00:00",
+      "topics": [
+        "RGDU",
+        "Cotisations",
+        "Heures supplémentaires"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Le licenciement pour faute : une sanction disciplinaire strictement encadrée par les juges",
+      "url": "https://www.legisocial.fr/actualites-sociales/8243-licenciement-faute-sanction-disciplinaire-strictement-encadree-juges.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le licenciement disciplinaire repose sur l’existence d’un comportement fautif imputable au salarié. Selon la gravité des faits, l’employeur peut invoquer une faute simple, une faute grave ou, plus rarement, une faute lourde lorsqu’une intention de nuire est caractérisée.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.461777+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Seuils d’effectif des entreprises en 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/seuils-effectif-entreprises-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "11, 20, 50, 150 et 250 salariés : ces seuils déterminent plusieurs obligations des entreprises en 2027. Ils interviennent notamment dans la transmission de l’attestation employeur, la tarification des accidents du travail, l’emploi des travailleurs handicapés et la contribution supplémentaire à l’apprentissage. Leur application dépend aussi de la méthode de calcul de l’effectif et, selon l’obligation, de la durée pendant laquelle le seuil est atteint.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.461983+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Décompte des effectifs 2027 : moyenne des effectifs mensuels",
+      "url": "https://www.legisocial.fr/reperes-sociaux/decompte-effectifs-2027-moyenne-effectifs-mensuels.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, l’effectif Sécurité sociale est calculé à partir de la moyenne des effectifs mensuels de 2026, tous établissements confondus. Les mois sans salarié sont écartés du calcul. Les salariés à temps partiel et ceux employés une partie du mois sont comptés au prorata, tandis que certains contrats sont exclus. Retrouvez la formule, un exemple chiffré et les règles particulières applicables à la tarification AT/MP.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:04.462182+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Comparatif - Smartphones",
+      "url": "https://www.quechoisir.org/comparatif-smartphone-n431/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Avec un système d’exploitation (OS) sous Android ou Apple iOS, un écran tactile gigantesque ou plus petit, un appareil photo de qualité ou médiocre, une autonomie limitée ou impressionnante, les smartphones sont devenus des appareils multifonctions indispensables pour de nombreux utilisateurs.",
+      "publishedAt": "2026-11-30T04:00:00+00:00",
+      "discoveredAt": "2026-10-08T07:36:18.923607+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Guide d'achat - Comment choisir sa machine à café automatique avec broyeur à grains",
+      "url": "https://www.quechoisir.org/guide-d-achat-cafetiere-a-expresso-avec-broyeur-a-grains-n2473/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Les machines à expressos avec broyeur intégré séduisent pour le café fraîchement moulu, la liberté de choisir ses grains et la réduction des déchets liés aux capsules. Si elles ont longtemps été très coûteuses, elles sont désormais proposées à partir de quelques centaines d’euros. Les modèles les mieux équipés multiplient les recettes et les fonctions de confort, sans garantir pour autant un meilleur expresso. Le coût par tasse dépend notamment du café choisi et de la quantité utilisée. Nos conseils pour bien choisir.",
+      "publishedAt": "2026-11-30T03:00:00+00:00",
+      "discoveredAt": "2026-11-30T15:53:20.245395+00:00",
+      "topics": [
+        "Achat"
       ]
     },
     {
@@ -53,11 +341,11 @@
     },
     {
       "theme": "Auto",
-      "title": "Enchères Aguttes 2026. Les belles mécaniques de la vente d’automne",
+      "title": "Enchères Aguttes 2026. Les résultats de la vente d’automne",
       "url": "https://www.largus.fr/actualite-automobile/encheres-aguttes-2026-les-belles-mecaniques-de-la-vente-dautomne-40019257.html",
       "source": "L’Argus",
       "sourceKind": "PRESSE AUTO",
-      "summary": "Plus de 80 modèles seront proposés à l’occasion de la traditionnelle vente d’automne organisée par Aguttes, le 29 novembre à Paris. Au menu, des sportives, des GT, des youngtimers et des modèles d’avant-guerre. Tour d’horizon des lots à ne pas manquer.",
+      "summary": "Plus de 80 modèles étaient proposés à l’occasion de la traditionnelle vente d’automne organisée par Aguttes, le 29 novembre dernier à Paris. Au menu, des sportives, des GT, des youngtimers et des modèles d’avant-guerre. Voici les résultats de cette vente.",
       "publishedAt": "2026-11-28T06:29:00+00:00",
       "discoveredAt": "2026-11-28T08:10:59.367754+00:00",
       "topics": [
@@ -3355,17 +3643,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Comparatif - Smartphones",
-      "url": "https://www.quechoisir.org/comparatif-smartphone-n431/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Avec un système d’exploitation (OS) sous Android ou Apple iOS, un écran tactile gigantesque ou plus petit, un appareil photo de qualité ou médiocre, une autonomie limitée ou impressionnante, les smartphones sont devenus des appareils multifonctions indispensables pour de nombreux utilisateurs.",
-      "publishedAt": "2026-11-09T04:00:00+00:00",
-      "discoveredAt": "2026-10-08T07:36:18.923607+00:00",
-      "topics": []
-    },
-    {
       "theme": "Cuisine",
       "title": "Une boîte de tomates pelées qui traîne ? 5 recettes pas chères et bluffantes pour ce soir",
       "url": "https://www.750g.com/une-boite-de-tomates-pelees-qui-traine-5-recettes-pas-cheres-et-bluffantes-pour-ce-soir-a44846.htm",
@@ -5264,17 +5541,6 @@
       "summary": "Découvrez nos recettes de galettes et de crêpes de la chandeleur sucrées et salées fait maison & nos astuces pour les réussir. Régalez-vous !",
       "publishedAt": null,
       "discoveredAt": "2026-10-28T13:17:39.918122+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Paie",
-      "title": "Conventions collectives : les grilles de salaires au 1er novembre 2026",
-      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/conventions-collectives-les-dernieres-grilles-des-salaires",
-      "source": "Éditions Tissot",
-      "sourceKind": "EXPERT PAIE",
-      "summary": "",
-      "publishedAt": "2026-10-28T12:00:00+00:00",
-      "discoveredAt": "2026-09-28T08:40:09.840577+00:00",
       "topics": []
     },
     {
@@ -9779,32 +10045,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Opel STX Concept (2026). Un break inédit à découvrir au Mondial de Paris",
-      "url": "https://www.largus.fr/actualite-automobile/opel-stx-concept-2026-un-break-inedit-a-decouvrir-au-mondial-de-paris-40010320.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Opel va profiter du prochain Mondial de Paris pour révéler le STX Concept, un modèle de Salon annonciateur d’un futur break dans sa gamme. Avant de le présenter au public, le constructeur allemand entretient le suspense en dévoilant quelques images.",
-      "publishedAt": "2026-10-01T15:21:00+00:00",
-      "discoveredAt": "2026-10-01T15:40:55.508429+00:00",
-      "topics": [
-        "Entretien"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Essai DS N°7 E-Tense : quelle est la vraie autonomie de la DS7 électrique ?",
-      "url": "https://www.largus.fr/actualite-automobile/essai-ds-n7-e-tense-quelle-est-la-vraie-autonomie-de-la-ds7-electrique-40009710.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "La nouvelle DS N°7 Long Range est passée sur notre parcours dédié à l’autonomie des voitures électriques. Avec un portée réelle de plus de 610 km sur la route et 450 km sur l’autoroute, elle affiche une belle performance, toutefois tempérée par la recharge rapide.",
-      "publishedAt": "2026-10-01T14:44:00+00:00",
-      "discoveredAt": "2026-10-01T15:40:55.508547+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "Prime de partage de la valeur (PPV) : le régime de faveur serait maintenu en 2027",
       "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/prime-de-partage-de-la-valeur-ppv-les-regles-dexoneration-changent-le-1er-janvier-2027",
@@ -12482,11 +12722,6 @@
     {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
