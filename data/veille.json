@@ -1,6 +1,79 @@
 {
-  "generated_at": "2026-11-30T15:54:08.100505+00:00",
+  "generated_at": "2026-12-01T07:08:37.523302+00:00",
   "items": [
+    {
+      "theme": "Cuisine",
+      "title": "Voir les autres ingrédients du mois",
+      "url": "https://www.750g.com/ingredients/decembre.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "A chaque saison ses produits : tous les ingrédients du mois de décembre",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-01T07:08:14.022934+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Faute grave et mise à pied conservatoire : l’employeur n’est pas tenu d’écarter immédiatement le salarié",
+      "url": "https://www.legisocial.fr/actualites-sociales/8248-faute-grave-mise-pied-conservatoire-employeur-n-tenu-ecarter-immediatement-salarie.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La faute grave est traditionnellement définie comme celle qui rend impossible le maintien du salarié dans l’entreprise, même pendant la durée du préavis. Cette définition conduit souvent à associer faute grave et mise à pied conservatoire. Pourtant, contrairement à une idée largement répandue, la mise à pied conservatoire ne constitue pas un passage obligé du licenciement disciplinaire.",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "discoveredAt": "2026-12-01T07:07:38.770526+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "SMIC au 1er décembre 2026 : un décret confirme la hausse de 1,6 %",
+      "url": "https://www.legisocial.fr/actualites-sociales/8270-smic-1er-decembre-2026-decret-confirme-hausse-16.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le décret publié au Journal officiel du 26 novembre confirme la hausse de 1,6 % du SMIC au 1er décembre 2026. Le taux horaire brut atteint 12,51 €, soit 1 897,35 € brut par mois pour 35 heures. Cette revalorisation entraîne plusieurs ajustements dès la paie de décembre.",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "discoveredAt": "2026-12-01T07:07:38.770723+00:00",
+      "topics": [
+        "SMIC"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Représentants du personnel : la Cour de cassation précise la méthode de calcul de la garantie d’évolution de rémunération",
+      "url": "https://www.legisocial.fr/actualites-sociales/8265-representants-personnel-cour-cassation-precise-methode-calcul-garantie-evolution-remuneration.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Représentants du personnel : comment calculer la garantie d’évolution de rémunération ?",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "discoveredAt": "2026-12-01T07:07:38.770896+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-11-30T18:24:02+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Radar sonore. Un premier modèle homologué pour un déploiement national fin 2027",
+      "url": "https://www.largus.fr/actualite-automobile/radar-sonore-un-premier-modele-homologue-pour-un-deploiement-national-fin-2027-40019450.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "En test depuis 2022, un premier radar sonore vient d’obtenir son homologation. Il s’agit du dBFlash développé par le français MicrodB, en collaboration avec Cegelec EDR. Sa mise en place, prévue fin 2027, permettra de sanctionner d’un PV de 135 €, les véhicules émettant plus de 85 dB.",
+      "publishedAt": "2026-11-30T17:19:00+00:00",
+      "discoveredAt": "2026-12-01T07:07:52.975648+00:00",
+      "topics": []
+    },
     {
       "theme": "Cuisine",
       "title": "Pancakes : la recette facile, rapide et moelleuse",
@@ -16,15 +89,14 @@
     },
     {
       "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-11-30T15:24:05+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "title": "Future Nissan GT-R R36 (2029). Premiers détails sur la supercar électrifiée",
+      "url": "https://www.largus.fr/actualite-automobile/future-nissan-gt-r-r36-2029-premiers-details-sur-la-supercar-electrifiee-40019432.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Clin d’œil rétro dans le design, motorisation hybride… De premiers éléments émergent enfin concernant la prochaine génération de Nissan GT-R (R36), attendue de longue date. La supercar japonaise pourrait être lancée à l’horizon 2029.",
+      "publishedAt": "2026-11-30T15:45:00+00:00",
+      "discoveredAt": "2026-12-01T07:07:52.975826+00:00",
       "topics": [
-        "Achat",
         "Carburant"
       ]
     },
@@ -354,11 +426,11 @@
     },
     {
       "theme": "Auto",
-      "title": "Actualité - Fin de la 2G en France - L’appel d’urgence de certaines voitures pourrait cesser de fonctionner le 15 décembre",
+      "title": "Actualité - Fin de la 2G et de la 3G en France - L’appel d’urgence de certaines voitures pourrait cesser de fonctionner",
       "url": "https://www.quechoisir.org/actualite-fin-de-la-2g-en-france-l-appel-d-urgence-de-certaines-voitures-pourrait-cesser-de-fonctionner-le-15-decembre-n179820/",
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
-      "summary": "La fermeture définitive des réseaux 2G, actuellement en cours, devrait entraîner la désactivation prochaine de l’eCall, le dispositif d’appel d’urgence intégré à tous les véhicules neufs vendus dans l’Union européenne depuis 2018. Les propriétaires des voitures concernées sont les premières victimes de cet imbroglio.",
+      "summary": "La fermeture définitive des réseaux 2G et 3G, actuellement en cours, pourrait entraîner, à terme, la désactivation de l’eCall, le dispositif d’appel d’urgence intégré à tous les véhicules neufs vendus dans l’Union européenne depuis 2018. Les propriétaires des voitures concernées sont les premières victimes de cet imbroglio.",
       "publishedAt": "2026-11-28T02:00:00+00:00",
       "discoveredAt": "2026-11-28T08:11:00.167904+00:00",
       "topics": []
@@ -11961,7 +12033,7 @@
     },
     {
       "theme": "Cuisine",
-      "title": "Recettes pratiques & gourmandes",
+      "title": "SOS idées repas",
       "url": "https://www.750g.com/recettes/marques/fleury-michon/",
       "source": "750g",
       "sourceKind": "RECETTES",
