@@ -1,6 +1,166 @@
 {
-  "generated_at": "2026-12-01T07:08:37.523302+00:00",
+  "generated_at": "2026-12-02T04:48:57.108395+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Action Que Choisir Ensemble - Accès aux espèces - Près de 5 500 distributeurs de billets ont disparu en trois ans",
+      "url": "https://www.quechoisir.org/action-que-choisir-ensemble-acces-aux-especes-pres-de-5-500-distributeurs-de-billets-ont-disparu-en-trois-ans-n179844/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Alors que les paiements numériques se généralisent, l’accès aux espèces reste essentiel pour de nombreux consommateurs. Dans une nouvelle étude, Que Choisir Ensemble révèle qu’entre 2022 et 2025, la France métropolitaine a perdu près de 12 % de ses distributeurs automatiques de billets. Face au risque d’exclusion financière d’une partie de la population, l’association appelle les banques et les pouvoirs publics à garantir un accès effectif aux espèces sur l’ensemble du territoire.",
+      "publishedAt": "2026-12-02T03:50:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:05.957275+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Actualité - Le malus écologique augmentera en 2027",
+      "url": "https://www.quechoisir.org/actualite-le-malus-ecologique-augmentera-en-2027-n179848/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Inexorablement, les malus automobiles n’en finissent pas de se durcir et de coûter de plus en plus cher aux automobilistes. À partir du 1er janvier 2027, de nouvelles règles s’appliqueront aussi bien pour le malus écologique que pour le malus au poids.",
+      "publishedAt": "2026-12-02T02:30:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:05.957557+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-01T18:24:02+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "1 décembre 16h39 Frais professionnels : valeurs 2027 des limites d'exonération des allocations forfaitaires Paye Autres sources",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/frais-professionnels-valeurs-2027-des-limites-d-exoneration-des-allocations-forfaitaires",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Nous diffusons les valeurs 2027 des limites d'exonération des allocations forfaitaires pour frais professionnels, calculées par nos soins,",
+      "publishedAt": "2026-12-01T15:39:03+00:00",
+      "discoveredAt": "2026-12-02T04:47:29.654370+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Skoda Octavia (2027). Fin du diesel au prochain restylage pour la berline et le break",
+      "url": "https://www.largus.fr/actualite-automobile/skoda-octavia-2027-fin-du-diesel-au-prochain-restylage-pour-la-berline-et-le-break-40019669.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "La motorisation hybride proposée depuis peu pour la Skoda Octavia est destinée à remplacer le diesel, qui disparaîtra du catalogue de la berline comme du break Combi lors d’un restylage prévu mi-2027. La Volkswagen Golf, cousine technique de l’Octavia, va également perdre son célèbre TDI.",
+      "publishedAt": "2026-12-01T15:04:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:04.877988+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Ford. L’arrêt de la production à Cologne marque la fin des Explorer et Capri en 2028",
+      "url": "https://www.largus.fr/actualite-automobile/ford-larret-de-la-production-a-cologne-marque-la-fin-des-explorer-et-capri-en-2028-40019781.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Ford cessera d’assembler des voitures dans son usine de Cologne, en Allemagne, en juin 2028. Cette décision s’inscrit dans le cadre d’une restructuration stratégique majeure et annonce aussi la fin de carrière des Explorer et Capri électriques, comme la marque nous l’a confirmé.",
+      "publishedAt": "2026-12-01T14:26:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:04.878275+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Nissan Pixo (2026). Prix, gamme et équipements de la citadine électrique japonaise",
+      "url": "https://www.largus.fr/actualite-automobile/nissan-pixo-2026-prix-gamme-et-equipements-de-la-citadine-electrique-japonaise-40019703.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Nissan ouvre les commandes de sa Pixo, la mini-citadine électrique cousine technique des Dacia Spring et Renault Twingo E-Tech. Accessible à partir de 19 990 €, elle se montre plus chère que ses deux homologues moyennant un niveau d’équipement supérieur. Voici ce qui la différencie de ses rivales.",
+      "publishedAt": "2026-12-01T13:02:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:04.878535+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Le Musée national de l’automobile de Mulhouse dévoile son exposition Bugatti - L’ère moderne",
+      "url": "https://www.largus.fr/actualite-automobile/le-musee-national-de-lautomobile-de-mulhouse-devoile-son-exposition-bugatti-lere-moderne-40019635.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Du 28 novembre 2026 au 7 mars 2027, le Musée national de l’automobile de Mulhouse propose aux visiteurs une exposition intitulée Bugatti - L’ère moderne. Celle-ci regroupe une dizaine de véhicules de la marque française, tous issus de la collection de Fritz Burkard, un homme d’affaires suisse.",
+      "publishedAt": "2026-12-01T11:21:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:04.878731+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "1 décembre 12h18 Excédents de cotisations de retraite et de prévoyance 2026 Fiscal Social Paye Autres sources",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/excedents-de-cotisations-de-retraite-et-de-prevoyance-2026",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les contributions de retraite et de prévoyance ne sont exonérées de cotisations sociales et d’impôt sur le revenu que dans certaines",
+      "publishedAt": "2026-12-01T11:18:35+00:00",
+      "discoveredAt": "2026-12-02T04:47:55.915706+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Cyril Lignac accompagne son rôti de bœuf de deux fruits de saison : sa recette originale pour les fêtes",
+      "url": "https://www.750g.com/cyril-lignac-accompagne-son-roti-de-boeuf-de-deux-fruits-de-saison-sa-recette-originale-pour-les-fetes-a44957.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Pour changer de la traditionnelle volaille de Noël, pourquoi ne pas miser sur une belle pièce de bœuf ? Cyril Lignac livre une idée festive qui mise sur une association surprenante et quelques astuces pour sublimer la viande.",
+      "publishedAt": "2026-12-01T10:00:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:29.652681+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Fraude au kilométrage. La France, 5e marché de l’occasion le plus transparent d'Europe selon carVertical",
+      "url": "https://www.largus.fr/actualite-automobile/fraude-au-kilometrage-la-france-5e-marche-de-loccasion-le-plus-transparent-deurope-selon-carvertical-40019420.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Le spécialiste de l’historique automobile en ligne carVertical vient de publier son rapport annuel relatif à la fraude au kilométrage sur le marché de l’occasion. Un état des lieux qui place la France à la cinquième position des marchés les plus transparents d’Europe en 2026. Explications.",
+      "publishedAt": "2026-12-01T09:57:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:04.878925+00:00",
+      "topics": [
+        "Achat"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Recette simple et réconfortante de l'automne : les gnocchis à la sauge de ce Denny Imbroisi",
+      "url": "https://www.750g.com/recette-simple-et-reconfortante-de-l-automne-les-gnocchis-a-la-sauge-de-ce-denny-imbroisi-a44964.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Vous adorez les gnocchis ? Plutôt que de les acheter en magasin, faites-les vous-même ! Cela sera beaucoup plus abordable, et c'est très facile ! Surtout en suivant la recette du chef italien Denny Imbroisi de gnocchis à la sauge et au Grana Padano.1",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:29.693849+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Porsche Boxster 718 EV (2027). Le premier coupé biplace 100 % électrique de la marque en approche",
+      "url": "https://www.largus.fr/actualite-automobile/porsche-boxster-718-ev-2027-le-premier-coupe-biplace-100-electrique-de-la-marque-en-approche-40019452.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Après plusieurs années de développement et de rebondissements, la nouvelle génération de Porsche Boxster touche au but. La marque allemande confirme l’aboutissement du travail sur son coupé, le 718 EV, qui sera présenté au premier trimestre 2027. L’argus aura l’occasion de tester le prototype mi-décembre.",
+      "publishedAt": "2026-12-01T07:42:00+00:00",
+      "discoveredAt": "2026-12-02T04:48:04.879124+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
     {
       "theme": "Cuisine",
       "title": "Voir les autres ingrédients du mois",
@@ -10,6 +170,17 @@
       "summary": "A chaque saison ses produits : tous les ingrédients du mois de décembre",
       "publishedAt": null,
       "discoveredAt": "2026-12-01T07:08:14.022934+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Traiter une demande d’acompte ou d’avance sur salaire",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/traiter-une-demande-d-acompte-d-avance-ou-de-pret-d-un-salarie",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-01T06:00:00+00:00",
+      "discoveredAt": "2026-12-02T04:47:59.302486+00:00",
       "topics": []
     },
     {
@@ -50,17 +221,83 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-11-30T18:24:02+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "theme": "Paie",
+      "title": "Cotisations sociales auto-entrepreneurs 2027 : jusqu’à 25,6 %",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisations-sociales-auto-entrepreneurs-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "25,6 % : c’est le taux retenu pour les prestations BNC hors Cipav dans cette fiche 2027. Les cotisations sociales des auto-entrepreneurs varient selon l’activité : 12,3 % pour la vente, 21,2 % pour les prestations BIC et 23,2 % pour les professions relevant de la Cipav. Retrouvez aussi les seuils du régime micro-entreprise et de TVA, la contribution à la formation, le versement libératoire et les taxes consulaires.",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "discoveredAt": "2026-12-02T04:47:24.126228+00:00",
       "topics": [
-        "Achat",
-        "Carburant"
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Assiettes forfaitaires HCR 2027 : 4 075 € en 3e catégorie",
+      "url": "https://www.legisocial.fr/reperes-sociaux/assiettes-forfaitaires-hcr-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "4 075 € par mois : c’est l’assiette de la 3e catégorie du personnel HCR rémunéré au pourboire, calculée à partir du plafond mensuel de la sécurité sociale fixé pour 2027. La base mensuelle de la 2e catégorie est de 3 056 €. Retrouvez aussi les montants à la journée et à la demi-journée ainsi que la règle applicable aux rémunérations élevées.",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "discoveredAt": "2026-12-02T04:47:24.126699+00:00",
+      "topics": [
+        "PMSS"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Cotisations forfaitaires Urssaf des formateurs occasionnels 2027 : seuil de 2 240 €",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisations-forfaitaires-urssaf-formateurs-occasionnels-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "2 240 € : c’est le seuil de rémunération brute par jour en dessous duquel les cotisations des formateurs occasionnels peuvent être calculées sur une base forfaitaire en 2027. Le plafond journalier de la Sécurité sociale passe à 224 € au 1er janvier. Selon la rémunération versée, l’assiette journalière s’échelonne de 69,44 € à 990,08 €. Au-delà du seuil, les cotisations sont calculées sur le salaire réel.",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "discoveredAt": "2026-12-02T04:47:24.126904+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Cotisations Agirc-Arrco 2027 : 7,87 % et 21,59 %",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisations-agirc-arrco-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "7,87 % sur la tranche 1 et 21,59 % sur la tranche 2 : ce sont les taux de cotisation Agirc-Arrco applicables en 2027 dans le cas général. Le plafond mensuel de la Sécurité sociale passe à 4 075 €, ce qui porte la limite de la tranche 2 à 32 600 € par mois. Retrouvez aussi la répartition des cotisations, la CEG, la CET et la cotisation Apec.",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "discoveredAt": "2026-12-02T04:47:24.127294+00:00",
+      "topics": [
+        "PMSS",
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "CSG et CRDS sur les revenus de remplacement 2027 : taux de 6,20 % et 8,30 %",
+      "url": "https://www.legisocial.fr/reperes-sociaux/csg-crds-revenus-remplacement-2027-taux-620-830.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "6,20 % de CSG et 0,50 % de CRDS s’appliquent aux IJSS et aux indemnités légales d’activité partielle. Pour les pensions de retraite, le taux normal de CSG atteint 8,30 %. Les contributions sont calculées sur 100 % du montant brut des IJSS et des pensions, contre 98,25 % pour l’activité partielle. Certaines pensions peuvent bénéficier d’un taux réduit ou d’une exonération.",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "discoveredAt": "2026-12-02T04:47:24.127500+00:00",
+      "topics": [
+        "IJSS"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Taux de cotisations sociales Urssaf 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/taux-cotisations-sociales-urssaf-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Retrouvez les principales cotisations recouvrées par l’Urssaf, les contributions chômage et AGS, ainsi que les taux de CSG et de CRDS. Le plafond mensuel de la Sécurité sociale, utilisé pour les cotisations plafonnées, est fixé à 4 075 € en 2027.",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "discoveredAt": "2026-12-02T04:47:24.127815+00:00",
+      "topics": [
+        "PMSS",
+        "Cotisations"
       ]
     },
     {
@@ -9519,19 +9756,6 @@
       "publishedAt": "2026-10-02T15:38:12+00:00",
       "discoveredAt": "2026-10-05T09:18:03.108522+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Essai MG IM6 (2026) : le nouveau Porsche Cayenne chinois ?",
-      "url": "https://www.largus.fr/actualite-automobile/essai-mg-im6-2026-le-nouveau-porsche-cayenne-chinois-40007171.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Architecture 800 V, suspension pneumatique, roues arrière directrices, jusqu’à 751 ch en version à deux moteurs : voilà qui pourrait décrire le dernier Porsche Cayenne. Mais nous parlons ici du nouveau SUV de MG, l’IM6, vendu deux fois moins cher… car deux fois moins bien ?",
-      "publishedAt": "2026-10-02T15:09:00+00:00",
-      "discoveredAt": "2026-10-02T15:41:35.664956+00:00",
-      "topics": [
-        "Pneus"
-      ]
     },
     {
       "theme": "Cuisine",
