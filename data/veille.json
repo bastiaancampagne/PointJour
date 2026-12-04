@@ -1,6 +1,196 @@
 {
-  "generated_at": "2026-12-03T05:23:01.736000+00:00",
+  "generated_at": "2026-12-04T06:12:45.918261+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Les virements bancaires seront-ils momentanément bloqués autour de Noël et du Nouvel An ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18700",
+      "source": "Service-Public",
+      "sourceKind": "OFFICIEL",
+      "summary": "Virements bancaires : des pauses à prévoir entre noël et le jour de l’an.",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-04T06:12:21.030219+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Plafond de la sécurité sociale 2027 : 4 075 € par mois et impacts en paie",
+      "url": "https://www.legisocial.fr/actualites-sociales/8273-plafond-securite-sociale-2027-4-075-mois-impacts-paie.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le plafond mensuel de la sécurité sociale est fixé à 4 075 € pour 2027. L’arrêté publié au Journal officiel du 28 novembre confirme également un plafond journalier de 224 €. Ces montants conduisent à actualiser plusieurs paramètres de paie dès janvier.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:14.388137+00:00",
+      "topics": [
+        "PMSS"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Le licenciement pendant un arrêt maladie : entre protection contre la discrimination et nécessité de préserver le fonctionnement de l’entreprise",
+      "url": "https://www.legisocial.fr/actualites-sociales/8252-licenciement-arret-maladie-protection-contre-discrimination-necessite-preserver-fonctionnement-entreprise.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L’état de santé d’un salarié bénéficie d’une protection particulière en droit du travail. En application de l’article L. 1132-1 du Code du travail, aucun salarié ne peut être licencié en raison de son état de santé ou de son handicap. Un licenciement fondé sur la maladie serait en effet discriminatoire et encourrait la nullité.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:14.388297+00:00",
+      "topics": [
+        "IJSS",
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Cadre dirigeant : Le salaire le plus élevé ne suffit pas",
+      "url": "https://www.legisocial.fr/jurisprudences-sociales/1710-cadre-dirigeant-salaire-eleve-ne-suffit.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans un arrêt du 4 novembre 2026, la Cour de cassation rappelle qu’un responsable du personnel ne peut pas être considéré comme cadre dirigeant au seul motif qu’il perçoit le salaire le plus élevé de l’entreprise et organise librement son emploi du temps. Il doit aussi être habilité à prendre des décisions de façon largement autonome. À défaut, l’employeur s’expose notamment à des rappels d’heures supplémentaires.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:14.388430+00:00",
+      "topics": [
+        "Heures supplémentaires"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Prescription disciplinaire : l’employeur ne dispose que de deux mois pour sanctionner une faute",
+      "url": "https://www.legisocial.fr/actualites-sociales/8253-prescription-disciplinaire-employeur-ne-dispose-mois-sanctionner-faute.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le pouvoir disciplinaire de l’employeur n’est pas illimité dans le temps. Afin de garantir la sécurité juridique des relations de travail et d’éviter que des faits anciens puissent être invoqués indéfiniment contre un salarié, le Code du travail soumet l’action disciplinaire à un délai de prescription particulièrement court.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:14.388583+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Essai Dacia Striker (2026) : que vaut le nouveau break hybride de Dacia ?",
+      "url": "https://www.largus.fr/actualite-automobile/essai-dacia-striker-2026-que-vaut-le-nouveau-break-hybride-de-dacia-40019308.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Opération reconquête pour Dacia : avec son nouveau Striker, la marque veut renouer avec le succès mais aussi son ADN. En misant sur le rapport prestations-prix, le confort et le plaisir de conduite, ce modèle inédit entre break et SUV peut-il réussir son pari ? Réponse avec le premier essai de la version hybride.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:22.604118+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-03T18:23:33+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Rappel BMW. Plus de 6 000 véhicules concernés par un problème de pompe à liquide de refroidissement",
+      "url": "https://www.largus.fr/actualite-automobile/rappel-bmw-plus-de-6-000-vehicules-concernes-par-un-probleme-de-pompe-a-liquide-de-refroidissement-40020306.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "BMW rappelle plus de 6 000 véhicules en France en raison d’un défaut d’étanchéité sur le connecteur électrique de la pompe à liquide de refroidissement. Plusieurs modèles produits entre 2011 et 2019 sont concernés. Les propriétaires impactés sont contactés par courrier recommandé.",
+      "publishedAt": "2026-12-03T17:46:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:22.604246+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Permis de conduire. Voici les villes où l’on perd le plus de points pour excès de vitesse en France",
+      "url": "https://www.largus.fr/actualite-automobile/permis-de-conduire-voici-les-villes-ou-lon-perd-le-plus-de-points-pour-exces-de-vitesse-en-france-40020289.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "L’assureur en ligne Luko by Allianz Direct a analysé les retraits de points pour excès de vitesse dans les départements de 22 grandes villes de l’Hexagone, ainsi que la densité des radars fixes dans leurs métropoles. Les résultats sont aussi variables que surprenants. Explications.",
+      "publishedAt": "2026-12-03T17:37:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:22.604363+00:00",
+      "topics": [
+        "Assurance"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Volkswagen / AUDI. Des gammes électriques chinoises high-tech mais inconnues chez nous",
+      "url": "https://www.largus.fr/actualite-automobile/volkswagen-audi-des-gammes-electriques-chinoises-high-tech-mais-inconnues-chez-nous-40020201.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "En Chine, le groupe Volkswagen commercialise plusieurs gammes de voitures électriques aux technologies et design inédits, certaines sous sa marque éponyme, d’autres sous la marque AUDI, dérivée d’Audi. Tour d’horizon de ces autos au Salon de Guangzhou 2026.",
+      "publishedAt": "2026-12-03T14:56:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:22.604465+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "3 décembre 14h30 Bons d’achat et cadeaux octroyés par le CSE ou l’employeur : limites d'exonération pour 2027 Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/bons-d-achat-et-cadeaux-octroyes-par-le-cse-ou-l-employeur-limites-d-exoneration-pour-2027",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le plafond de la sécurité sociale pour 2027 a été fixé par un arrêté publié au Journal officiel du 28 novembre 2026. Son montant a",
+      "publishedAt": "2026-12-03T13:30:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:17.534344+00:00",
+      "topics": [
+        "PMSS"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Le poulet à la crème de Loulou Kitchen : la recette réconfortante du moment",
+      "url": "https://www.750g.com/le-poulet-a-la-creme-de-loulou-kitchen-la-recette-reconfortante-de-cette-fin-d-automne-a44966.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Avec la chutes brutales des températures ces derniers jours on n'a qu'une envie : manger des plats gourmands, réconfortants, qui réchauffent le coeur et l'esprit. C'est exactement ce que promet la recette proposée cette semaine par Loulou Kitchen su1",
+      "publishedAt": "2026-12-03T11:12:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:40.297669+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "GWM GT3 (2027). Le groupe chinois Great Wall prépare une supercar hybride pour l’Europe",
+      "url": "https://www.largus.fr/actualite-automobile/gwm-gt3-2027-le-groupe-chinois-great-wall-prepare-une-supercar-hybride-pour-leurope-40020089.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Great Wall prépare une supercar hybride rechargeable d’environ 1 200 ch, destinée entre autres à l’Europe. Le coupé sera décliné en une version GT3 dédiée à la compétition et doit mettre en lumière le groupe chinois au niveau international. Il sera présenté au printemps 2027.",
+      "publishedAt": "2026-12-03T10:43:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:22.604589+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Trophées Trop c’est Trop 2026. Votez pour les pires mesures automobiles de l’année",
+      "url": "https://www.largus.fr/actualite-automobile/trophees-trop-cest-trop-2026-votez-pour-les-pires-mesures-automobiles-de-lannee-40020049.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Flambée des prix à la pompe, chicanes dangereuses, piratage massif de cartes grises… Comme chaque depuis 2023, la Ligue de défense des conducteurs et l’AM-AM vous donnent la possibilité d’élire les pires mesures anti-voiture avec leurs Trophées « Trop c’est Trop » 2026.",
+      "publishedAt": "2026-12-03T07:21:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:22.604701+00:00",
+      "topics": [
+        "Achat"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Ai-je le droit de demander à un salarié le nombre de points sur son permis de conduire ?",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/ai-je-le-droit-de-demander-a-un-salarie-le-nombre-de-points-sur-son-permis-de-conduire",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-03T05:23:00+00:00",
+      "discoveredAt": "2026-12-04T06:12:19.362831+00:00",
+      "topics": []
+    },
     {
       "theme": "Paie",
       "title": "Heures supplémentaires : l’autorisation préalable de l’employeur n’est pas toujours nécessaire",
@@ -25,20 +215,6 @@
       "discoveredAt": "2026-12-03T05:22:17.401522+00:00",
       "topics": [
         "RGDU"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-02T18:23:57+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
       ]
     },
     {
@@ -9717,19 +9893,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Essai Mercedes GLC EQ (2026) : quelle autonomie réelle pour le rival du BMW iX3 ?",
-      "url": "https://www.largus.fr/actualite-automobile/essai-mercedes-glc-eq-2026-quelle-autonomie-reelle-pour-le-rival-du-bmw-ix3-40009219.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Nous avons conduit le nouveau Mercedes GLC 400 4Matic sur notre parcours-test pour voitures électriques. Malgré un poids et une puissance d’éléphant, il révèle un appétit d’oiseau sur route et autoroute. Les recharges de guépard séduisent aussi… à un détail près.",
-      "publishedAt": "2026-10-05T05:42:00+00:00",
-      "discoveredAt": "2026-10-05T09:18:15.215884+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "PLF et PLFSS 2027 : Quelles sont les mesures en paie ?",
       "url": "https://www.legisocial.fr/actualites-sociales/8161-plf-plfss-2027-mesures-paie.html",
@@ -9788,17 +9951,6 @@
       "summary": "Si préparer une purée de pommes de terre maison est assez facile, il y a toutefois quelques étapes à respecter. À commencer par la température de l'eau de cuisson. Elle est très importante pour obtenir une texture fondante et agréable de votre purée1",
       "publishedAt": "2026-10-04T15:00:00+00:00",
       "discoveredAt": "2026-10-04T15:28:54.692453+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Rallye. Ford officialise son retour en WRC pour 2028",
-      "url": "https://www.largus.fr/actualite-automobile/rallye-ford-officialise-son-retour-en-wrc-a-partir-de-2028-40010459.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Après un retour remarqué en F1 cette année, Ford officialise son come-back dans le Championnat du monde des rallyes FIA (WRC) pour la saison 2028. Cette participation en partenariat avec M-Sport se soldera par la conception d’une nouvelle voiture de course, qui sera révélée en 2029. Explications.",
-      "publishedAt": "2026-10-04T11:21:00+00:00",
-      "discoveredAt": "2026-10-04T15:28:24.295669+00:00",
       "topics": []
     },
     {
@@ -13152,6 +13304,11 @@
     {
       "theme": "Auto",
       "source": "ADEME",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
