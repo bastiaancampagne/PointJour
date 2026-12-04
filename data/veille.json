@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-04T06:12:45.918261+00:00",
+  "generated_at": "2026-12-04T15:11:24.028762+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "Augmentation du Smic : quel impact pour les entreprises ?",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19175",
+      "source": "Service-Public Pro",
+      "sourceKind": "OFFICIEL",
+      "summary": "Le 1^er décembre dernier, soit un mois avant sa revalorisation annuelle automatique, le Smic a augmenté de 1,6 %. Quels sont les impacts de cette augmentation pour les entreprises ? Service Public fait le point.",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-04T15:09:02.755389+00:00",
+      "topics": [
+        "SMIC"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Tour Auto 2027. Dates, itinéraire et thèmes du rallye historique",
+      "url": "https://www.largus.fr/actualite-automobile/tour-auto-2027-dates-itineraire-et-themes-du-rallye-historique-40020460.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Entre le 20 et le 24 avril prochains, le Tour Auto 2027 ralliera Cannes depuis Fontainebleau. Découvrez l’itinéraire, ainsi que les voitures stars de cette édition dont les autos concurrentes seront exposées à Paris dès le 18 avril.",
+      "publishedAt": "2026-12-04T14:17:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:30.378789+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Malus écologique 2027. Découvrez le nouveau barème qui se durcit encore",
+      "url": "https://www.largus.fr/actualite-automobile/malus-ecologique-2027-decouvrez-le-nouveau-bareme-qui-se-durcit-encore-40020447.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Le malus écologique va (encore) se durcir au 1er janvier 2027. Le seuil de déclenchement tombe de 108 à 103 g/km de CO2, tandis que le montant maximal de la taxe grimpe à 90 000 €. Cette évolution devrait concerner près de 77 % des voitures neuves vendues en France. Voici le barème.",
+      "publishedAt": "2026-12-04T12:56:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:30.378910+00:00",
+      "topics": [
+        "Achat"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking du midi",
+      "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-midi-faciles-pour-la-semaine-du-7-au-11-decembre-2026-9444/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-04T08:20:07.310000+00:00",
+      "discoveredAt": "2026-12-04T15:11:22.354025+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "4 décembre 08h30 Stages en entreprise : en 2027, pas de changement pour la gratification minimale et le seuil de franchise de cotisations Paye Autres sources",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/stages-en-entreprise-en-2027-pas-de-changement-pour-la-gratification-minimale-et-le-seuil-de-franchise-de-cotisations",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le plafond de la sécurité sociale pour 2027 a été fixé par un arrêté publié au JO du 28 novembre 2026. Le plafond horaire demeurant",
+      "publishedAt": "2026-12-04T07:30:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:16.164097+00:00",
+      "topics": [
+        "PMSS",
+        "Cotisations"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Les virements bancaires seront-ils momentanément bloqués autour de Noël et du Nouvel An ?",
@@ -76,6 +138,83 @@
         "Achat",
         "Carburant"
       ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Critères sexistes et discrimination salariale : comment les éliminer",
+      "url": "https://www.legisocial.fr/pilotage-rh/comment-eliminer-criteres-sexistes.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La directive impose que les rémunérations reposent sur des critères objectifs et non sexistes, afin d’exclure toute discrimination directe ou indirecte. Dans cette perspective, les entreprises doivent vérifier leurs politiques salariales, leurs primes et leurs pratiques de gestion des carrières pour s’assurer que les écarts de rémunération sont justifiés par des critères neutres et pertinents.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:09.579178+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Travail de valeur égale : les nouveaux critères du projet de loi",
+      "url": "https://www.legisocial.fr/pilotage-rh/definition-travail-egale-nouveaux-criteres.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "À travail égal, salaire égal : le projet de loi sur la transparence salariale élargit la définition du travail de valeur égale de l'article L 3221-4 du Code du travail. Il ajoute les compétences non techniques et les conditions de travail aux critères existants, et ouvre la liste à tout critère objectif non fondé sur le sexe.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:09.579301+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Définition de la rémunération : les éléments à prendre en compte",
+      "url": "https://www.legisocial.fr/pilotage-rh/elements-remuneration-prendre-compte.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La directive adopte une définition large de la rémunération, incluant non seulement le salaire de base, mais aussi les éléments complémentaires et variables versés en contrepartie du travail. Le projet de loi renvoie à un futur décret la détermination des éléments à intégrer dans les indicateurs d’égalité salariale, ce qui impose aux entreprises de recenser dès à présent l’ensemble des composantes de rémunération.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:09.579546+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Comment catégoriser les postes sans biais de genre ?",
+      "url": "https://www.legisocial.fr/pilotage-rh/comment-categoriser-postes-biais-genre.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le projet de loi impose aux employeurs de regrouper les salariés exerçant un travail de valeur égale au sein de catégories comparables. Cette catégorisation devient un élément central du dispositif, puisqu’elle servira de base aux obligations d’information, au calcul des indicateurs d’écart de rémunération et à la justification des différences salariales.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:09.579836+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Comment mener une évaluation conjointe des rémunérations avec les représentants du personnel ?",
+      "url": "https://www.legisocial.fr/pilotage-rh/comment-mener-evaluation-conjointe-remunerations-representants-personnel.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L'évaluation conjointe des rémunérations est une analyse des écarts de salaire femmes-hommes menée par l'employeur avec les représentants du personnel. Elle s'impose lorsqu'un écart d'au moins 5 % dans une catégorie de salariés n'est ni justifié ni corrigé dans les 6 mois (article 10 de la directive 2023/970). Elle aboutit à un rapport, puis à un accord collectif ou un plan d'action transmis à l'administration.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:09.579957+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Nouvel index égalité : les 7 indicateurs d'écart de rémunération",
+      "url": "https://www.legisocial.fr/pilotage-rh/nouvel-index-egalite-7-indicateurs-ecart-remuneration.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le projet de loi remplace l’index de l’égalité professionnelle par de nouveaux indicateurs de rémunération déclarés chaque année par les entreprises d’au moins 50 salariés. L’indicateur principal mesurera désormais les écarts de salaire entre femmes et hommes effectuant un travail égal ou de valeur égale, ce qui suppose une analyse individualisée et non plus un calcul automatisé.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:09.580359+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking du soir",
+      "url": "https://www.cuisineaz.com/diaporamas/menu-batch-cooking-du-7-au-11-decembre-2026-10-recettes-du-soir-a-faire-en-1-h-seulement-9523/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-04T04:00:07.040000+00:00",
+      "discoveredAt": "2026-12-04T15:11:23.159585+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -255,6 +394,17 @@
       ]
     },
     {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking Thermomix",
+      "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-soir-a-faire-au-thermomix-pour-la-semaine-du-7-au-11-decembre-2026-9443/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-02T13:00:08.630000+00:00",
+      "discoveredAt": "2026-12-04T15:11:23.952600+00:00",
+      "topics": []
+    },
+    {
       "theme": "Paie",
       "title": "2 décembre 13h00 Prélèvement à la source des contrats courts en taux neutre : montant de l'abattement d'1/2 SMIC au 1er décembre 2026 Fiscal Paye Autres sources Prélèvement à la source",
       "url": "https://www.revue-fiduciaire.com/actualite/article/prelevement-a-la-source-des-contrats-courts-en-taux-neutre-montant-de-l-abattement-d-1-2-smic-au-1er-decembre-2026-b9d6eaf0-09b4-4647-b9ac-554f0ad4afad",
@@ -360,6 +510,19 @@
       "publishedAt": "2026-12-02T02:30:00+00:00",
       "discoveredAt": "2026-12-02T04:48:05.957557+00:00",
       "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Nouveau Dacia Striker : retrouvez notre essai vidéo",
+      "url": "https://www.largus.fr/actualite-automobile/nouveau-dacia-striker-suivez-notre-essai-video-40019700.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Dacia commercialise un modèle inédit avec ce nouveau Striker qui mélange les genres du break et du SUV. Voici notre avis en vidéo sur cette grande voiture familiale à prix serré avec ce premier test de la version Hybrid 155.",
+      "publishedAt": "2026-12-01T16:55:00+00:00",
+      "discoveredAt": "2026-12-04T15:10:30.380365+00:00",
+      "topics": [
+        "Achat"
+      ]
     },
     {
       "theme": "Paie",
@@ -9808,17 +9971,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Les meilleures (et les pires) voitures d’auto-école pour décrocher le permis en France",
-      "url": "https://www.largus.fr/actualite-automobile/les-meilleures-et-les-pires-voitures-dauto-ecole-pour-decrocher-le-permis-en-france-40010669.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Chaque auto-école a le choix des voitures qu’elle utilise pour préparer ses élèves aux épreuves pratiques du permis de conduire. Or, une récente étude révèle que tous les modèles ne se valent pas quand il s’agit de s’exercer pour décrocher le précieux sésame en France. Explications.",
-      "publishedAt": "2026-10-05T14:11:00+00:00",
-      "discoveredAt": "2026-10-05T18:40:09.491090+00:00",
-      "topics": []
-    },
-    {
       "theme": "Cuisine",
       "title": "Dahl de lentilles : la vraie raison pour laquelle la plupart des gens ratent la texture de ce plat",
       "url": "https://www.750g.com/dahl-de-lentilles-la-vraie-raison-pour-laquelle-la-plupart-des-gens-ratent-la-texture-de-ce-plat-a44659.htm",
@@ -13304,11 +13456,6 @@
     {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
