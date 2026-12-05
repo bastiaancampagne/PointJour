@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-05T04:35:01.753790+00:00",
+  "generated_at": "2026-12-05T14:35:30.521693+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-05T12:25:02+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Noël 2026. Notre sélection de cadeaux pour les mordus d’autos",
+      "url": "https://www.largus.fr/actualite-automobile/noel-2026-notre-selection-de-cadeaux-pour-les-mordus-dautos-40019763.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Comme de coutume à l’approche des fêtes, L’argus vous propose sa nouvelle sélection de cadeaux à offrir aux amoureux d’automobiles. Entre beaux livres, jeux pour petits et grands, portrait de votre voiture… Voici quelques idées à tous les prix pour mettre un peu de passion auto sous le sapin.",
+      "publishedAt": "2026-12-05T09:46:00+00:00",
+      "discoveredAt": "2026-12-05T14:35:07.138947+00:00",
+      "topics": [
+        "Achat"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "McLaren McL 820 (2027). La remplaçante de la 750S dira adieu au V8",
+      "url": "https://www.largus.fr/actualite-automobile/mclaren-mcl-820-2027-la-remplacante-de-la-750s-dira-adieu-au-v8-40020259.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "La remplaçante de la McLaren 750S se nommera McL 820 et étrennera un V6 hybride de 820 ch. Le constructeur dira donc adieu au V8 qui a équipé presque tous ses modèles depuis 2011 et dont les origines remontent aux années 1980 chez Nissan.",
+      "publishedAt": "2026-12-05T08:00:00+00:00",
+      "discoveredAt": "2026-12-05T14:35:07.139102+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Actualité - Allocation personnalisée d'autonomie - Le reste à charge va augmenter",
@@ -11,20 +51,6 @@
       "publishedAt": "2026-12-05T02:30:00+00:00",
       "discoveredAt": "2026-12-05T04:34:27.053277+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-04T18:24:59+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
     },
     {
       "theme": "Cuisine",
@@ -9830,19 +9856,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Radars 2027 : dernier sursis avant le raz-de-marée de PV ?",
-      "url": "https://www.largus.fr/actualite-automobile/radars-2027-dernier-sursis-avant-le-raz-de-maree-de-pv-40010628.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Les prévisions budgétaires pour 2027 le confirment : l’an prochain, le parc de radars va peu progresser en nombre mais beaucoup en performances. A contrario, l’avalanche de radars urbains financés par les maires attendra vraisemblablement 2028.",
-      "publishedAt": "2026-10-06T10:03:00+00:00",
-      "discoveredAt": "2026-10-06T15:22:02.756373+00:00",
-      "topics": [
-        "Entretien"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "6 octobre 12h00 Fermeture pour congés payés : quid des salariés n'ayant pas suffisamment de droits à congé ? Paye Autres sources",
       "url": "https://www.revue-fiduciaire.com/actualite/article/fermeture-pour-conges-payes-quid-des-salaries-n-ayant-pas-suffisamment-de-droits-a-conge",
@@ -9867,17 +9880,6 @@
       "topics": [
         "IJSS"
       ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Actualité - Siège auto : problème de sécurité avec des modèles Britax et Axkid",
-      "url": "https://www.quechoisir.org/actualite-siege-auto-probleme-de-securite-avec-des-modeles-britax-et-axkid-n178650/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Lors de notre dernière série de tests de sièges auto, deux modèles ont montré de graves défaillances en matière de sécurité : le Britax Römer Baby-Safe Pro utilisé avec la base Vario Base 5Z et l’Axkid Minikid Core. Le consortium chargé des essais émet par conséquent une alerte avant la publication des résultats complets, prévue pour le mois de novembre.",
-      "publishedAt": "2026-10-06T08:00:00+00:00",
-      "discoveredAt": "2026-10-06T15:22:04.298672+00:00",
-      "topics": []
     },
     {
       "theme": "Cuisine",
