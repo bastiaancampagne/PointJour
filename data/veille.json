@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-05T22:27:54.578898+00:00",
+  "generated_at": "2026-12-06T04:07:00.174191+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Actualité - Kia Seltos - Premières impressions",
+      "url": "https://www.quechoisir.org/actualite-kia-seltos-premieres-impressions-n179952/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Le Seltos arrive en France avec une motorisation hybride, déclinée en deux versions. Efficient et très sobre, le SUV compact de Kia s’avère parfois bruyant à l’usage. Son rapport prix-équipements est intéressant, mais on regrette que certaines fonctions ne soient proposées qu’en option.",
+      "publishedAt": "2026-12-06T02:00:00+00:00",
+      "discoveredAt": "2026-12-06T04:06:40.044691+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -9789,30 +9803,6 @@
       "topics": [
         "DSN",
         "Cotisations"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Actualité - Imbroglio autour du remboursement des climatiseurs en Ehpad",
-      "url": "https://www.quechoisir.org/actualite-imbroglio-autour-du-remboursement-des-climatiseurs-en-ehpad-n178654/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Cet été, alors que les vagues de chaleur s'enchaînent, le gouvernement annonce rembourser les dépenses engagées par les Ehpad pour rafraîchir leurs locaux et protéger leurs résidents. Quelques mois plus tard, cette belle promesse se fissure et les établissements craignent de voir une bonne partie de la facture rester à leur charge.",
-      "publishedAt": "2026-10-07T01:00:00+00:00",
-      "discoveredAt": "2026-10-07T07:22:31.653647+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Jaguar Type 01 (2027). A bord de la grande GT électrique qui doit relancer la marque",
-      "url": "https://www.largus.fr/actualite-automobile/jaguar-type-01-2027-a-bord-de-la-grande-gt-electrique-qui-doit-relancer-la-marque-40011209.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "C’est avec la Type 01 que Jaguar débute sa nouvelle ère dédiée au 100 % électrique. Grand coupé XXL au design unique (et clivant), la nouveauté britannique arrivera sur le marché mi-2027. Mais en attendant, L’argus a déjà pu découvrir en détail ce modèle sur lequel repose tous les espoirs de la marque.",
-      "publishedAt": "2026-10-07T00:00:00+00:00",
-      "discoveredAt": "2026-10-07T00:53:20.821134+00:00",
-      "topics": [
-        "Carburant"
       ]
     },
     {
