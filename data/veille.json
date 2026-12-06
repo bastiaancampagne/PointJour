@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-06T04:07:00.174191+00:00",
+  "generated_at": "2026-12-06T13:48:16.183185+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-06T12:23:36+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Actualité - Kia Seltos - Premières impressions",
@@ -10,20 +24,6 @@
       "summary": "Le Seltos arrive en France avec une motorisation hybride, déclinée en deux versions. Efficient et très sobre, le SUV compact de Kia s’avère parfois bruyant à l’usage. Son rapport prix-équipements est intéressant, mais on regrette que certaines fonctions ne soient proposées qu’en option.",
       "publishedAt": "2026-12-06T02:00:00+00:00",
       "discoveredAt": "2026-12-06T04:06:40.044691+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-05T18:24:07+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
@@ -9586,19 +9586,6 @@
       "publishedAt": "2026-10-07T15:00:00+00:00",
       "discoveredAt": "2026-10-07T20:43:51.903830+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Enchères. Supercars, classiques et prototypes à la vente du Zoute Grand Prix 2026",
-      "url": "https://www.largus.fr/actualite-automobile/encheres-supercars-classiques-et-prototypes-a-la-vente-du-zoute-grand-prix-2026-40011282.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Vendredi 9 octobre 2026, en marge du Zoute Grand Prix en Belgique, la vente aux enchères Broad Arrow proposera des voitures particulièrement remarquables. Prototype BMW M5 W10, MCA Centenaire et autre Lancia Delta Integrale restomod sont au programme.",
-      "publishedAt": "2026-10-07T13:03:00+00:00",
-      "discoveredAt": "2026-10-07T14:39:58.317877+00:00",
-      "topics": [
-        "Achat"
-      ]
     },
     {
       "theme": "Cuisine",
