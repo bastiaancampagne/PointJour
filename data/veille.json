@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:48:16.183185+00:00",
+  "generated_at": "2026-12-06T22:01:51.573250+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,11 +8,36 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-06T12:23:36+00:00",
+      "publishedAt": "2026-12-06T18:23:33+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Voici la technique infaillible de Cyril Lignac pour faire mûrir vos avocats à temps pour votre repas de Noël",
+      "url": "https://www.750g.com/voici-la-technique-infaillible-de-cyril-lignac-pour-faire-murir-vos-avocats-a-temps-pour-votre-repas-de-noel-a44978.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Vous avez décidé de préparer de savoureuses verrines à base d'avocats pour le réveillon de Noël ? Alors mieux vaut qu'ils soient suffisamment mûrs ! Si ce n'est pas le cas, suivez cette astuce très simple présentée par Cyril Lignac au micro de RTL.",
+      "publishedAt": "2026-12-06T17:00:00+00:00",
+      "discoveredAt": "2026-12-06T22:01:27.557219+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Ni gratin dauphinois ni pommes sautées : Laurent Mariotte remet au goût du jour cette recette économique de nos grands-mères",
+      "url": "https://www.750g.com/ni-gratin-dauphinois-ni-pommes-sautees-laurent-mariotte-remet-au-gout-du-jour-cette-recette-economique-de-nos-grands-meres-a44977.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Il suffit parfois de quelques ingrédients du quotidien pour retrouver les saveurs des repas d'autrefois. Cette recette familiale, généreuse et facile à préparer, pourrait bien devenir votre nouvel accompagnement préféré. Mais connaissez-vous cette f1",
+      "publishedAt": "2026-12-06T14:30:00+00:00",
+      "discoveredAt": "2026-12-06T22:01:27.664036+00:00",
+      "topics": [
+        "Économique",
+        "Four"
       ]
     },
     {
@@ -9559,19 +9584,6 @@
       "summary": "Le Conseil national de la sécurité routière va devoir se prononcer sur le port du casque obligatoire. Prioritairement pour les utilisateurs de trottinettes électriques et autres engins de déplacement personnel motorisés (EDPM), mais les cyclistes sont aussi évoqués. Dans plusieurs villes et départements, des arrêtés rendent la situation illisible.",
       "publishedAt": "2026-10-08T01:00:00+00:00",
       "discoveredAt": "2026-10-08T01:08:20.682284+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Skoda Octavia (2026). De l’hybride pour la berline et le break Combi",
-      "url": "https://www.largus.fr/actualite-automobile/skoda-octavia-2026-de-lhybride-pour-la-berline-et-le-break-combi-40010631.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Comme les Volkswagen Golf et T-Roc, les Skoda Octavia et Octavia Combi (break) voient leurs gammes des motorisations s’enrichir d’un groupe motopropulseur hybride classique façon Honda (HEV) avec 136 ou 170 ch au choix, ce qui leur permet d’échapper au malus écologique.",
-      "publishedAt": "2026-10-07T15:56:00+00:00",
-      "discoveredAt": "2026-10-07T20:43:20.102759+00:00",
       "topics": [
         "Carburant"
       ]
