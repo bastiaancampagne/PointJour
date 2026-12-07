@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-07T03:41:30.895505+00:00",
+  "generated_at": "2026-12-07T15:53:30.480521+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Fiat Topolino (2026). La petite italienne s’embourgeoise et muscle son jeu grâce au préparateur Cavalier",
+      "url": "https://www.largus.fr/actualite-automobile/fiat-topolino-2026-la-petite-italienne-sembourgeoise-et-muscle-son-jeu-grace-au-preparateur-cavalier-40020720.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Le préparateur belge Cavalier vient de dévoiler une réinterprétation luxueuse de la Fiat Topolino. Profondément modifié sur les plans techniques et esthétiques, le quadricycle léger se transforme en véritable petite limousine électrique aux performances et à l’autonomie majorées. Explications.",
+      "publishedAt": "2026-12-07T15:41:00+00:00",
+      "discoveredAt": "2026-12-07T15:52:40.366248+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,11 +21,129 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-06T18:23:33+00:00",
+      "publishedAt": "2026-12-07T15:24:02+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Le Food Track de Camille Lellouche : l'émouvante recette du lapin à la moutarde de son enfance revisitée par Juan Arbelaez",
+      "url": "https://www.750g.com/le-food-track-de-camille-lellouche-l-emouvante-recette-du-lapin-a-la-moutarde-de-son-enfance-revisitee-par-juan-arbelaez-a44992.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Aujourd'hui dans Food Track, l'émotion s'invite dans l'assiette. Pour sa venue dans Camille Lellouche a commandé un plat bien particulier au chef Juan Arbelaez : un grand classique de la cuisine familiale française, profondément ancré dans sa mémoir1",
+      "publishedAt": "2026-12-07T15:12:27+00:00",
+      "discoveredAt": "2026-12-07T15:53:03.929077+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Essai Volvo EX40 restylé (2027) : le SUV électrique suédois à la relance",
+      "url": "https://www.largus.fr/actualite-automobile/essai-volvo-ex40-restyle-2027-le-suv-electrique-suedois-a-la-relance-40019930.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "SUV électrique compact intercalé entre le petit EX30 et le familial EX60, tous deux beaucoup plus récents, le Volvo EX40 s’octroie un restylage sur le tard pour booster sa fin de carrière. Que peut-il encore faire valoir au sein d'un segment devenu si concurrentiel ?",
+      "publishedAt": "2026-12-07T12:52:00+00:00",
+      "discoveredAt": "2026-12-07T15:52:40.366403+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "7 décembre 13h15 Réforme du calcul du Montant net social au 1er janvier 2027 : c'est fait, le décret est sorti Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/reforme-du-calcul-du-montant-net-social-au-1er-janvier-2027-c-est-fait-le-decret-est-sorti-9227922f-848e-4727-943a-5c8fa16035b9",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le décret relatif au RSA et la prime d'activité sur lequel repose la réforme du mode de calcul du Montant net social (MNS) annoncée en",
+      "publishedAt": "2026-12-07T12:15:00+00:00",
+      "discoveredAt": "2026-12-07T15:52:26.877815+00:00",
+      "topics": [
+        "Net social"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "7 décembre 12h15 Contribution AGEFIPH : un projet de décret prévoit de supprimer la déduction au titre des ECAP Social Paye Projet de texte",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/contribution-agefiph-un-projet-de-decret-prevoit-de-supprimer-la-deduction-au-titre-des-ecap-9b4807a2-dd7c-42e9-a50a-deeca7af5419",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les employeurs assujettis à l'obligation d'emploi des travailleurs handicapés (OETH) dont des salariés occupent des emplois exigeant des",
+      "publishedAt": "2026-12-07T11:15:00+00:00",
+      "discoveredAt": "2026-12-07T15:52:29.051901+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Montant net social 2027 : de nouveaux éléments à intégrer",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/montant-net-social-2027-de-nouveaux-elements-a-integrer",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-07T10:00:00+00:00",
+      "discoveredAt": "2026-10-13T09:36:53.386601+00:00",
+      "topics": [
+        "Net social"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Tous en cuisine : découvrez les recettes de fêtes que Cyril Lignac vous réserve du 7 au 11 décembre",
+      "url": "https://www.750g.com/tous-en-cuisine-decouvrez-les-recettes-de-fetes-que-cyril-lignac-vous-reserve-du-7-au-11-decembre-a44988.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Les préparatifs de Noël se poursuivent dans Tous en cuisine. Du 7 au 11 décembre, Cyril Lignac vous propose dix nouvelles recettes à tester avant les fêtes.",
+      "publishedAt": "2026-12-07T10:00:00+00:00",
+      "discoveredAt": "2026-12-07T15:53:04.111471+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "7 décembre 10h29 Titres-restaurant : quel est le montant maximum de la part patronale exonérée pour 2027 ? Social Paye Autres sources",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/titres-restaurant-quel-est-le-montant-maximum-de-la-part-patronale-exoneree-pour-2027",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Selon nos informations, le montant maximal de la participation de l’employeur à l’acquisition de titres-restaurant pouvant être",
+      "publishedAt": "2026-12-07T09:29:30+00:00",
+      "discoveredAt": "2026-12-07T15:52:31.511688+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Alcool au travail, êtes-vous à jour de vos obligations ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/3366-alcool-travail-jour-obligations.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Au titre de son obligation de sécurité, l’employeur est tenu de prendre toutes les mesures de prévention nécessaires à la santé et la sécurité des salariés.",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "discoveredAt": "2026-12-07T15:52:22.884207+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Versement mobilité : un taux de 0,30 % à Bayeux Intercom dès janvier 2027",
+      "url": "https://www.legisocial.fr/actualites-sociales/8274-versement-mobilite-bayeux-intercom-janvier-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Un versement mobilité de 0,30 % entrera en vigueur le 1er janvier 2027 dans les communes de Bayeux Intercom. Les employeurs d’au moins 11 salariés concernés doivent intégrer ce taux dans leur paramétrage de paie.",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "discoveredAt": "2026-12-07T15:52:22.884520+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Guide d'achat - Cookeo (Moulinex), Ninja… Comment bien choisir son multicuiseur",
+      "url": "https://www.quechoisir.org/guide-d-achat-multicuiseur-n24169/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Les multicuiseurs sont des appareils intelligents qui facilitent la vie pour préparer du riz, de la ratatouille, des plats mijotés, des gâteaux et même des yaourts. Impossible de rater un plat avec des programmes automatiques, une température et un temps ajustables et le maintien au chaud automatique ! En le programmant correctement, plus besoin de rester derrière les fourneaux, l’appareil gère tout seul la cuisson. Le multicuiseur peut cuire, dorer, mijoter, saisir les aliments. Mais entre un multicuiseur vendu une centaine d’euros et un modèle connecté qui frôle les 700 €, la marge est importante.",
+      "publishedAt": "2026-12-07T02:00:00+00:00",
+      "discoveredAt": "2026-12-07T15:52:41.627601+00:00",
+      "topics": [
+        "Achat"
       ]
     },
     {
@@ -377,7 +508,7 @@
       "url": "https://www.largus.fr/actualite-automobile/rappel-bmw-plus-de-6-000-vehicules-concernes-par-un-probleme-de-pompe-a-liquide-de-refroidissement-40020306.html",
       "source": "L’Argus",
       "sourceKind": "PRESSE AUTO",
-      "summary": "BMW rappelle plus de 6 000 véhicules en France en raison d’un défaut d’étanchéité sur le connecteur électrique de la pompe à liquide de refroidissement. Plusieurs modèles produits entre 2011 et 2019 sont concernés. Les propriétaires impactés sont contactés par courrier recommandé.",
+      "summary": "BMW rappelle plus de 6 000 véhicules en France en raison d’un défaut d’étanchéité sur le connecteur électrique de la pompe à liquide de refroidissement. Plusieurs modèles produits entre 2011 et 2019 sont concernés. Les propriétaires de ces voitures sont contactés par courrier recommandé.",
       "publishedAt": "2026-12-03T17:46:00+00:00",
       "discoveredAt": "2026-12-04T06:12:22.604246+00:00",
       "topics": [
@@ -8702,19 +8833,6 @@
     },
     {
       "theme": "Paie",
-      "title": "Montant net social 2027 : de nouveaux éléments à intégrer",
-      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/montant-net-social-2027-de-nouveaux-elements-a-integrer",
-      "source": "Éditions Tissot",
-      "sourceKind": "EXPERT PAIE",
-      "summary": "",
-      "publishedAt": "2026-10-13T05:30:00+00:00",
-      "discoveredAt": "2026-10-13T09:36:53.386601+00:00",
-      "topics": [
-        "Net social"
-      ]
-    },
-    {
-      "theme": "Paie",
       "title": "NAF 2025 : ce qui change en DSN à partir de janvier 2027",
       "url": "https://www.legisocial.fr/actualites-sociales/8175-naf-2025-change-dsn-partir-janvier-2027.html",
       "source": "Légisocial",
@@ -9379,46 +9497,6 @@
       "discoveredAt": "2026-10-08T15:45:36.567660+00:00",
       "topics": [
         "Cotisations"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Technologie. Les essuie-glaces électriques ont 100 ans",
-      "url": "https://www.largus.fr/actualite-automobile/technologie-les-essuie-glaces-electriques-ont-100-ans-40011733.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Inventé en 1903 aux USA par Mary Anderson, l’essuie-glace pour automobile, d’abord manuel, ne s’est pas tout de suite imposé aux constructeurs. Mais l’arrivée d’un système électrique imaginé par l’équipementier allemand Bosch a permis d’accélérer le mouvement. C’était en 1926… il y a cent ans.",
-      "publishedAt": "2026-10-08T15:32:00+00:00",
-      "discoveredAt": "2026-10-08T15:46:39.558936+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Essai Aion UT (2026) : peut-on faire confiance à cette nouvelle compacte électrique ?",
-      "url": "https://www.largus.fr/actualite-automobile/essai-aion-ut-2026-peut-on-faire-confiance-a-cette-nouvelle-compacte-electrique-40009115.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Le groupe chinois GAC arrive en France avec sa marque Aion pour commencer. Spécialisée dans l’électrique, celle-ci souhaite notamment se faire connaître avec une berline compacte nommée UT, au tarif forcément attractif. Qu’a-t-elle d’autre à offrir ? Nous en avons pris le volant pour le découvrir.",
-      "publishedAt": "2026-10-08T14:51:00+00:00",
-      "discoveredAt": "2026-10-08T15:46:39.559136+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Carburant. L’Etat débloque 10 millions de barils de gazole et espère une baisse de 12 à 18 centimes du litre",
-      "url": "https://www.largus.fr/actualite-automobile/carburant-letat-debloque-10-millions-de-barils-de-gazole-et-espere-une-baisse-de-12-a-18-centimes-du-litre-40011705.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Le Gouvernement va puiser dans les réserves stratégiques françaises pour libérer 10 millions de barils de gazole. Le but de cette opération, qui sera très encadrée et surveillée, est de provoquer une baisse des prix à la pompe estimée entre 12 et 18 centimes d'euro par litre de diesel.",
-      "publishedAt": "2026-10-08T10:41:00+00:00",
-      "discoveredAt": "2026-10-08T15:46:39.559330+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
       ]
     },
     {
@@ -13456,11 +13534,6 @@
       "theme": "Auto",
       "source": "ADEME",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "Manger Bouger",
-      "error": "HTTP Error 503: Service Unavailable"
     }
   ]
 }
