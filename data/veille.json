@@ -1,6 +1,77 @@
 {
-  "generated_at": "2026-12-07T15:53:30.480521+00:00",
+  "generated_at": "2026-12-08T05:17:23.926543+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "Grand froid : respectez votre obligation de sécurité !",
+      "url": "https://www.legisocial.fr/actualites-sociales/7080-grand-froid-respectez-obligation-securite.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L’arrivée du grand froid impose aux employeurs de réactualiser leur Document Unique d’évaluation des risques (DUERP) et de prévoir des mesures concrètes (aménagement des horaires, chauffage des zones de pause, EPI thermiques) afin de se conformer à l’article L. 4121-1 du Code du travail.",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "discoveredAt": "2026-12-08T05:16:05.619570+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "PAS des contrats courts : abattement de 778 € au 1er décembre 2026",
+      "url": "https://www.legisocial.fr/actualites-sociales/8279-contrats-courts-abattement-778-1er-decembre-2026.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L’abattement applicable au prélèvement à la source des contrats courts soumis au taux neutre passe à 778 € au 1er décembre 2026. Par tolérance, les employeurs peuvent conserver le montant de 748 € pour tous les salaires versés en 2026.",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "discoveredAt": "2026-12-08T05:16:05.619694+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Représentativité syndicale dans les TPE : 22 propositions pour rapprocher les salariés du dialogue social",
+      "url": "https://www.legisocial.fr/actualites-sociales/8275-representativite-syndicale-tpe-22-propositions-rapprocher-salaries-dialogue-social.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Gilles Gateau, président du Haut Conseil du dialogue social, a remis au ministre du Travail et des Solidarités, en présence des dirigeants des organisations syndicales et patronales représentatives au niveau interprofessionnel, ses propositions pour rapprocher les salariés des très petites entreprises et des particuliers employeurs du dialogue social et renforcer leur participation au scrutin de mesure de l’audience syndicale.",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "discoveredAt": "2026-12-08T05:16:05.619886+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Actualité - Péages autoroutiers - Une hausse plus forte que d’habitude",
+      "url": "https://www.quechoisir.org/actualite-peages-autoroutiers-une-hausse-plus-forte-que-d-habitude-n179980/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "C’est une tradition dont se passeraient volontiers les automobilistes en ce moment : l’augmentation annuelle des tarifs des péages autoroutiers. À partir de février 2027, la hausse moyenne devrait être de 2,5 %, une des plus importantes de ces dernières années.",
+      "publishedAt": "2026-12-08T03:00:00+00:00",
+      "discoveredAt": "2026-12-08T05:16:24.959186+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-07T18:23:56+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Enchères. Des prototypes du constructeur NEVS, le repreneur de Saab, en vente en Suède",
+      "url": "https://www.largus.fr/actualite-automobile/encheres-des-prototypes-du-constructeur-nevs-le-repreneur-de-saab-en-vente-en-suede-40020764.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Klavarik met aux enchères quatre prototypes et un mulet de l’Emily GT, la berline électrique du chinois NEVS, le repreneur de Saab. Ces modèles, les derniers sortis de l’usine historique du constructeur suédois, témoignent de l’ultime tentative de relance de cette marque à part, aujourd’hui définitivement disparue.",
+      "publishedAt": "2026-12-07T18:04:00+00:00",
+      "discoveredAt": "2026-12-08T05:16:23.837556+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Fiat Topolino (2026). La petite italienne s’embourgeoise et muscle son jeu grâce au préparateur Cavalier",
@@ -11,20 +82,6 @@
       "publishedAt": "2026-12-07T15:41:00+00:00",
       "discoveredAt": "2026-12-07T15:52:40.366248+00:00",
       "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-07T15:24:02+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
         "Carburant"
       ]
     },
@@ -9437,30 +9494,6 @@
       "publishedAt": "2026-10-09T03:00:04.970000+00:00",
       "discoveredAt": "2026-10-09T16:27:25.872326+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Actualité - 60 % des œufs de poulaillers amateurs sont contaminés aux PFAS",
-      "url": "https://www.quechoisir.org/actualite-60-des-oeufs-de-poulaillers-amateurs-sont-contamines-aux-pfas-n178670/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "La cellule investigation de Radio France et le réseau Ici ont fait tester 91 œufs prélevés en différents points de l’Hexagone. Les résultats sont édifiants : 52 œufs contiennent des PFAS (substances per- et polyfluoroalkylées), 23 dépassent le seuil maximal autorisé, dont deux présentent des taux extrêmement élevés.",
-      "publishedAt": "2026-10-09T01:30:00+00:00",
-      "discoveredAt": "2026-10-09T02:21:36.214885+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Citroën 2CV : ces surnoms affectueux qui font de la Deudeuche une icône dans le monde entier",
-      "url": "https://www.largus.fr/actualite-automobile/citroen-2cv-ces-surnoms-affectueux-qui-font-de-la-deudeuche-une-icone-dans-le-monde-entier-40011112.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Peu de voitures peuvent se targuer d’être plus souvent désignées par un surnom que par leur nom officiel. C’est le cas de la Citroën 2CV, affectueusement appelée « Deudeuche » en France. Mais l’icône, qui renaîtra en électrique en 2028, possède aussi de nombreux surnoms à l’étranger. Les connaissez-vous ?",
-      "publishedAt": "2026-10-08T17:48:00+00:00",
-      "discoveredAt": "2026-10-08T21:26:40.440729+00:00",
-      "topics": [
-        "Carburant"
-      ]
     },
     {
       "theme": "Cuisine",
