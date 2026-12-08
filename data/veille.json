@@ -1,6 +1,82 @@
 {
-  "generated_at": "2026-12-08T05:17:23.926543+00:00",
+  "generated_at": "2026-12-08T16:59:01.221671+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "BYD. Les remises jusqu’à 13 400 € sur toute la gamme reconduites en décembre",
+      "url": "https://www.largus.fr/actualite-automobile/byd-des-remises-dans-toute-la-gamme-jusqua-13-400-e-40016070.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "BYD prolonge le généreux bonus sur l’ensemble de sa gamme initié en novembre. Le montant de la remise atteint 13 400 € sur le grand SUV électrique Tang. Quelques offres de LLD sans apport sont également au menu de cette campagne de promotions valable jusqu’à fin décembre 2026. Voici le détail par modèle.",
+      "publishedAt": "2026-12-08T16:57:00+00:00",
+      "discoveredAt": "2026-11-03T17:58:48.925319+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-08T15:24:01+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "8 décembre 12h00 Comment se calcule la garantie d'évolution de rémunération des représentants du personnel ? Social Paye Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/comment-se-calcule-la-garantie-d-evolution-de-remuneration-des-representants-du-personnel",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les représentants du personnel et les représentants syndicaux bénéficient, sous certaines conditions, d'une garantie d'évolution de",
+      "publishedAt": "2026-12-08T11:00:00+00:00",
+      "discoveredAt": "2026-12-08T16:58:17.199964+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Superéthanol-E85. Des kits de conversion FlexFuel en promo jusqu’à Noël",
+      "url": "https://www.largus.fr/actualite-automobile/superethanol-e85-des-kits-de-conversion-flexfuel-en-promo-jusqua-noel-40020788.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Du 1er au 24 décembre 2026, FlexFuel Energy Development offre jusqu’à 200 € de remise pour l’achat en ligne d’un kit de conversion à l'E85. Le point sur cette promotion qui permettra à certains automobilistes de faire des économies, à l’heure où le prix des carburants reste à un niveau très élevé.",
+      "publishedAt": "2026-12-08T09:49:00+00:00",
+      "discoveredAt": "2026-12-08T16:58:23.905640+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Montant net social 2027 : de nouveaux éléments à intégrer",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/montant-net-social-2027-de-nouveaux-elements-a-integrer",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-08T06:00:00+00:00",
+      "discoveredAt": "2026-10-13T09:36:53.386601+00:00",
+      "topics": [
+        "Net social"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Oubliez les courgettes : voici la recette de lasagnes végétariennes la plus gourmande de l'hiver (avec du fromage à raclette)",
+      "url": "https://www.750g.com/oubliez-les-courgettes-voici-la-recette-de-lasagnes-vegetariennes-la-plus-gourmande-de-l-hiver-avec-du-fromage-a-raclette-a44981.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Vous adorez les lasagnes et les légumes d'hiver ? Alors cette recette de lasagnes au butternut et au fromage à raclette est faite pour vous ! Elle sera idéale pour vous réchauffer et vous apporter du réconfort, tout en vous régalant !",
+      "publishedAt": "2026-12-08T06:00:00+00:00",
+      "discoveredAt": "2026-12-08T16:58:45.535967+00:00",
+      "topics": []
+    },
     {
       "theme": "Paie",
       "title": "Grand froid : respectez votre obligation de sécurité !",
@@ -36,6 +112,78 @@
     },
     {
       "theme": "Auto",
+      "title": "Comparatif - Voitures compactes",
+      "url": "https://www.quechoisir.org/comparatif-voiture-compacte-n1/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Les voitures compactes représentent un segment très convoité par tous les constructeurs et chacun y va de son modèle. Les versions les plus récentes (Volkswagen Golf, Renault Megane, Audi A3, Peugeot 308…) reçoivent désormais un équipement technologique relativement important et de nombreuses aides à la conduite (surveillance des angles morts, alerte de franchissement de ligne continue, régulateur de vitesse adaptatif…).",
+      "publishedAt": "2026-12-08T04:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:48:53.050711+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Comparatif - Voitures routières",
+      "url": "https://www.quechoisir.org/comparatif-voiture-routiere-n5/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Confortables et cossues, les routières permettent de voyager dans de très bonnes conditions. Les plus haut de gamme (Mercedes Classe C, BMW Série 3, Renault Laguna…) sont dotées d'équipements dernier cri (voiture connectée, climatisation 4 zones…) et leur ergonomie doit être irréprochable pour en maîtriser toutes les subtilités.",
+      "publishedAt": "2026-12-08T04:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:48:53.051040+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Comparatif - Voitures SUV et 4x4",
+      "url": "https://www.quechoisir.org/comparatif-voiture-4x4-suv-n9/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Baroudeurs ou plutôt urbains, les 4x4 (Land Rover Evoque, Mercedes Classe GLK, Nissan Pathfinder…) et SUV (Nissan Qashqai, Peugeot 3008, Volkswagen Tiguan…) se déclinent en diverses versions, courtes ou longues, permettant de transporter jusqu'à 7 personnes. Certains sont même proposés en version à deux ou quatre roues motrices (Dacia Duster, Ford, Kuga, BMW X3 et X5…).",
+      "publishedAt": "2026-12-08T04:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:48:53.051201+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Comparatif - Voitures électriques",
+      "url": "https://www.quechoisir.org/comparatif-voitures-electriques-n108194/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "L'interdiction de la vente de voitures neuves à moteur thermique en 2035 dans l'Union européenne a boosté le marché des voitures électriques. L’infrastructure des stations de recharge et l’autonomie encore limitée de la majorité des modèles disponibles méritent certes d’être améliorées, mais les avantages des voitures électriques sont de taille : pas d’émissions polluantes directes ni de gaz à effet de serre, coût à l’usage et entretien sensiblement inférieurs à ceux d’une voiture thermique, etc. Et même si leur bilan carbone sur le cycle de vie est loin d’être insignifiant, il reste meilleur que celui des voitures essence et diesel.",
+      "publishedAt": "2026-12-08T04:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:48:53.051406+00:00",
+      "topics": [
+        "Achat",
+        "Entretien",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Comparatif - Voitures d'occasion",
+      "url": "https://www.quechoisir.org/comparatif-voiture-occasion-n164888/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Le marché de la voiture d’occasion ne cesse de croître pour être désormais trois fois supérieur à celui de la voiture neuve. Les prix d’achat plus avantageux ne sont sûrement pas étrangers à cet engouement pour la seconde main. Ce test regroupe les voitures que nous avons précédemment testées, avec un protocole exigeant, et qui ne sont plus commercialisées en tant que véhicules neufs par les fabricants et les concessionnaires. Elles ont depuis été remplacées par une nouvelle génération ou la motorisation testée n’est plus disponible dans les catalogues des constructeurs. Attention, les résultats de ce test sont ceux obtenus avec les voitures neuves, nous ne les avons pas retestées d’occasion. Mais nos évaluations ainsi que nos avis d’experts vous permettront de disposer des informations nécessaires pour évaluer les performances des voitures au moment de leur mise en vente sur le marché du neuf.",
+      "publishedAt": "2026-12-08T04:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:48:53.051835+00:00",
+      "topics": [
+        "Achat"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Comparatif - Voitures citadines",
+      "url": "https://www.quechoisir.org/comparatif-voiture-citadine-n3/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Les citadines représentent le segment le plus vendu en France avec une importante part de marché pour les marques françaises (Renault, Citroën et Peugeot) qui placent 7 modèles (Clio, C3, 208…) parmi les 10 meilleures ventes. Le choix doit privilégier le côté pratique, la maniabilité et la facilité d'usage.",
+      "publishedAt": "2026-12-08T04:00:00+00:00",
+      "discoveredAt": "2026-12-08T16:58:24.813129+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
       "title": "Actualité - Péages autoroutiers - Une hausse plus forte que d’habitude",
       "url": "https://www.quechoisir.org/actualite-peages-autoroutiers-une-hausse-plus-forte-que-d-habitude-n179980/",
       "source": "Que Choisir",
@@ -44,20 +192,6 @@
       "publishedAt": "2026-12-08T03:00:00+00:00",
       "discoveredAt": "2026-12-08T05:16:24.959186+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-07T18:23:56+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
     },
     {
       "theme": "Auto",
@@ -132,19 +266,6 @@
       "publishedAt": "2026-12-07T11:15:00+00:00",
       "discoveredAt": "2026-12-07T15:52:29.051901+00:00",
       "topics": []
-    },
-    {
-      "theme": "Paie",
-      "title": "Montant net social 2027 : de nouveaux éléments à intégrer",
-      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/montant-net-social-2027-de-nouveaux-elements-a-integrer",
-      "source": "Éditions Tissot",
-      "sourceKind": "EXPERT PAIE",
-      "summary": "",
-      "publishedAt": "2026-12-07T10:00:00+00:00",
-      "discoveredAt": "2026-10-13T09:36:53.386601+00:00",
-      "topics": [
-        "Net social"
-      ]
     },
     {
       "theme": "Cuisine",
@@ -227,6 +348,17 @@
         "Économique",
         "Four"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-12-06T05:30:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -1266,17 +1398,6 @@
       "topics": [
         "Four"
       ]
-    },
-    {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-11-30T08:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
-      "topics": []
     },
     {
       "theme": "Paie",
@@ -2767,67 +2888,6 @@
       "summary": "Bien qu’elles soient moins répandues que les machines à capsules, les cafetières à expresso intégrant un broyeur à grains séduisent de plus en plus d'amateurs. Leur capacité à extraire les arômes de grands cafés est incontestable. Certaines sont « automatiques », c’est-à-dire qu’il suffit de placer sa tasse sous la buse et d’appuyer sur un bouton. D’autres sont « semi-automatiques » : une fois broyé, le café atterrit dans un percolateur (un infuseur), à vous de le tasser et de le mettre en place pour l’extraction. Concernant le coût de revient d'un expresso servi à l'unité, ces deux types de machines prennent l’avantage sur les cafetières à capsules ou à dosettes. En revanche, leur nettoyage est plus fastidieux, surtout si elles proposent des boissons lactées. Prévoyez un budget de 300 € minimum à l’achat et un peu d'espace dans la cuisine, car elles sont encombrantes.",
       "publishedAt": "2026-11-19T04:00:00+00:00",
       "discoveredAt": "2026-11-19T13:36:53.025244+00:00",
-      "topics": [
-        "Achat"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Comparatif - Voitures compactes",
-      "url": "https://www.quechoisir.org/comparatif-voiture-compacte-n1/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Les voitures compactes représentent un segment très convoité par tous les constructeurs et chacun y va de son modèle. Les versions les plus récentes (Volkswagen Golf, Renault Megane, Audi A3, Peugeot 308…) reçoivent désormais un équipement technologique relativement important et de nombreuses aides à la conduite (surveillance des angles morts, alerte de franchissement de ligne continue, régulateur de vitesse adaptatif…).",
-      "publishedAt": "2026-11-19T04:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:48:53.050711+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Comparatif - Voitures routières",
-      "url": "https://www.quechoisir.org/comparatif-voiture-routiere-n5/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Confortables et cossues, les routières permettent de voyager dans de très bonnes conditions. Les plus haut de gamme (Mercedes Classe C, BMW Série 3, Renault Laguna…) sont dotées d'équipements dernier cri (voiture connectée, climatisation 4 zones…) et leur ergonomie doit être irréprochable pour en maîtriser toutes les subtilités.",
-      "publishedAt": "2026-11-19T04:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:48:53.051040+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Comparatif - Voitures SUV et 4x4",
-      "url": "https://www.quechoisir.org/comparatif-voiture-4x4-suv-n9/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Baroudeurs ou plutôt urbains, les 4x4 (Land Rover Evoque, Mercedes Classe GLK, Nissan Pathfinder…) et SUV (Nissan Qashqai, Peugeot 3008, Volkswagen Tiguan…) se déclinent en diverses versions, courtes ou longues, permettant de transporter jusqu'à 7 personnes. Certains sont même proposés en version à deux ou quatre roues motrices (Dacia Duster, Ford, Kuga, BMW X3 et X5…).",
-      "publishedAt": "2026-11-19T04:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:48:53.051201+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Comparatif - Voitures électriques",
-      "url": "https://www.quechoisir.org/comparatif-voitures-electriques-n108194/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "L'interdiction de la vente de voitures neuves à moteur thermique en 2035 dans l'Union européenne a boosté le marché des voitures électriques. L’infrastructure des stations de recharge et l’autonomie encore limitée de la majorité des modèles disponibles méritent certes d’être améliorées, mais les avantages des voitures électriques sont de taille : pas d’émissions polluantes directes ni de gaz à effet de serre, coût à l’usage et entretien sensiblement inférieurs à ceux d’une voiture thermique, etc. Et même si leur bilan carbone sur le cycle de vie est loin d’être insignifiant, il reste meilleur que celui des voitures essence et diesel.",
-      "publishedAt": "2026-11-19T04:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:48:53.051406+00:00",
-      "topics": [
-        "Achat",
-        "Entretien",
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Comparatif - Voitures d'occasion",
-      "url": "https://www.quechoisir.org/comparatif-voiture-occasion-n164888/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Le marché de la voiture d’occasion ne cesse de croître pour être désormais trois fois supérieur à celui de la voiture neuve. Les prix d’achat plus avantageux ne sont sûrement pas étrangers à cet engouement pour la seconde main. Ce test regroupe les voitures que nous avons précédemment testées, avec un protocole exigeant, et qui ne sont plus commercialisées en tant que véhicules neufs par les fabricants et les concessionnaires. Elles ont depuis été remplacées par une nouvelle génération ou la motorisation testée n’est plus disponible dans les catalogues des constructeurs. Attention, les résultats de ce test sont ceux obtenus avec les voitures neuves, nous ne les avons pas retestées d’occasion. Mais nos évaluations ainsi que nos avis d’experts vous permettront de disposer des informations nécessaires pour évaluer les performances des voitures au moment de leur mise en vente sur le marché du neuf.",
-      "publishedAt": "2026-11-19T04:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:48:53.051835+00:00",
       "topics": [
         "Achat"
       ]
@@ -5434,19 +5494,6 @@
       "discoveredAt": "2026-11-03T17:59:02.108761+00:00",
       "topics": [
         "Économique"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "BYD. Des remises sur toute la gamme jusqu’à 13 400 €",
-      "url": "https://www.largus.fr/actualite-automobile/byd-des-remises-dans-toute-la-gamme-jusqua-13-400-e-40016070.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "BYD n'attend pas le Black Friday et propose un généreux bonus sur l’ensemble de ses modèles durant tout ce mois de novembre 2026. Le montant de la remise atteint 13 400 € sur le grand SUV électrique Tang. Quelques offres de LLD sans apport sont également au menu. Voici le détail par modèle.",
-      "publishedAt": "2026-11-03T16:34:00+00:00",
-      "discoveredAt": "2026-11-03T17:58:48.925319+00:00",
-      "topics": [
-        "Carburant"
       ]
     },
     {
@@ -9306,32 +9353,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Epoqu’auto 2026 : gagnez votre invitation grâce à notre jeu-concours",
-      "url": "https://www.largus.fr/actualite-automobile/epoquauto-2026-gagnez-votre-invitation-grace-a-notre-jeu-concours-40011837.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "À l’occasion de la 47e édition du Salon Epoqu’auto, L’argus vous offre votre billet d’entrée ! Pour gagner votre invitation pour le grand Salon lyonnais dédié à l’automobile ancienne, il vous suffit de répondre correctement à trois questions ! À vous de jouer…",
-      "publishedAt": "2026-10-09T15:00:00+00:00",
-      "discoveredAt": "2026-10-09T16:26:38.520067+00:00",
-      "topics": [
-        "Achat"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Essai Xpeng L03 Performance Ultra (2026). Un SUV pour technophiles",
-      "url": "https://www.largus.fr/actualite-automobile/essai-xpeng-l03-performance-ultra-2026-un-suv-pour-technophiles-40011009.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Avec le L03, la jeune marque Xpeng descend en gamme tout en conservant l’identité qu’elle s’est déjà forgée sur la technologie. Ce nouveau SUV fastback électrique de 4,65 m mise avant tout sur ses tarifs, son équipement et sa recharge efficace, malgré une architecture électrique en 400 V.",
-      "publishedAt": "2026-10-09T14:48:00+00:00",
-      "discoveredAt": "2026-10-09T16:26:38.520212+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "9 octobre 15h16 Harcèlement moral : le salarié a 2 ans pour agir en manquement de l’employeur à son obligation de prévention Social Jurisprudence",
       "url": "https://www.revue-fiduciaire.com/actualite/article/harcelement-moral-le-salarie-a-2-ans-pour-agir-en-manquement-de-l-employeur-a-son-obligation-de-prevention-16020a12-9401-8480-9a85-f579569c9568",
@@ -9351,17 +9372,6 @@
       "summary": "L’employeur a une obligation de prévention des agissements de harcèlement moral. Le salarié qui lui reproche d’avoir manqué à cette",
       "publishedAt": "2026-10-09T13:16:19+00:00",
       "discoveredAt": "2026-10-09T21:49:22.066799+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Enchères. R5 peu kilométrée, sportives oubliées et pistardes de prestige à Bruxelles ce 10 octobre",
-      "url": "https://www.largus.fr/actualite-automobile/encheres-r5-peu-kilometree-sportives-oubliees-et-pistardes-de-prestige-a-bruxelles-ce-10-octobre-40011851.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "La vente aux enchères Aguttes, qui se tiendra ce 10 octobre 2026 au musée Autoworld de Bruxelles, en Belgique, regorgera de pépites. D’une Porsche 906 restaurée à une Mercedes convertie en pick-up pour Fangio en passant par une Supercinq affichant 43 000 km, en voici quelques-unes.",
-      "publishedAt": "2026-10-09T12:52:00+00:00",
-      "discoveredAt": "2026-10-09T16:26:38.520345+00:00",
       "topics": []
     },
     {
