@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-08T16:59:01.221671+00:00",
+  "generated_at": "2026-12-09T02:50:52.710681+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-08T18:24:21+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Prêts en 15 minutes chrono avec une pâte feuilletée (ou à pizza) : 3 recettes de sapin qui sauvent votre apéro de Noël",
+      "url": "https://www.750g.com/prets-en-15-minutes-chrono-avec-une-pate-feuilletee-ou-a-pizza-3-recettes-de-sapin-qui-sauvent-votre-apero-de-noel-a44979.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Cette année pour le réveillon de Noël, préparez des apéritifs en rapport avec le thème grâce à ces 3 recettes de savoureux sapins ! Elles sont rapides, faciles à réaliser et très gourmandes pour que tout le monde se régale.",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "discoveredAt": "2026-12-09T02:50:41.258989+00:00",
+      "topics": [
+        "Rapide"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "BYD. Les remises jusqu’à 13 400 € sur toute la gamme reconduites en décembre",
@@ -11,20 +38,6 @@
       "publishedAt": "2026-12-08T16:57:00+00:00",
       "discoveredAt": "2026-11-03T17:58:48.925319+00:00",
       "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-08T15:24:01+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
         "Carburant"
       ]
     },
