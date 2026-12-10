@@ -1,6 +1,92 @@
 {
-  "generated_at": "2026-12-09T17:07:24.791968+00:00",
+  "generated_at": "2026-12-10T07:02:19.402360+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "Ai-je le droit de supprimer une prime résultant d'un usage d'entreprise ?",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/ai-je-le-droit-de-supprimer-une-prime-resultant-d-un-usage-d-entreprise",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-10T05:42:00+00:00",
+      "discoveredAt": "2026-12-10T07:01:43.792076+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Fermeture de l’entreprise pendant les fêtes de fin d’année : comment gérer les congés ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/7619-fermeture-entreprise-fetes-fin-annee-comment-gerer-conges.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Si l’employeur décide de fermer l’établissement pendant les fêtes de fin d'année, les salariés doivent obligatoirement poser leurs congés payés.",
+      "publishedAt": "2026-12-10T05:00:00+00:00",
+      "discoveredAt": "2026-12-10T07:01:34.798697+00:00",
+      "topics": [
+        "Congés"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Compte professionnel de prévention : les expositions 2026 à déclarer en DSN en janvier 2027",
+      "url": "https://www.legisocial.fr/actualites-sociales/8281-compte-professionnel-prevention-expositions-2026-declarer-dsn-janvier-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les expositions aux facteurs de risque du C2P constatées en 2026 sont à déclarer dans la DSN de décembre, à échéance du 5 ou du 15 janvier 2027 pour les contrats toujours en cours. Les départs en cours d’année suivent un calendrier distinct.",
+      "publishedAt": "2026-12-10T05:00:00+00:00",
+      "discoveredAt": "2026-12-10T07:01:34.798830+00:00",
+      "topics": [
+        "DSN"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Actualité - Des accessoires auto à imprimer chez soi",
+      "url": "https://www.quechoisir.org/actualite-des-accessoires-auto-a-imprimer-chez-soi-n180024/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Après Ford, le constructeur tchèque Skoda vient de mettre à disposition une bibliothèque de fichiers numériques destinés à produire des pièces grâce à une imprimante 3D. Les fichiers sont gratuits : il suffit de les télécharger et de disposer du matériel adéquat. Explications.",
+      "publishedAt": "2026-12-10T01:00:00+00:00",
+      "discoveredAt": "2026-12-10T07:01:47.167569+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Le jambon s’invite sur les tables de fête. Mais pas n’importe lequel ! Cette ancienne participante de Top Chef vous propose sa recette à tomber !",
+      "url": "https://www.750g.com/le-jambon-s-invite-sur-les-tables-de-fete-mais-pas-n-importe-lequel-cette-ancienne-participante-de-top-chef-vous-propose-sa-recette-a-tomber-a44996.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Et si on bousculait un peu les traditions pour votre repas de Noël ? Le jambon peut lui aussi se faire une place de choix sur les tables de fête, surtout lorsqu'il est sublimé par une recette originale. Une ancienne candidate de Top Chef nous partag1",
+      "publishedAt": "2026-12-09T21:00:00+00:00",
+      "discoveredAt": "2026-12-10T07:02:07.553426+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-09T18:23:56+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Land Rover Defender Electric (2207). Le célèbre 4x4 britannique va passer au 100 % électrique",
+      "url": "https://www.largus.fr/actualite-automobile/land-rover-defender-electric-2207-le-celebre-4x4-britannique-va-passer-au-100-electrique-40021161.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Apparue en 2020, la sixième génération du célèbre Land Rover Defender va se décliner en une inédite version 100 % électrique attendue courant 2027. Cette nouvelle déclinaison, qui pourrait être plus compacte que l’actuel Defender thermique, reprendra la nouvelle plate-forme EMA du futur Range Rover GT.",
+      "publishedAt": "2026-12-09T17:42:00+00:00",
+      "discoveredAt": "2026-12-10T07:01:46.527780+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
     {
       "theme": "Cuisine",
       "title": "4 idées d'entrées de Noël à moins de 20 euros sans cuisson et à préparer la veille (effet garanti)",
@@ -13,18 +99,15 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-09T15:23:52+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
+      "theme": "Paie",
+      "title": "9 décembre 16h13 PLFSS 2027 : le gouvernement entame sa série de recours à l'article 49 al. 3 de la Constitution Social Paye Autres sources LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/plfss-2027-le-gouvernement-entame-sa-serie-de-recours-a-l-article-49-al-3-de-la-constitution",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le Premier ministre Sébastien Lecornu a engagé la responsabilité du gouvernement sur l’article liminaire du projet de loi de",
+      "publishedAt": "2026-12-09T15:13:34+00:00",
+      "discoveredAt": "2026-12-10T07:01:37.317558+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -9440,19 +9523,6 @@
       "publishedAt": "2026-10-11T10:00:00+00:00",
       "discoveredAt": "2026-10-11T13:11:37.838390+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Actualité - Hyundai Ioniq 3 - Premières impressions",
-      "url": "https://www.quechoisir.org/actualite-hyundai-ioniq-3-premieres-impressions-n178706/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "La Hyundai Ioniq 3, ni tout à fait citadine, ni vraiment compacte, dispose de belles qualités routières. L’autonomie de cette voiture électrique est aussi appréciable. Reste un équipement restreint en entrée de gamme et un habitacle aux matériaux moins flatteurs qu'il n'y paraît.",
-      "publishedAt": "2026-10-11T01:00:00+00:00",
-      "discoveredAt": "2026-10-11T06:04:30.560400+00:00",
-      "topics": [
-        "Carburant"
-      ]
     },
     {
       "theme": "Cuisine",
