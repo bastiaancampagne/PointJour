@@ -1,6 +1,153 @@
 {
-  "generated_at": "2026-12-10T07:02:19.402360+00:00",
+  "generated_at": "2026-12-11T00:28:03.010281+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-10T18:23:53+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Android Automotive OS. Les propriétaires de voitures connectées risquent-ils un piratage de leur auto ?",
+      "url": "https://www.largus.fr/actualite-automobile/android-automotive-os-les-proprietaires-de-voitures-connectees-risquent-ils-un-piratage-de-leur-auto-40021444.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Google vient de déceler une faille importante sur Android Automotive OS, son système d’exploitation embarqué utilisé, notamment, par Ford, Honda, Hyundai, Nissan, Porsche, Renault et Volvo. Mais si les dangers de piratage sont réels, que risquent vraiment les propriétaires des modèles concernés ? Réponse…",
+      "publishedAt": "2026-12-10T17:21:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:29.006298+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Arrêt maladie et absence de visite de reprise",
+      "url": "https://www.legisocial.fr/jurisprudences-sociales/1712-arret-maladie-absence-visite-reprise.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Tant que l’employeur n’a pas organisé la visite de reprise, le contrat de travail demeure suspendu et l’absence du salarié ne peut pas justifier un licenciement",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:13.146740+00:00",
+      "topics": [
+        "IJSS",
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Pour un Noël en famille réussi, plus besoin de casser sa tirelire ! Le célèbre chef Marc Veyrat a la recette parfaite : un poulet à l’orange !",
+      "url": "https://www.750g.com/pour-un-noel-en-famille-reussi-plus-besoin-de-casser-sa-tirelire-le-celebre-chef-marc-veyrat-a-la-recette-parfaite-un-poulet-a-l-orange-a44995.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Et si le repas de Noël rimait avec gourmandise plutôt qu'avec dépenses extravagantes ? Le chef Marc Veyrat nous souffle une idée originale et surtout savoureuse avec son poulet à l'orange. Un plat généreux, aux jolies notes acidulées, qui devrait me1",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:51.830210+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "VTC. Courses insolites, pourboires records : les chiffres insolites d’Uber en France en 2026",
+      "url": "https://www.largus.fr/actualite-automobile/vtc-courses-insolites-pourboires-records-les-chiffres-insolites-duber-en-france-en-2026-40021387.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Plate-forme de voitures de transport avec chauffeur (VTC) numéro un en France, le géant américain Uber compile chaque année les chiffres les plus insolites de son activité dans l’Hexagone. Pourboires extravagants, trajets hors normes… découvrez les faits marquants de l'année 2026.",
+      "publishedAt": "2026-12-10T16:27:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:29.006479+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Prix Mercedes Classe C électrique (2026). 680 ch pour la nouvelle version AMG 53 4Matic",
+      "url": "https://www.largus.fr/actualite-automobile/prix-mercedes-classe-c-electrique-2026-680-ch-pour-la-nouvelle-version-amg-53-4matic-40021352.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Mercedes-AMG lance une première version sportive de la Classe C électrique. Cette variante 53 4Matic offre jusqu’à 680 ch et 666 km d’autonomie WLTP. La rivale de la BMW i3 gagne aussi une déclinaison 300, ce qui abaisse le prix d'entrée de gamme de l'allemande à 62 999 €.",
+      "publishedAt": "2026-12-10T15:22:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:29.006675+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "10 décembre 15h40 La désignation d'un « expert nouvelles technologies » ne nécessite pas de prouver le projet de l'employeur aurait un impact sur les conditions de travail Social Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/la-designation-d-un-expert-nouvelles-technologies-ne-necessite-pas-de-prouver-le-projet-de-l-employeur-aurait-un-impact-sur-les-conditions-de-travail",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "À propos d'un projet de déploiement d'un logiciel SIRH utilisant l'intelligence artificielle (IA), la Cour de cassation pose pour principe",
+      "publishedAt": "2026-12-10T14:40:46+00:00",
+      "discoveredAt": "2026-12-11T00:27:15.971820+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "10 décembre 14h57 Accès des chefs d'entreprise à l'épargne salariale : comment apprécier la condition d’effectif d’au moins un salarié ? Social Paye",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/acces-des-chefs-d-entreprise-a-l-epargne-salariale-comment-apprecier-la-condition-d-effectif-d-au-moins-un-salarie",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans les entreprises de 1 à moins de 250 salariés, le chef d'entreprise peut avoir accès aux dispositifs d'épargne salariale même s'il",
+      "publishedAt": "2026-12-10T13:57:57+00:00",
+      "discoveredAt": "2026-12-11T00:27:19.750093+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Si vous ne savez plus quoi cuisiner pour régaler petits et grands sans passer des heures en cuisine, ce curry végétarien devrait mettre tout le monde d’accord !",
+      "url": "https://www.750g.com/si-vous-ne-savez-plus-quoi-cuisiner-pour-regaler-petits-et-grands-sans-passer-des-heures-en-cuisine-ce-curry-vegetarien-devrait-mettre-tout-le-monde-d-accord-a44998.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Besoin d'une idée de repas végétarien facile, réconfortante et pleine de couleurs ? Ce curry de patates douces, épinards et champignons coche toutes les cases. Il se prépare dans une seule cocotte et parfume la cuisine en quelques minutes. Même les1",
+      "publishedAt": "2026-12-10T11:00:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:51.943751+00:00",
+      "topics": [
+        "Asiatique"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "10 décembre 09h47 Activité partielle et violences urbaines : le « zéro reste à charge » couvre désormais les manifestations entre le 17 octobre et le 11 décembre 2026 Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/activite-partielle-et-violences-urbaines-le-zero-reste-a-charge-couvre-desormais-les-manifestations-entre-le-17-octobre-et-le-11-decembre-2026",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Un décret publié au JO du 10 décembre 2026 étend le dispositif exceptionnel de prise en charge de l'activité partielle à 100 % (dit",
+      "publishedAt": "2026-12-10T08:47:19+00:00",
+      "discoveredAt": "2026-12-11T00:27:22.175814+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Essai Volkswagen ID. Cross vs Kia EV2 : quel est le meilleur petit SUV électrique ?",
+      "url": "https://www.largus.fr/actualite-automobile/essai-volkswagen-id-cross-vs-kia-ev2-quel-est-le-meilleur-petit-suv-electrique-40018684.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Après l'ID. Polo chez les citadines et avant l'ID. Tiguan chez les SUV compacts, Volkswagen propose cet inédit ID. Cross qui investit le segment des petits SUV électriques. Il va y retrouver la Renault 4 E-Tech, mais aussi l’un des modèles les plus pertinents de la catégorie, le très compact Kia EV2.",
+      "publishedAt": "2026-12-10T08:05:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:29.007068+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Action en justice du salarié suivie d’un licenciement : pas de précipitation dans l’engagement de la procédure",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/action-en-justice-du-salarie-suivie-dun-licenciement-pas-de-precipitation-dans-lengagement-de-la-procedure",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:24.944202+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
     {
       "theme": "Paie",
       "title": "Ai-je le droit de supprimer une prime résultant d'un usage d'entreprise ?",
@@ -40,6 +187,19 @@
     },
     {
       "theme": "Auto",
+      "title": "Guide d'achat - Comment choisir sa machine à laver",
+      "url": "https://www.quechoisir.org/guide-d-achat-lave-linge-n1829/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Le lave-linge est, avec le réfrigérateur, l’un des appareils électroménagers les plus présents dans les foyers. Plus de 94 % des Français en possèdent un. Et contrairement aux apparences, la « machine à laver » n’en finit pas d’innover. Lave-linge connecté, moteur Inverter, nettoyage ou défroissage vapeur, lavage par recirculation d’eau, distributeur automatique de lessive : telles sont les dernières innovations proposées par les fabricants. Face à l'éventail et au nombre de modèles proposés, le consommateur doit savoir s'y retrouver.",
+      "publishedAt": "2026-12-10T02:00:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:29.523295+00:00",
+      "topics": [
+        "Achat"
+      ]
+    },
+    {
+      "theme": "Auto",
       "title": "Actualité - Des accessoires auto à imprimer chez soi",
       "url": "https://www.quechoisir.org/actualite-des-accessoires-auto-a-imprimer-chez-soi-n180024/",
       "source": "Que Choisir",
@@ -48,6 +208,19 @@
       "publishedAt": "2026-12-10T01:00:00+00:00",
       "discoveredAt": "2026-12-10T07:01:47.167569+00:00",
       "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite des déchets - Découvrez le prix de la gestion des déchets ménagers autour de chez vous.",
+      "url": "https://www.quechoisir.org/carte-interactive-dechets-n102556/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "La gestion des déchets ménagers dans votre commune est-elle efficace ? Vérifiez la quantité de déchets éliminés et le coût du service de collecte et d’élimination des déchets ménagers dans votre commune ou aux alentours. Indiquez le code postal ou le nom de votre commune afin de visualiser les informations.",
+      "publishedAt": "2026-12-10T00:00:00+00:00",
+      "discoveredAt": "2026-12-11T00:27:29.524153+00:00",
+      "topics": [
+        "Achat"
+      ]
     },
     {
       "theme": "Cuisine",
@@ -62,21 +235,7 @@
     },
     {
       "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-09T18:23:56+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Land Rover Defender Electric (2207). Le célèbre 4x4 britannique va passer au 100 % électrique",
+      "title": "Land Rover Defender Electric (2027). Le célèbre 4x4 britannique va passer au 100 % électrique",
       "url": "https://www.largus.fr/actualite-automobile/land-rover-defender-electric-2207-le-celebre-4x4-britannique-va-passer-au-100-electrique-40021161.html",
       "source": "L’Argus",
       "sourceKind": "PRESSE AUTO",
@@ -9425,82 +9584,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Citroën 2 CV Concept (2026). A bord (ou presque) de la future citadine électrique rétro à 15 000 €",
-      "url": "https://www.largus.fr/actualite-automobile/citroen-2-cv-concept-2026-a-bord-ou-presque-de-la-future-citadine-electrique-retro-a-15-000-e-40010840.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Juste avant sa présentation au Mondial de Paris 2026 du 12 au 18 octobre, L’argus a pu approcher la Citroën 2 CV Concept. Celle-ci annonce le retour de la plus célèbre auto des chevrons à travers une nouvelle génération 100 % électrique qui sera proposée fin 2028 dès 15 000 €. Revue de détail.",
-      "publishedAt": "2026-10-11T17:00:00+00:00",
-      "discoveredAt": "2026-10-11T18:13:28.581950+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Peugeot RCZ Vision (2026). Le coupé au lion renaît à travers un concept technologique",
-      "url": "https://www.largus.fr/actualite-automobile/peugeot-rcz-vision-2026-le-coupe-au-lion-renait-a-travers-un-concept-technologique-40011974.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Peugeot lève le voile sur le RCZ Vision, un concept de GT électrique qui revisite le coupé RCZ ayant tiré sa révérence fin 2015. Avec son design affûté et ses technologies de pointe au service de la conduite et de la charge ultra-rapide, il constitue un laboratoire de choix pour la marque tricolore.",
-      "publishedAt": "2026-10-11T17:00:00+00:00",
-      "discoveredAt": "2026-10-11T18:13:28.582152+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Peugeot E-T16 Concept (2026). Un show-car radical en hommage à la mythique 205 T16",
-      "url": "https://www.largus.fr/actualite-automobile/peugeot-e-t16-concept-2026-un-show-car-radical-en-hommage-a-la-mythique-205-t16-40011104.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Peugeot dévoile l'E-T16 Concept, réinterprétation moderne de la mythique 205 T16 double championne du monde des rallyes dans les années 1980. L’argus vous propose de découvrir ce show-car électrique spectaculaire de plus de 800 ch qui sera l'une des attractions du stand de la marque au lion au Mondial de Paris 2026.",
-      "publishedAt": "2026-10-11T17:00:00+00:00",
-      "discoveredAt": "2026-10-11T18:13:28.582326+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Alfa Romeo Cuorerosso (2026). Découverte du concept de berline sportive à Paris",
-      "url": "https://www.largus.fr/actualite-automobile/alfa-romeo-cuorerosso-2026-un-concept-de-berline-sportive-pour-renaitre-a-paris-40012223.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Alfa Romeo présente pour le Mondial de Paris 2026 le concept Cuorerosso, une berline sportive hybride annonçant le style et l’offre mécanique de ses prochains modèles. Avec lui, le constructeur premium italien fait entrer ses fondamentaux dans une nouvelle ère. L'argus fait le tour du propriétaire.",
-      "publishedAt": "2026-10-11T17:00:00+00:00",
-      "discoveredAt": "2026-10-11T18:13:28.582489+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Fiat Multiplay (2026). Revue de détail de ce Multipla à la fois monospace, SUV et pick-up",
-      "url": "https://www.largus.fr/actualite-automobile/fiat-multiplay-2026-le-retour-du-multipla-en-version-3-en-1-40012331.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Fiat profite du Mondial de l’auto (du 12 au 18 octobre 2026) pour dévoiler le Multiplay. L'argus vous présente ce mélange de monospace, de SUV et de pick-up. Cette vision moderne du Multipla est présentée comme un laboratoire d’idées et non comme un futur modèle de série. Dommage ?",
-      "publishedAt": "2026-10-11T17:00:00+00:00",
-      "discoveredAt": "2026-10-11T18:13:28.582635+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "DS F3ver concept (2026). Premier contact avec la future compacte DS N°3",
-      "url": "https://www.largus.fr/actualite-automobile/ds-f3ver-concept-2026-premier-contact-avec-la-future-compacte-ds-n3-40010451.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Avant sa révélation au Mondial de Paris, L’argus vous présente le concept DS F3ver. Cette grande citadine électrique annonce la future N°3 qui remplacera l'actuel SUV DS 3. La marque reviendra à une carrosserie qui lui avait réussi, tout en renouvelant son style. La DS N°3 est attendue fin 2028 autour de 30 000 €.",
-      "publishedAt": "2026-10-11T17:00:00+00:00",
-      "discoveredAt": "2026-10-11T18:13:28.582791+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Cuisine",
       "title": "Oubliez la carbonara : ces pâtes crémeuses au pesto et à la burrata sont le plat réconfortant ultime",
       "url": "https://www.750g.com/oubliez-la-carbonara-ces-pates-cremeuses-au-pesto-et-a-la-burrata-sont-le-plat-reconfortant-ultime-a44688.htm",
@@ -13776,11 +13859,6 @@
       "theme": "Paie",
       "source": "URSSAF",
       "error": "Remote end closed connection without response"
-    },
-    {
-      "theme": "Paie",
-      "source": "Ministère du Travail",
-      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "theme": "Paie",
