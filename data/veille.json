@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-11T16:41:06.073027+00:00",
+  "generated_at": "2026-12-12T08:56:07.023373+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-12T07:24:27+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "5 idées de recettes pour un apéritif festif, gourmand et facile à préparer avec l’atelier Blini",
+      "url": "https://www.750g.com/5-idees-de-recettes-pour-un-aperitif-festif-gourmand-et-facile-a-preparer-avec-l-atelier-blini-a45009.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Les plus beaux apéritifs sont ceux que l'on partage sans compter. De la fraîcheur iodée du crabe aux notes boisées de la truffe blanche, en passant par la douceur du saumon et la finesse de la Saint-Jacques, l'atelier Blini a imaginé des créations a1",
+      "publishedAt": "2026-12-11T18:30:00+00:00",
+      "discoveredAt": "2026-12-12T08:55:45.246910+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Dacia Striker (2026). Le nouveau break SUV ne décroche que 3 étoiles aux tests Euro NCAP",
+      "url": "https://www.largus.fr/actualite-automobile/dacia-striker-2026-le-nouveau-break-suv-ne-decroche-que-3-etoiles-a-leuro-ncap-40021596.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "L’organisme Euro NCAP a publié sa dernière salve de tests de l’année 2026. Parmi les 18 véhicules éprouvés, 16 ont décroché la note maximale de 5 étoiles. En revanche, déception chez Dacia : comme le Duster et le Bigster en 2024, le Striker n’obtient que 3 étoiles. Explications…",
+      "publishedAt": "2026-12-11T17:17:00+00:00",
+      "discoveredAt": "2026-12-12T08:55:18.684945+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Nouveau Maserati Levante (2028). Un SUV de luxe multi-énergie pour relancer la marque",
@@ -29,17 +65,16 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-11T15:23:51+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "theme": "Paie",
+      "title": "11 décembre 16h45 Fait générateur des cotisations : précisions du BOSS sur l'opposabilité de sa nouvelle doctrine 2027 et les salariés sortis des effectifs Paye BOFIP et Circulaires BOSS",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/fait-generateur-des-cotisations-precisions-du-boss-sur-l-opposabilite-de-sa-nouvelle-doctrine-2027-et-les-salaries-sortis-des-effectifs",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Applicable en phase d’adaptation depuis le 1er juillet 2025, la nouvelle doctrine du Bulletin officiel de la sécurité sociale (BOSS) sur",
+      "publishedAt": "2026-12-11T15:45:00+00:00",
+      "discoveredAt": "2026-12-12T08:55:04.224804+00:00",
       "topics": [
-        "Achat",
-        "Carburant"
+        "Cotisations"
       ]
     },
     {
@@ -79,6 +114,17 @@
     },
     {
       "theme": "Paie",
+      "title": "11 décembre 12h09 AT/MP : en matière de faute inexcusable de l'employeur, la preuve est désormais partagée Social Paye Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/at-mp-en-matiere-de-faute-inexcusable-de-l-employeur-la-preuve-est-desormais-partagee",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Unifiant les positions de la chambre sociale et de la deuxième chambre civile, la Cour de cassation opère un revirement de jurisprudence",
+      "publishedAt": "2026-12-11T11:09:08+00:00",
+      "discoveredAt": "2026-12-12T08:55:06.927960+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
       "title": "Simplification du bulletin de paie : mesure repoussée au 1er janvier 2028",
       "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/simplification-du-bulletin-de-paie-mesure-repoussee",
       "source": "Éditions Tissot",
@@ -111,6 +157,17 @@
       "topics": [
         "Carburant"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking du midi",
+      "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-midi-faciles-pour-la-semaine-du-14-au-18-decembre-2026-9508/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-11T08:20:07.040000+00:00",
+      "discoveredAt": "2026-12-12T08:56:05.283250+00:00",
+      "topics": []
     },
     {
       "theme": "Paie",
@@ -147,6 +204,17 @@
       "summary": "Dans un arrêt du 25 novembre 2026, la Cour de cassation précise les modalités de calcul de la garantie d’évolution de la rémunération des représentants du personnel et des représentants syndicaux. Les salariés n’ayant bénéficié d’aucune augmentation doivent être intégrés dans le calcul de la moyenne des augmentations individuelles. Par ailleurs, le calcul doit être effectué en pourcentage et non en euros.",
       "publishedAt": "2026-12-11T05:00:00+00:00",
       "discoveredAt": "2026-12-11T16:39:12.154194+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking du soir",
+      "url": "https://www.cuisineaz.com/diaporamas/menu-batch-cooking-du-14-au-18-decembre-2026-10-recettes-du-soir-a-faire-en-1-h-seulement-9619/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-11T04:00:07.700000+00:00",
+      "discoveredAt": "2026-12-12T08:56:06.093278+00:00",
       "topics": []
     },
     {
@@ -414,6 +482,17 @@
       "topics": [
         "Carburant"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking Thermomix",
+      "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-soir-a-faire-au-thermomix-pour-la-semaine-du-14-au-18-decembre-2026-9507/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-09T13:00:07.140000+00:00",
+      "discoveredAt": "2026-12-12T08:56:06.919649+00:00",
+      "topics": []
     },
     {
       "theme": "Paie",
@@ -9451,19 +9530,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Comparatif - Pneus",
-      "url": "https://www.quechoisir.org/comparatif-pneus-n22697/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Les pneus d’une voiture se doivent de remplir pleinement leurs missions de sécurité, de confort et de performance. Et cela se complique en fonction des conditions météo. C’est pourquoi les manufacturiers proposent trois types de gommes différentes : les pneus été, les pneus hiver (conseillés en dessous des 7°C, et sur neige et verglas) et les pneus toutes saisons censés répondre à toutes les attentes. Nous testons ces 3 familles de pneus.",
-      "publishedAt": "2026-10-13T07:00:00+00:00",
-      "discoveredAt": "2026-10-13T17:42:47.006247+00:00",
-      "topics": [
-        "Pneus"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "NAF 2025 : ce qui change en DSN à partir de janvier 2027",
       "url": "https://www.legisocial.fr/actualites-sociales/8175-naf-2025-change-dsn-partir-janvier-2027.html",
@@ -9501,19 +9567,6 @@
       "topics": [
         "PMSS",
         "Cotisations"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Comment nous testons - Pneus - Le protocole",
-      "url": "https://www.quechoisir.org/comment-nous-testons-pneus-le-protocole-n22745/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Pour évaluer les performances des pneus, divers parcours et mesures sont réalisés sur revêtements secs et mouillés ainsi que sur de la neige et de la glace pour les pneus d’hiver et toutes saisons. Depuis 2023, une attention particulière est portée sur l’équilibre environnemental et plusieurs aspects liés au développement durable sont désormais pris en compte.",
-      "publishedAt": "2026-10-13T03:00:00+00:00",
-      "discoveredAt": "2026-10-13T17:42:46.668067+00:00",
-      "topics": [
-        "Pneus"
       ]
     },
     {
@@ -13944,27 +13997,12 @@
     },
     {
       "theme": "Paie",
-      "source": "Service-Public Pro",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "theme": "Paie",
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "theme": "Auto",
-      "source": "Service-Public",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
