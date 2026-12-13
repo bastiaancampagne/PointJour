@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:56:07.023373+00:00",
+  "generated_at": "2026-12-13T01:24:00.497934+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,10 +8,34 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-12T07:24:27+00:00",
+      "publishedAt": "2026-12-12T18:24:08+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Repas de Noël : quelles quantités prévoir par personne pour ne pas acheter trop ?",
+      "url": "https://www.750g.com/repas-de-noel-quelles-quantites-prevoir-par-personne-pour-ne-pas-acheter-trop-a45003.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Foie gras, volaille, accompagnements, fromage… Pour les fêtes, les quantités ont vite tendance à s'accumuler dans le panier. Pourtant, quelques repères simples permettent de régaler ses invités sans se retrouver avec des restes pendant des jours !",
+      "publishedAt": "2026-12-12T17:30:00+00:00",
+      "discoveredAt": "2026-12-13T01:23:47.463264+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Hyptec SSR (2026). A bord de la supercar électrique chinoise, reine du drift",
+      "url": "https://www.largus.fr/actualite-automobile/hyptec-ssr-2026-a-bord-de-la-supercar-electrique-chinoise-reine-du-drift-40021194.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Nous nous sommes glissés à bord de la Hyptec SSR, supercar électrique de plus de 1 200 ch produite par le groupe chinois GAC qui se lance actuellement en France. Ce coupé, détenteur d’un record de drift, peut-il menacer Ferrari et consorts ?",
+      "publishedAt": "2026-12-12T11:58:00+00:00",
+      "discoveredAt": "2026-12-13T01:23:26.919508+00:00",
+      "topics": [
         "Carburant"
       ]
     },
@@ -9464,17 +9488,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Actualité - Tests de sécurité des voitures Euro NCAP 2026 : le retour des boutons physiques",
-      "url": "https://www.quechoisir.org/actualite-tests-de-securite-des-voitures-euro-ncap-2026-le-retour-des-boutons-physiques-n178726/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "L’Euro NCAP, organisme indépendant qui évalue la sécurité des voitures, dont Que Choisir Ensemble est partenaire, dévoile trois nouveaux résultats. Ils concernent les Audi Q7, Kia EV2 et XPeng X9. Ils mettent en exergue un retour aux boutons physiques pour les fonctions essentielles à la conduite chez certains constructeurs.",
-      "publishedAt": "2026-10-14T01:00:00+00:00",
-      "discoveredAt": "2026-10-14T02:02:55.361638+00:00",
-      "topics": []
-    },
-    {
       "theme": "Cuisine",
       "title": "Devenez un vrai barista : 3 recettes de café maison faciles et ultra gourmandes dignes d'un coffee shop",
       "url": "https://www.750g.com/devenez-un-vrai-barista-3-recettes-de-cafe-maison-faciles-et-ultra-gourmandes-dignes-d-un-coffee-shop-a44721.htm",
@@ -9494,17 +9507,6 @@
       "summary": "Un employeur avait refusé d'organiser une réunion extraordinaire de la commission santé, sécurité et conditions de travail (CSSCT) du",
       "publishedAt": "2026-10-13T10:00:00+00:00",
       "discoveredAt": "2026-10-13T17:42:37.182902+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Mondial de l’auto 2026. Le stand Renault en photos et en vidéo",
-      "url": "https://www.largus.fr/actualite-automobile/mondial-de-lauto-2026-le-stand-renault-en-photos-et-en-video-40012073.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Renault voit les choses en grand au Mondial de Paris. Sur un espace de 2 500 m2, la marque française expose l’ensemble de sa gamme et met en avant plusieurs nouveautés, dont deux concepts-cars inédits : l’E-Space et la R8 Gordini. L’argus vous propose de découvrir ce stand en photos et en vidéo.",
-      "publishedAt": "2026-10-13T09:07:00+00:00",
-      "discoveredAt": "2026-10-13T09:37:01.083876+00:00",
       "topics": []
     },
     {
