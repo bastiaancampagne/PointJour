@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:24:00.497934+00:00",
+  "generated_at": "2026-12-13T14:44:24.245241+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,10 +8,23 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-12T18:24:08+00:00",
+      "publishedAt": "2026-12-13T12:24:05+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Actualité - Volkswagen ID.Cross - Premières impressions",
+      "url": "https://www.quechoisir.org/actualite-volkswagen-id-cross-premieres-impressions-n180108/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Volkswagen continue le déploiement de sa nouvelle gamme de voitures électriques ID et propose désormais un SUV urbain, l’ID.Cross. Techniquement proche de la citadine ID.Polo, il affiche une belle qualité de fabrication et offre de bonnes prestations routières. Intéressant en version de base, il devient cher en finition haute.",
+      "publishedAt": "2026-12-13T02:00:00+00:00",
+      "discoveredAt": "2026-12-13T14:43:37.208185+00:00",
+      "topics": [
         "Carburant"
       ]
     },
@@ -9368,19 +9381,6 @@
     },
     {
       "theme": "Auto",
-      "title": "Citroën 2 CV Fourgonnette Concept (2026). L’utilitaire urbain, rétro et électrique à Paris",
-      "url": "https://www.largus.fr/actualite-automobile/citroen-2-cv-fourgonnette-concept-2026-lutilitaire-urbain-retro-et-electrique-a-paris-40012742.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Citroën expose une version Fourgonnette de la 2 CV Concept au Mondial de Paris 2026, préfigurant ce que pourrait être une version utilitaire de la future citadine électrique néo-rétro. Détails de design, contraintes d’un modèle de série… L’argus vous en dévoile les secrets.",
-      "publishedAt": "2026-10-14T14:18:00+00:00",
-      "discoveredAt": "2026-10-14T18:46:58.783134+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
       "title": "Cadmium dans les engrais : abaissement des seuils autorisés à partir de 2027",
       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19091",
       "source": "Service-Public",
@@ -9389,19 +9389,6 @@
       "publishedAt": null,
       "discoveredAt": "2026-10-14T13:53:59.564259+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Essai Hyundai Ioniq 3 (2026). Faut-il craquer pour cette atypique citadine ?",
-      "url": "https://www.largus.fr/actualite-automobile/essai-hyundai-ioniq-3-2026-faut-il-craquer-pour-cette-originale-citadine-electrique-40012219.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "La gamme électrique de Hyundai s’élargit avec l’arrivée de cette inédite Ioniq 3, qui se positionne comme une grande citadine à l’autonomie WLTP généreuse (jusqu’à 500 km). Le style décalé rappelle que le coréen aime sortir des sentiers battus.",
-      "publishedAt": "2026-10-14T13:07:00+00:00",
-      "discoveredAt": "2026-10-14T13:54:04.717078+00:00",
-      "topics": [
-        "Carburant"
-      ]
     },
     {
       "theme": "Cuisine",
@@ -9413,19 +9400,6 @@
       "publishedAt": "2026-10-14T12:00:05.050000+00:00",
       "discoveredAt": "2026-10-16T17:35:11.970901+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Renault 4 E-Tech (2026). Autonomie en hausse, nouvelle version et série spéciale Roland-Garros",
-      "url": "https://www.largus.fr/actualite-automobile/renault-4-e-tech-2026-autonomie-en-hausse-nouvelle-version-et-serie-speciale-roland-garros-40012745.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "À l’occasion du Mondial de Paris 2026, la Renault 4 E-Tech fait évoluer son catalogue. Au programme : autonomie en hausse, finition d’accès inédite et introduction de la série spéciale Roland-Garros. Les commandes de la nouvelle gamme du SUV urbain sont ouvertes.",
-      "publishedAt": "2026-10-14T10:23:00+00:00",
-      "discoveredAt": "2026-10-14T13:54:04.717231+00:00",
-      "topics": [
-        "Achat"
-      ]
     },
     {
       "theme": "Paie",
