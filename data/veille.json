@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-13T14:44:24.245241+00:00",
+  "generated_at": "2026-12-14T05:49:45.310062+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "Nouveau calcul montant net social (MNS) 2027 : le décret est publié",
+      "url": "https://www.legisocial.fr/actualites-sociales/8289-nouveau-calcul-montant-net-social-mns-2027-decret-publie.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le décret réformant le calcul du montant net social est paru au Journal officiel du 5 décembre 2026. Quelles sont les nouvelles règles de calcul applicables au 1er janvier 2027 et quelles conséquences pour la gestion de la paie ?",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "discoveredAt": "2026-12-14T05:48:48.880136+00:00",
+      "topics": [
+        "Net social"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Pots et repas de fin d’année : pourquoi et comment limiter les risques liés à l’alcool ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/7621-pots-repas-fin-annee-comment-limiter-risques-lies-alcool.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les pots organisés dans l'entreprise à l'occasion des fêtes de fin d’année sont soumis à l’obligation de sécurité de l’employeur (art. L 4121-1 CTT). En cas de consommation excessive, la loi prévoit jusqu’à 10 000 € d’amende par salarié et la responsabilité pénale en cas d’accident. Découvrez les mesures concrètes à inscrire dans le règlement intérieur ou par note de service pour limiter les risques d’ivresse au travail.",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "discoveredAt": "2026-12-14T05:48:48.880304+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Enquête - Permis de conduire - Les seniors bientôt soumis à un contrôle ?",
+      "url": "https://www.quechoisir.org/enquete-permis-de-conduire-les-seniors-bientot-soumis-a-un-controle-n180028/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Faut-il vérifier plus régulièrement l’aptitude des conducteurs âgés à prendre le volant ? Une directive européenne prévoit de nouvelles règles pour tous les automobilistes, avec la possibilité de contrôles dès 65 ans. Une évolution qui relance le débat sur la sécurité routière, l’autonomie des personnes âgées et leur liberté de se déplacer.",
+      "publishedAt": "2026-12-14T02:00:00+00:00",
+      "discoveredAt": "2026-12-14T05:49:06.349322+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,12 +43,23 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-13T12:24:05+00:00",
+      "publishedAt": "2026-12-13T18:23:54+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Le ragoût de chevreuil : le plat mijoté qui change de la dinde à Noël",
+      "url": "https://www.750g.com/le-ragout-de-chevreuil-le-plat-mijote-qui-change-de-la-dinde-a-noel-a45005.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Longuement marinée au vin rouge, cette viande de gibier révèle toute sa finesse après une cuisson douce. Avec quelques pleurotes et une sauce généreuse, ce plat pourrait bien devenir la belle surprise de votre repas de fête. Mais quel est le secret1",
+      "publishedAt": "2026-12-13T17:30:00+00:00",
+      "discoveredAt": "2026-12-14T05:49:32.916195+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -9344,20 +9390,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Actualité - Les Français face à l’inflation : vers de grands renoncements",
-      "url": "https://www.quechoisir.org/actualite-les-francais-face-a-l-inflation-vers-de-grands-renoncements-n178738/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Un prix de l’essence et du diesel à 2,20 €/l voire 2,40 €/l, un prix du fioul une fois et demie celui de l’année précédente quand le tarif du gaz progresse de plus de 20 % en un trimestre, alors que les prix des denrées alimentaires tutoient toujours les sommets : jamais la question des prix n’aura autant préoccupé les consommateurs. Dans ce contexte, l’Observatoire de la consommation de Que Choisir a sondé les Français sur leurs difficultés, mais aussi sur leur manière de s’adapter à cette inflation galopante.",
-      "publishedAt": "2026-10-15T01:30:00+00:00",
-      "discoveredAt": "2026-10-15T01:37:45.496606+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "Retraites complémentaires Agirc-Arrco : une revalorisation de +1,4 % au 1er novembre 2026",
       "url": "https://www.agirc-arrco.fr/nous-connaitre/nos-actualites/retraites-complementaires-agirc-arrco-une-revalorisation-de-14-au-1er-novembre-2026/",
@@ -9366,17 +9398,6 @@
       "summary": "Chaque année, le Conseil d’administration de la fédération Agirc-Arrco décide du niveau de revalorisation des retraites complémentaires des salariés du secteur privé.",
       "publishedAt": "2026-10-14T16:19:08+00:00",
       "discoveredAt": "2026-10-14T18:46:36.979865+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Déjà 178 véhicules d’intervention percutés en 2026 : Vinci Autoroutes sensibilise le public du Mondial de l’auto",
-      "url": "https://www.largus.fr/actualite-automobile/deja-178-vehicules-dintervention-percutes-en-2026-vinci-autoroutes-sensibilise-le-public-au-mondial-de-lauto-40012590.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "En 2026, 178 véhicules d’intervention ont déjà été heurtés, dont 36 sur le seul réseau géré par Vinci Autoroutes. Cela représente près d'un véhicule patrouilleur accidenté par semaine. Présent au Mondial de l’auto 2026, l’opérateur entend sensibiliser le public au respect des corridors de sécurité.",
-      "publishedAt": "2026-10-14T15:19:00+00:00",
-      "discoveredAt": "2026-10-14T18:46:58.782999+00:00",
       "topics": []
     },
     {
@@ -13979,6 +14000,11 @@
     {
       "theme": "Auto",
       "source": "ADEME",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
