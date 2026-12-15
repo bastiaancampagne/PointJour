@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:20:40.607434+00:00",
+  "generated_at": "2026-12-15T21:55:59.150180+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,12 +8,177 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-14T18:23:50+00:00",
+      "publishedAt": "2026-12-15T18:24:05+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Sablés de Noël à l'Airfryer : le secret pour une cuisson express et inratable (sans allumer le four)",
+      "url": "https://www.750g.com/sables-de-noel-a-l-airfryer-le-secret-pour-une-cuisson-express-et-inratable-sans-allumer-le-four-a45015.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "La préparation de petits sablés de Noël est une tradition dans de nombreuses maisons. On fait généralement cela en famille, mais le résultat n'est pas toujours au rendez-vous. Voici une recette inrâtable, qui ne demande même pas d'allumer votre four.",
+      "publishedAt": "2026-12-15T16:00:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:43.762552+00:00",
+      "topics": [
+        "Rapide",
+        "Four"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Airbags Takata. Stellantis va indemniser des propriétaires de véhicules ayant fait l’objet d’un stop drive",
+      "url": "https://www.largus.fr/actualite-automobile/airbags-takata-stellantis-va-indemniser-des-proprietaires-de-vehicules-ayant-fait-lobjet-dun-stop-drive-40022114.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Le groupe Stellantis et Que Choisir Ensemble (ex-UFC-Que Choisir) viennent de conclure un accord pour l’indemnisation des possesseurs de véhicules équipés d’airbags Takata ayant fait l’objet d’un stop drive. Lumière sur le montant de ce dédommagement et sur les conditions pour y prétendre.",
+      "publishedAt": "2026-12-15T15:48:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:21.180067+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "15 décembre 12h29 Accident du travail d’un salarié n'ayant pas signé son CDD : la faute inexcusable reste présumée Social Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/accident-du-travail-d-un-salarie-n-ayant-pas-signe-son-cdd-la-faute-inexcusable-reste-presumee",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La faute inexcusable de l’employeur est présumée quand un salarié en CDD, exposé à un risque pour sa santé et sa sécurité, a un",
+      "publishedAt": "2026-12-15T11:29:50+00:00",
+      "discoveredAt": "2026-12-15T21:55:15.579971+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "CDD non signé et accident du travail",
+      "url": "https://www.legisocial.fr/jurisprudences-sociales/1713-cdd-signe-accident-travail.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L’employeur ne peut pas invoquer l’absence de signature d’un CDD par le salarié pour écarter une présomption de faute inexcusable en cas d’accident du travail sur un poste à risques",
+      "publishedAt": "2026-12-15T11:00:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:12.217218+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Et si on faisait un Noël sans viande ni poisson ? Voici un menu végétarien qui donne envie",
+      "url": "https://www.750g.com/et-si-on-faisait-un-noel-sans-viande-ni-poisson-voici-un-menu-vegetarien-qui-donne-envie-a45008.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Et si le repas de Noël se passait de viande et de poisson ? Des petites bouchées à partager aux plats généreux, il existe mille façons de composer un menu festif et gourmand. Voici nos idées pour surprendre vos invités !",
+      "publishedAt": "2026-12-15T10:00:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:43.853625+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Stéphan Barral (1971-2026). Le designer Alpine et le complice de L’argus s’en est allé",
+      "url": "https://www.largus.fr/actualite-automobile/stephan-barral-1971-2026-le-designer-alpine-et-le-complice-de-largus-sen-est-alle-40021955.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Le designer automobile de l'équipe Alpine, Stéphan Barral, également photographe chasseur de prototypes, est décédé. L’A110 moderne lui doit beaucoup, et L’argus a pu vous révéler de très nombreux scoops grâce à ses clichés.",
+      "publishedAt": "2026-12-15T07:52:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:21.180353+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Réforme des titres restaurant : dématérialisation, courses alimentaires pérennisées et fin des avantages pour les employeurs",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/reforme-des-titres-restaurant-perennisation-de-leur-usage-etendu-et-fin-des-remises-commerciales-accordees-par-les-emetteurs",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-15T07:15:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:18.217522+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Géolocalisation des salariés : un outil de contrôle strictement encadré",
+      "url": "https://www.legisocial.fr/actualites-sociales/8250-geolocalisation-salaries-outil-controle-strictement-encadre.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La géolocalisation des véhicules professionnels constitue aujourd’hui un outil largement utilisé par les entreprises pour organiser les déplacements de leurs salariés, sécuriser les véhicules ou contrôler certaines prestations. Toutefois, en raison de l’atteinte qu’elle porte à la vie privée et aux libertés individuelles, sa mise en œuvre est soumise à des conditions particulièrement strictes.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:12.217339+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Cotisation accident du travail 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisation-accident-travail-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le dernier taux net moyen national de cotisation AT/MP connu s’élève à 2,08 %. Le taux applicable à chaque entreprise dépend notamment de son effectif, de son activité et de sa sinistralité. Découvrez les règles de tarification des accidents du travail et maladies professionnelles en 2027, les nouveaux principes du taux unique et un exemple de calcul de la cotisation patronale.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:12.217433+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Cotisation OPPBTP 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisation-oppbtp-2027-taux-entreprises-btp.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2026, le taux de cotisation OPPBTP est fixé à 0,11 % des salaires bruts, indemnités de congés payés comprises, dans l'attente de sa revalorisation en 2027. Pour les entreprises du BTP qui font appel à des intérimaires, la contribution est calculée sur la base d’un salaire horaire de référence de 14,91 € (valeur 2026). Découvrez les règles de calcul de cette cotisation patronale.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:12.217522+00:00",
+      "topics": [
+        "Cotisations",
+        "Congés"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "La Cour de cassation annule les conventions collectives du Bâtiment du 14 décembre 2020 !",
+      "url": "https://www.legisocial.fr/actualites-sociales/8290-cour-cassation-annule-conventions-collectives-batiment-14-decembre-2020.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Par un arrêt publié au Bulletin le 9 décembre 2026, la Cour de cassation met un terme à plusieurs années de contentieux dans le secteur du bâtiment en confirmant l'annulation des deux conventions collectives nationales signées le 14 décembre 2020.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:12.217608+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "DSN et cotisations Agirc-Arrco : le code 142 reste attendu en cas de suspension du contrat",
+      "url": "https://www.legisocial.fr/actualites-sociales/8291-dsn-cotisations-agirc-arrco-code-142-reste-attendu-cas-suspension-contrat.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Net-entreprises précise les modalités déclaratives des cotisations Agirc-Arrco en cas de suspension du contrat de travail et corrige ses exemples concernant l’identifiant de l’organisme de protection sociale à renseigner en DSN.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:12.217688+00:00",
+      "topics": [
+        "DSN",
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Conseils - Airbags Takata - Nos réponses à vos questions concernant l’accord Que Choisir Ensemble-Stellantis",
+      "url": "https://www.quechoisir.org/conseils-airbags-takata-nos-reponses-a-vos-questions-concernant-l-accord-que-choisir-ensemble-stellantis-n180180/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Vous trouverez ci-dessous des réponses aux principales questions que vous pourriez vous poser sur les démarches à suivre pour participer à l’accord conclu entre Que Choisir Ensemble (anciennement UFC-Que Choisir) et le Groupe Stellantis pour l’indemnisation de différents préjudices subis en conséquence de l’immobilisation de votre véhicule dans le cadre des campagnes de rappel d’airbags de la marque Takata.",
+      "publishedAt": "2026-12-15T04:00:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:22.097589+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Action Que Choisir Ensemble - Airbags Takata - Que Choisir Ensemble et Stellantis concluent un accord pour indemniser les consommateurs concernés par les Stop Drive en France",
+      "url": "https://www.quechoisir.org/action-que-choisir-ensemble-airbags-takata-que-choisir-ensemble-et-stellantis-concluent-un-accord-pour-indemniser-les-consommateurs-concernes-par-les-stop-drive-en-france-n180160/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Dans le cadre de l’action de groupe engagée par Que Choisir Ensemble (anciennement UFC-Que Choisir) en juillet 2025 devant le Tribunal judiciaire de Paris, Que Choisir Ensemble et Stellantis annoncent la conclusion d’un accord destiné à indemniser les consommateurs concernés par les mesures d’immobilisation des véhicules (Stop Drive) mises en place en France lors de la campagne de rappel des airbags Takata.",
+      "publishedAt": "2026-12-15T03:50:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:22.097716+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -9130,17 +9295,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Mondial de Paris 2026. Petit guide du visiteur pressé",
-      "url": "https://www.largus.fr/actualite-automobile/mondial-de-paris-2026-petit-guide-du-visiteur-presse-40013397.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Jusqu’au 18 octobre, la 91e édition du Mondial de l’Auto de Paris réunit plus de 60 constructeurs dans cinq halls. L’argus vous a concocté un guide du « visiteur pressé » pour découvrir les nouveautés, optimiser votre temps sur place et ménager vos pieds. La visite commence à l’entrée principale A2.",
-      "publishedAt": "2026-10-16T18:52:00+00:00",
-      "discoveredAt": "2026-10-16T21:27:08.504103+00:00",
-      "topics": []
-    },
-    {
       "theme": "Cuisine",
       "title": "Faciles et économiques : les meilleures recettes pour sublimer la patate douce cet automne",
       "url": "https://www.750g.com/faciles-et-economiques-les-meilleures-recettes-pour-sublimer-la-patate-douce-cet-automne-a44728.htm",
@@ -9151,19 +9305,6 @@
       "discoveredAt": "2026-10-16T17:34:56.146686+00:00",
       "topics": [
         "Économique"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Tesla Roadster (2028). La nouvelle sportive électrique américaine capable de voler enfin dévoilée",
-      "url": "https://www.largus.fr/actualite-automobile/tesla-roadster-2028-la-nouvelle-sportive-electrique-americaine-capable-de-voler-enfin-devoilee-40013268.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Tesla lève enfin le voile sur son nouveau Roadster. Annoncé il y a neuf ans déjà, le modèle signe un retour remarqué en promettant de défier les lois de la gravité et de battre (presque) tous les records. Découvrez-le en détail avant son lancement prévu courant 2028.",
-      "publishedAt": "2026-10-16T14:58:00+00:00",
-      "discoveredAt": "2026-10-16T17:34:29.493794+00:00",
-      "topics": [
-        "Carburant"
       ]
     },
     {
@@ -9230,19 +9371,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Essai Volkswagen ID. Polo face à la Renault 5 E-Tech : laquelle est la meilleure citadine électrique ?",
-      "url": "https://www.largus.fr/actualite-automobile/essai-volkswagen-id-polo-face-a-la-renault-5-e-tech-laquelle-est-la-meilleure-citadine-electrique-40012121.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Compacte et habitable, la nouvelle Volkswagen ID. Polo met les petits plats dans les grands pour bousculer la plus vendue des citadines électriques. La Renault 5 E-Tech ne va pourtant pas lui faciliter la tâche avec des arguments toujours aussi solides.",
-      "publishedAt": "2026-10-16T10:12:00+00:00",
-      "discoveredAt": "2026-10-16T12:39:17.125856+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Cuisine",
       "title": "Courges d'automne : nos astuces pour les cuisiner sans se ruiner avec les produits U Bleu-Blanc-Cœur",
       "url": "https://www.cuisineaz.com/articles/courges-d-automne-nos-astuces-pour-les-cuisiner-sans-se-ruiner-avec-les-produits-u-bleu-blanc-coeur-21926.aspx",
@@ -9262,17 +9390,6 @@
       "summary": "Il y a des plats du dimanche qu'on refait sans même y réfléchir. Celui-là en fait partie depuis qu'on a découvert le geste du déglaçage à la crème légère U Bleu...",
       "publishedAt": "2026-10-16T09:38:32.740000+00:00",
       "discoveredAt": "2026-10-16T12:40:13.983659+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Mondial de l’auto 2026. Citroën récompense L’argus pour ses illustrations de la 2 CV Concept",
-      "url": "https://www.largus.fr/actualite-automobile/mondial-de-lauto-2026-citroen-recompense-largus-pour-ses-illustrations-de-la-2cv-concept-40013115.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "L’équipe de design de Citroën a récompensé les médias ayant publié les meilleures illustrations de la 2CV avant la présentation officielle du concept au Mondial de l’auto 2026. L’argus décroche la première place devant Auto Moto et Auto Plus grâce aux croquis réalisés par Jean-François Hubert.",
-      "publishedAt": "2026-10-16T09:30:00+00:00",
-      "discoveredAt": "2026-10-16T12:39:17.125991+00:00",
       "topics": []
     },
     {
@@ -14069,11 +14186,6 @@
     {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
