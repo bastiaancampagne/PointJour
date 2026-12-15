@@ -1,6 +1,144 @@
 {
-  "generated_at": "2026-12-14T05:49:45.310062+00:00",
+  "generated_at": "2026-12-15T02:20:40.607434+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-14T18:23:50+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Contrôle technique. Voici les nouvelles règles qui vont s’appliquer partout en Europe",
+      "url": "https://www.largus.fr/actualite-automobile/controle-technique-voici-les-nouvelles-regles-qui-vont-sappliquer-partout-en-europe-40021792.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Le Parlement et le Conseil de l’Union européenne viennent de parvenir à un accord sur la réforme du contrôle technique. L’argus fait le point sur ces évolutions visant principalement à renforcer les contrôles technologiques et la lutte contre la fraude au kilométrage sur le Vieux Continent.",
+      "publishedAt": "2026-12-14T17:32:00+00:00",
+      "discoveredAt": "2026-12-15T02:20:01.868610+00:00",
+      "topics": [
+        "Contrôle technique"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "François-Régis Gaudry dévoile son menu de Noël idéal pour se régaler sans se ruiner",
+      "url": "https://www.750g.com/francois-regis-gaudry-devoile-son-menu-de-noel-ideal-pour-se-regaler-sans-se-ruiner-a45011.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Pas besoin de dépenser une fortune pour régaler vos convives à Noël ! Le journaliste gastronomique François-Régis Gaudry a partagé son menu idéal pour le réveillon.",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "discoveredAt": "2026-12-15T02:20:28.106841+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "14 décembre 16h45 Contrôle URSSAF : la CEDH condamne l'interdiction de principe faite au cotisant de produire des justificatifs pour la première fois en justice Social Paye Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/controle-urssaf-la-cedh-condamne-l-interdiction-de-principe-faite-au-cotisant-de-produire-des-justificatifs-pour-la-premiere-fois-en-justice-b2bba5ca-5eb1-463d-9e2c-053812f95ffc",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans un arrêt du 3 décembre 2026, la Cour européenne des droits de l’Homme (CEDH) a sanctionné la position de la Cour de cassation",
+      "publishedAt": "2026-12-14T15:45:00+00:00",
+      "discoveredAt": "2026-12-15T02:19:50.534277+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Essai Peugeot Partner Active M diesel (2026). La fourgonnette monoplace",
+      "url": "https://www.largus.fr/actualite-automobile/essai-peugeot-partner-active-m-diesel-2026-la-fourgonnette-monoplace-40020326.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Peugeot a revu l’entrée de gamme de sa fourgonnette Partner avec cette finition Active qui propose un aménagement intérieur plus pratique, entre siège passager Flexiseat et abandon de l’i-cockpit. Avant que la motorisation hybride n’arrive en 2027, nous l’avons testé muni du 1.5 diesel de 130 ch.",
+      "publishedAt": "2026-12-14T15:30:00+00:00",
+      "discoveredAt": "2026-12-15T02:20:01.868801+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "À Noël, ce fruit exotique fait son grand retour : voici comment le cuisiner autrement",
+      "url": "https://www.750g.com/a-noel-ce-fruit-exotique-fait-son-grand-retour-voici-comment-le-cuisiner-autrement-a45007.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "À Noël, il se glisse souvent dans les corbeilles de fruits, mais on le déguste rarement autrement que nature. Pourtant, ce petit fruit exotique réserve bien des surprises en cuisine !",
+      "publishedAt": "2026-12-14T14:30:00+00:00",
+      "discoveredAt": "2026-12-15T02:20:28.322450+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Prix des péages 2027. Jusqu’à 60 % d’augmentation chez Vinci ?",
+      "url": "https://www.largus.fr/actualite-automobile/prix-des-peages-2027-jusqua-60-daugmentation-chez-vinci-40021777.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "En réaction à la hausse prévue d’une taxe sur les concessions d’autoroutes en 2027, Vinci menace d’augmenter le prix de ses péages autoroutiers d’environ 30 à 60 % selon les réseaux. Actuellement, l’augmentation validée par le Gouvernement pour février prochain est de 2,52 %.",
+      "publishedAt": "2026-12-14T14:27:00+00:00",
+      "discoveredAt": "2026-12-15T02:20:01.868904+00:00",
+      "topics": [
+        "Achat"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "14 décembre 09h30 Vie personnelle du salarié : une attitude déloyale envers l'employeur justifie un licenciement pour faute grave Social Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/vie-personnelle-du-salarie-une-attitude-deloyale-envers-l-employeur-justifie-un-licenciement-pour-faute-grave",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La vie personnelle du salarié n'échappe pas toujours au pouvoir disciplinaire de l'employeur. Ce dernier peut reprocher une faute grave au",
+      "publishedAt": "2026-12-14T08:30:00+00:00",
+      "discoveredAt": "2026-12-15T02:19:53.332837+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "CDD qui se poursuit en CDI : l’indemnité de précarité est-elle due ?",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/cdd-qui-se-poursuit-en-cdi-l-indemnite-de-precarite-est-elle-due",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le salarié embauché sous CDD a droit, lorsque le CDD arrive à son terme, au versement d’une indemnité de fin de contrat également appelée prime de précarité. Celle-ci doit-elle être versée lorsque les relations contractuelles se poursuivent en CDI ? Existe-t-il des exceptions ?",
+      "publishedAt": "2026-12-14T08:20:00+00:00",
+      "discoveredAt": "2026-12-15T02:19:56.109128+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Volkswagen Golf 9 (2028). Une nouvelle génération thermique pour la compacte ?",
+      "url": "https://www.largus.fr/actualite-automobile/volkswagen-golf-9-2028-une-nouvelle-generation-thermique-pour-la-compacte-40021565.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Volkswagen aurait finalement décidé de développer une nouvelle Golf thermique, alors que la mise au point de l’ID. Golf électrique est à l’arrêt. La compacte serait inspirée de la Golf 4 dans son style et miserait sur plusieurs niveaux d’hybridation, y compris en version GTI.",
+      "publishedAt": "2026-12-14T07:27:00+00:00",
+      "discoveredAt": "2026-12-15T02:20:01.869013+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Le calendrier 2027 de versement des retraites Agirc-Arrco est disponible",
+      "url": "https://www.agirc-arrco.fr/nous-connaitre/nos-actualites/le-calendrier-2027-de-versement-des-retraites-agirc-arrco-est-disponible/",
+      "source": "Agirc-Arrco",
+      "sourceKind": "OFFICIEL",
+      "summary": "Les dates de paiement de la retraite complémentaire Agirc-Arrco pour l'année 2027 sont disponibles. Consultez le calendrier des versements.",
+      "publishedAt": "2026-12-14T07:19:56+00:00",
+      "discoveredAt": "2026-12-15T02:19:37.877761+00:00",
+      "topics": []
+    },
     {
       "theme": "Paie",
       "title": "Nouveau calcul montant net social (MNS) 2027 : le décret est publié",
@@ -27,6 +165,28 @@
     },
     {
       "theme": "Auto",
+      "title": "Comment nous testons - Multicuiseurs - Le protocole",
+      "url": "https://www.quechoisir.org/comment-nous-testons-multicuiseurs-le-protocole-n14607/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Les multicuiseurs, aussi appelés mijoteurs, remplacent au quotidien les ustensiles de cuisson : cocotte-minute, casserole, poêle, faitout, four, yaourtière et cuit-vapeur. La multitude de programmes automatiques qu’ils intègrent gère aussi bien la puissance de chauffe que la durée de cuisson. Une fois les ingrédients déposés et le programme lancé, plus besoin de rester à surveiller les fourneaux pendant des heures. Cet équipement continue d’évoluer. Notamment, la cuisson sous pression se généralise. Aux côtés de la vedette du secteur, le Moulinex Cookeo Touch Wifi, nous avons évalué un autre modèle connecté et d'autres modèles plus abordables.",
+      "publishedAt": "2026-12-14T04:00:00+00:00",
+      "discoveredAt": "2026-12-15T02:20:03.252108+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Comparatif - Multicuiseurs",
+      "url": "https://www.quechoisir.org/comparatif-multicuiseur-n807/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Les multicuiseurs, aussi appelés mijoteurs, remplacent au quotidien les ustensiles de cuisson : cocotte-minute, casserole, poêle, faitout, four, yaourtière et cuit-vapeur. La multitude de programmes automatiques qu’ils intègrent gère aussi bien la puissance de chauffe que la durée de cuisson. Une fois les ingrédients déposés et le programme lancé, plus besoin de rester à surveiller les fourneaux pendant des heures. Cet équipement continue d’évoluer. Notamment, la cuisson sous pression se généralise. Aux côtés de la vedette du secteur, le Moulinex Cookeo Touch Wifi, nous avons évalué un autre modèle connecté et d'autres modèles plus abordables.",
+      "publishedAt": "2026-12-14T04:00:00+00:00",
+      "discoveredAt": "2026-12-15T02:20:03.477357+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
       "title": "Enquête - Permis de conduire - Les seniors bientôt soumis à un contrôle ?",
       "url": "https://www.quechoisir.org/enquete-permis-de-conduire-les-seniors-bientot-soumis-a-un-controle-n180028/",
       "source": "Que Choisir",
@@ -35,20 +195,6 @@
       "publishedAt": "2026-12-14T02:00:00+00:00",
       "discoveredAt": "2026-12-14T05:49:06.349322+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-13T18:23:54+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
     },
     {
       "theme": "Cuisine",
@@ -540,6 +686,17 @@
       "summary": "Cette année, pas question de faire exploser votre budget pour régaler vos invités à Noël ! Voici quatre idées d'entrées festives à préparer dès la veille du réveillon.",
       "publishedAt": "2026-12-09T17:00:00+00:00",
       "discoveredAt": "2026-12-09T17:07:04.313506+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
       "topics": []
     },
     {
@@ -1038,17 +1195,6 @@
         "Économique",
         "Four"
       ]
-    },
-    {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-12-06T05:30:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
-      "topics": []
     },
     {
       "theme": "Auto",
@@ -9228,32 +9374,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Actualité - Scott Sweep - Que vaut le nouveau vélo électrique urbain de Scott ?",
-      "url": "https://www.quechoisir.org/actualite-scott-sweep-que-vaut-le-nouveau-velo-electrique-urbain-de-scott-n178766/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "La marque américaine Scott lance une nouvelle gamme de vélos électriques urbains. Baptisée Sweep, elle comprend 3 modèles, le Sweep 10, le Sweep 20 et le Sweep 20 Wave. Ces vélos plutôt bien équipés intègrent, comme le Moustache Lundi 27, le nouveau moteur Hub Line de Bosch, intégré au moyeu de la roue arrière. Nous avons pu essayer le Sweep 10, le plus sportif de la gamme. Premières impressions.",
-      "publishedAt": "2026-10-16T01:00:00+00:00",
-      "discoveredAt": "2026-10-16T01:33:25.708315+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Scoop Jeep Renegade. La 2e génération du SUV urbain s’annonce et s’illustre",
-      "url": "https://www.largus.fr/actualite-automobile/scoop-jeep-renegade-la-2e-generation-du-suv-urbain-sannonce-et-sillustre-40013146.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Jeep va finalement lancer une nouvelle génération de Renegade en Europe, où ce SUV urbain à succès a tiré sa révérence fin 2025. Cette deuxième mouture, qui partagera ses dessous avec le futur Peugeot 2008, sera proposée en hybride comme en électrique. Voici à quoi elle pourrait ressembler.",
-      "publishedAt": "2026-10-15T16:40:00+00:00",
-      "discoveredAt": "2026-10-15T18:27:58.864868+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Cuisine",
       "title": "Économique et ultra réconfortante : la vraie recette des lentilles mijotées aux légumes pour affronter l'automne",
       "url": "https://www.750g.com/economique-et-ultra-reconfortante-la-vraie-recette-des-lentilles-mijotees-aux-legumes-pour-affronter-l-automne-a44733.htm",
@@ -9264,19 +9384,6 @@
       "discoveredAt": "2026-10-15T18:28:24.966151+00:00",
       "topics": [
         "Économique"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Citroën 2 CV et Fourgonnette (2026). Le chef du design présente les concept-cars",
-      "url": "https://www.largus.fr/actualite-automobile/citroen-2-cv-et-fourgonnette-2026-le-chef-du-design-presente-les-concept-cars-40013095.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Pierre Leclercq, directeur du design de Citroën, nous explique en vidéo comment les concept-cars 2 CV et 2 CV Fourgonnette présents au Mondial de Paris 2026 ont été pensés. La citadine électrique de série à 15 000 € est prévue pour 2028. L’arrivée de sa variante utilitaire reste à sujette à caution.",
-      "publishedAt": "2026-10-15T14:25:00+00:00",
-      "discoveredAt": "2026-10-15T18:27:58.865026+00:00",
-      "topics": [
-        "Carburant"
       ]
     },
     {
@@ -9317,19 +9424,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Bison Futé. Les prévisions de trafic pour le premier week-end des vacances de la Toussaint",
-      "url": "https://www.largus.fr/actualite-automobile/bison-fute-les-previsions-de-trafic-pour-le-premier-week-end-des-vacances-de-la-toussaint-40013035.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Le premier week-end des vacances de la Toussaint connaîtra une intensification du trafic dans toute la France, en particulier le vendredi 16 octobre. Voici ce qui vous attend si vous envisagez de prendre la route en cette fin de semaine chargée sur les routes.",
-      "publishedAt": "2026-10-15T11:57:00+00:00",
-      "discoveredAt": "2026-10-15T13:35:18.205857+00:00",
-      "topics": [
-        "Entretien"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "15 octobre 11h17 Titres-restaurant : l'Assemblée adopte la proposition de loi avec quelques nouveautés Social Paye",
       "url": "https://www.revue-fiduciaire.com/actualite/article/titres-restaurant-l-assemblee-adopte-la-proposition-de-loi-avec-quelques-nouveautes",
@@ -9338,31 +9432,6 @@
       "summary": "La proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant a été adoptée en première lecture par",
       "publishedAt": "2026-10-15T09:17:15+00:00",
       "discoveredAt": "2026-10-15T13:35:09.627668+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Fiat Multiplina Concept (2026). On approche la voiturette électrique à 4 places à Paris",
-      "url": "https://www.largus.fr/actualite-automobile/fiat-multiplina-concept-2026-on-approche-la-voiturette-electrique-a-4-places-a-paris-40012958.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Au Mondial de Paris 2026, nous avons pu découvrir de plus près la Fiat Multiplina, voiturette électrique à quatre places utilisable dès 16 ans qui sera lancée début 2028. Cette concurrente du Dacia Hipster pourrait être accessible au prix de 10 000 €.",
-      "publishedAt": "2026-10-15T08:40:00+00:00",
-      "discoveredAt": "2026-10-15T13:35:18.206209+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Dacia Jogger (2026). Arrêt du moteur TCe 110, de la finition Journey et nouveaux équipements de série",
-      "url": "https://www.largus.fr/actualite-automobile/dacia-jogger-2026-arret-du-moteur-tce-110-de-la-finition-journey-et-nouveaux-equipements-de-serie-40012885.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Le Dacia Jogger va faire évoluer son offre. Selon nos informations, le break va perdre son moteur TCe de 110 ch, la finition Journey, ainsi que la version Essentiel 7 places. En parallèle, le degré Expression va gagner des équipements de série et accueillir la motorisation Eco-G en boîte auto.",
-      "publishedAt": "2026-10-15T06:32:00+00:00",
-      "discoveredAt": "2026-10-15T07:37:40.061336+00:00",
       "topics": []
     },
     {
@@ -13239,7 +13308,7 @@
     },
     {
       "theme": "Cuisine",
-      "title": "Recettes faciles et rapides",
+      "title": "Recettes pratiques & gourmandes",
       "url": "https://www.750g.com/recettes/marques/fleury-michon/",
       "source": "750g",
       "sourceKind": "RECETTES",
