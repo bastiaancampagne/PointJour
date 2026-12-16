@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-15T21:55:59.150180+00:00",
+  "generated_at": "2026-12-16T09:57:09.633625+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "Les micro-entrepreneurs ne peuvent pas payer l’Urssaf par carte bancaire au-delà de 1 000 euros",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19190",
+      "source": "Service-Public Pro",
+      "sourceKind": "OFFICIEL",
+      "summary": "Depuis le 9 décembre 2026, les auto-entrepreneurs ne peuvent plus payer l’Urssaf par carte bancaire à partir de 1 000 €",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-16T09:55:24.510486+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,12 +21,70 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-15T18:24:05+00:00",
+      "publishedAt": "2026-12-16T07:24:18+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "La crème de la crème\" : la recette du meilleur chocolat chaud maison (prêt en 5 minutes)",
+      "url": "https://www.750g.com/la-creme-de-la-creme-la-recette-du-meilleur-chocolat-chaud-maison-pret-en-5-minutes-a45016.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Quoi de meilleur qu'un bon chocolat chaud pour se réchauffer le corps et le coeur ? A servir pour le goûter ou siroter sur le canapé, le chocolat chaud est la boisson parfaite de l'hiver. Encore faut-il savoir le préparer.",
+      "publishedAt": "2026-12-16T07:00:00+00:00",
+      "discoveredAt": "2026-12-16T09:56:44.381408+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "DSN et contrôles Urssaf : le fichier des CRM 119 et 120 est mis à jour",
+      "url": "https://www.legisocial.fr/actualites-sociales/8292-dsn-controles-urssaf-fichier-crm-119-120-mis-jour.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Net-entreprises a actualisé le fichier recensant les contrôles Urssaf des CRM 119 et 120. L’occasion de faire le point sur les dernières évolutions et les modalités de transmission de ces deux comptes rendus métiers.",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "discoveredAt": "2026-12-16T09:56:02.893030+00:00",
+      "topics": [
+        "DSN",
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "HCR : vérifiez que vos salariés ont bénéficié des jours fériés garantis en 2026",
+      "url": "https://www.legisocial.fr/actualites-sociales/8254-hcr-verifiez-salaries-beneficie-jours-feries-garantis-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La CCN prévoit 6 jours fériés garantis par an (en plus du 1er mai et de 4 autres jours fériés non garantis) pour les salariés d'établissements permanents ayant au moins 1 an d'ancienneté.",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "discoveredAt": "2026-12-16T09:56:02.893163+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Obligation de sécurité face aux incivilités des clients : l’employeur doit démontrer une véritable politique de prévention des risques",
+      "url": "https://www.legisocial.fr/actualites-sociales/8276-obligation-securite-face-incivilites-clients-employeur-demontrer-veritable-politique-prevention-risques.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans un arrêt du 25 novembre 2026, la Cour de cassation rappelle que l'employeur ne peut se prévaloir de quelques mesures ponctuelles de prévention pour échapper à sa responsabilité. Lorsque le salarié invoque un manquement aux règles de sécurité à l'origine d'un accident du travail, il appartient à l'employeur de démontrer qu'il a pris toutes les mesures de prévention.",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "discoveredAt": "2026-12-16T09:56:02.893396+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "15 décembre 17h15 Titres-restaurant : que va changer la loi adoptée le 14 décembre 2026 ? Social Paye Projet de texte",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/titres-restaurant-que-va-changer-la-loi-adoptee-le-14-decembre-2026-ba73a821-4019-470f-81fc-6d932d7c8bf2",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Après le compromis trouvé en commission mixte paritaire, la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du",
+      "publishedAt": "2026-12-15T16:15:00+00:00",
+      "discoveredAt": "2026-12-16T09:56:07.051724+00:00",
+      "topics": []
     },
     {
       "theme": "Cuisine",
@@ -9269,30 +9340,6 @@
       "publishedAt": "2026-10-17T06:00:00+00:00",
       "discoveredAt": "2026-10-17T11:02:07.868076+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Mondial de Paris 2026. Découverte du stand Citroën en photos et en vidéo",
-      "url": "https://www.largus.fr/actualite-automobile/mondial-de-paris-2026-decouverte-du-stand-citroen-en-photos-et-en-video-40013260.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Voiture sans permis, monoplace de course, concept-cars néo-rétro et autres séries spéciales se côtoient sur le stand Citroën du Mondial de Paris 2026. De la 2 CV Concept au C5 Aircross Emeraude en passant par l’Ami Outdoor et les produits dérivés, suivez le guide en vidéo.",
-      "publishedAt": "2026-10-17T03:43:00+00:00",
-      "discoveredAt": "2026-10-17T05:44:54.384447+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Actualité - Assurance : refuser le prélèvement automatique ne doit pas vous coûter plus cher",
-      "url": "https://www.quechoisir.org/actualite-assurance-refuser-le-prelevement-automatique-ne-doit-pas-vous-couter-plus-cher-n178794/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Vous préférez régler votre assurance par carte bancaire ou virement plutôt que par prélèvement automatique ? Votre assureur n'a pas le droit de vous facturer un supplément pour cette raison. Le médiateur de l'assurance vient de le rappeler à une compagnie qui avait augmenté les cotisations d'un client.",
-      "publishedAt": "2026-10-17T01:00:00+00:00",
-      "discoveredAt": "2026-10-17T05:44:55.213257+00:00",
-      "topics": [
-        "Assurance"
-      ]
     },
     {
       "theme": "Cuisine",
