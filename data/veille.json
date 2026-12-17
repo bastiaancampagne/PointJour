@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-17T01:31:24.117910+00:00",
+  "generated_at": "2026-12-17T08:41:17.336664+00:00",
   "items": [
+    {
+      "theme": "Cuisine",
+      "title": "Mettez les petits plats dans les grands pour les fêtes avec un caviar trompe l'œil… Vous allez vous régaler sans vous ruiner et même les végétariens en redemanderont !",
+      "url": "https://www.750g.com/mettez-les-petits-plats-dans-les-grands-pour-les-fetes-avec-un-caviar-trompe-l-oeil-vous-allez-vous-regaler-sans-vous-ruiner-et-meme-les-vegetariens-en-redemanderont-a45020.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Et si vous bluffiez vos invités avec un caviar sans caviar ? Cette version végétale joue les trompe-l'œil avec des graines de chia, des algues et quelques ingrédients bien choisis. Elle offre une jolie texture perlée et des saveurs iodées, sans fair1",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "discoveredAt": "2026-12-17T08:41:10.856208+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,12 +19,49 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-16T18:24:00+00:00",
+      "publishedAt": "2026-12-17T07:24:25+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
       ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Yangwang U9 Xtreme (2026). Pilotez la voiture la plus rapide du monde… dans Gran Turismo 7",
+      "url": "https://www.largus.fr/actualite-automobile/yangwang-u9-xtreme-2026-pilotez-la-voiture-la-plus-rapide-du-monde-dans-gran-turismo-7-40022342.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Le jeu vidéo Gran Turismo 7 accueille une mise à jour gratuite comprenant le retour d’un circuit bien connu, une multitude de fonctionnalités additionnelles mais aussi sept nouvelle voitures parmi lesquelles la supercar électrique chinoise Yangwang U9 Xtreme, récemment flashée à plus de 500 km/h.",
+      "publishedAt": "2026-12-17T07:21:00+00:00",
+      "discoveredAt": "2026-12-17T08:40:50.386138+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Fait générateur des cotisations 2027: Les mises à jour du BOSS",
+      "url": "https://www.legisocial.fr/actualites-sociales/8293-generateur-cotisations-2027-mises-jour-boss.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans une mise à jour du 10 décembre 2026, le BOSS précise les conditions d’opposabilité des règles relatives au fait générateur des cotisations à compter de janvier 2027. Une tolérance est prévue pour les rappels de salaire se rapportant à des périodes d’emploi antérieures.",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "discoveredAt": "2026-12-17T08:40:37.075712+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Dénonciation de harcèlement moral : la mauvaise foi, seule limite à la protection du salarié",
+      "url": "https://www.legisocial.fr/actualites-sociales/8277-denonciation-harcelement-moral-mauvaise-foi-seule-limite-protection-salarie.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La Cour de cassation a une nouvelle fois rappelé, dans un arrêt du 25 novembre 2026, l'étendue de la protection accordée aux salariés qui dénoncent des faits de harcèlement moral. La Haute juridiction confirme qu'un salarié ne peut être sanctionné ou licencié pour avoir relaté ou dénoncé des agissements qu'il estime constitutifs de harcèlement, sauf à démontrer sa mauvaise foi.",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "discoveredAt": "2026-12-17T08:40:37.075873+00:00",
+      "topics": []
     },
     {
       "theme": "Cuisine",
@@ -32,7 +80,7 @@
       "url": "https://www.largus.fr/actualite-automobile/renault-twingo-2026-euro-ncap-ne-decerne-que-deux-etoiles-a-la-petite-citadine-100-electrique-40022361.html",
       "source": "L’Argus",
       "sourceKind": "PRESSE AUTO",
-      "summary": "L’organisme Euro NCAP poursuit la publication de ses derniers crash-tests de l’année 2026. En compagnie de trois nouveautés chinoises, les dernières productions du groupe VW décrochent 5 étoiles. En revanche, c’est la douche froide pour la Renault Twingo E-Tech qui n’obtient que… deux étoiles.",
+      "summary": "L’organisme Euro NCAP poursuit la publication de ses derniers crash tests de l’année 2026. En compagnie de trois nouveautés chinoises, les dernières productions du groupe VW décrochent cinq étoiles. En revanche, c’est la douche froide pour la Renault Twingo E-Tech, qui n’obtient que… deux étoiles.",
       "publishedAt": "2026-12-16T17:34:00+00:00",
       "discoveredAt": "2026-12-16T20:00:45.637193+00:00",
       "topics": [
@@ -83,6 +131,19 @@
       "summary": "Avec la diffusion de l'indice des prix définitif de novembre 2026 et du salaire horaire de base des ouvriers et employés (SHBOE) du 3e",
       "publishedAt": "2026-12-16T13:38:11+00:00",
       "discoveredAt": "2026-12-16T20:00:36.541037+00:00",
+      "topics": [
+        "SMIC"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "16 décembre 14h38 Le SMIC devrait rester inchangé au 1er janvier 2027 Social Paye Autres sources",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/le-smic-devrait-rester-inchange-au-1er-janvier-2027-e6d71dc7-f254-47c4-a586-d607335269cf",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Avec la diffusion de l'indice des prix définitif de novembre 2026 et du salaire horaire de base des ouvriers et employés (SHBOE) du 3e",
+      "publishedAt": "2026-12-16T13:38:11+00:00",
+      "discoveredAt": "2026-12-17T08:40:42.018752+00:00",
       "topics": [
         "SMIC"
       ]
@@ -9425,17 +9486,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Mondial de Paris 2026. L’avis des visiteurs sur la 91e édition du Salon de l’auto",
-      "url": "https://www.largus.fr/actualite-automobile/mondial-de-paris-2026-lavis-des-visiteurs-sur-la-91e-edition-du-salon-de-lauto-40013128.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Alors que la 91e édition du Mondial de Paris (12-18 octobre) touche à sa fin, L’argus a décidé de donner la parole aux visiteurs. Pour quelles nouveautés ont-ils craqué ? Quels stands ont le plus attiré leur attention ? Éléments de réponse avec notre micro-trottoir réalisé dans les allées du Salon.",
-      "publishedAt": "2026-10-18T06:07:00+00:00",
-      "discoveredAt": "2026-10-18T11:27:30.985261+00:00",
-      "topics": []
-    },
-    {
       "theme": "Cuisine",
       "title": "Ultra fondantes : l'irrésistible recette des poires rôties au four à la cannelle et noix de pécan",
       "url": "https://www.750g.com/ultra-fondantes-l-irresistible-recette-des-poires-roties-au-four-a-la-cannelle-et-noix-de-pecan-a44731.htm",
@@ -14365,7 +14415,17 @@
     },
     {
       "theme": "Auto",
+      "source": "Sécurité routière",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "theme": "Auto",
       "source": "ADEME",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
