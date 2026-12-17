@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-17T08:41:17.336664+00:00",
+  "generated_at": "2026-12-17T15:57:08.539685+00:00",
   "items": [
+    {
+      "theme": "Cuisine",
+      "title": "Ni foie gras, ni saumon fumé : voici la recette de fêtes élue préférée des Français en 2026",
+      "url": "https://www.750g.com/ni-foie-gras-ni-saumon-fume-voici-la-recette-de-fetes-elue-preferee-des-francais-en-2026-a45023.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Les téléspectateurs de TF1 ont élu leur recette de fêtes préférée en 2026. Et c'est une spécialité normande qui a recueilli le plus de suffrages. Gros plan.",
+      "publishedAt": "2026-12-17T15:30:00+00:00",
+      "discoveredAt": "2026-12-17T15:56:46.911830+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-17T15:23:45+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "17 décembre 15h45 Plan de partage de la valorisation de l'entreprise : précisions du GIP-MDS sur le Montant net social et la CSG/CRDS Paye Autres sources",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/plan-de-partage-de-la-valorisation-de-l-entreprise-precisions-du-gip-mds-sur-le-montant-net-social-et-la-csg-crds",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "À l'occasion de la mise à jour de l'une de ses fiches relatives au plan de partage de la valorisation de l'entreprise (PPVE), le GIP-MDS,",
+      "publishedAt": "2026-12-17T14:45:00+00:00",
+      "discoveredAt": "2026-12-17T15:56:15.193972+00:00",
+      "topics": [
+        "Net social"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "17 décembre 13h00 Licencier un salarié par la remise des documents de rupture de contrat fait courir le délai de prescription Social Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/licencier-un-salarie-par-la-remise-des-documents-de-rupture-de-contrat-fait-courir-le-delai-de-prescription",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La remise au salarié de documents relatifs à la rupture de son contrat de travail (certificat de travail, reçu pour solde de tout compte",
+      "publishedAt": "2026-12-17T12:00:00+00:00",
+      "discoveredAt": "2026-12-17T15:56:19.873260+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Bison Futé. Vendredi chargé mais week-end fluide pour le début des vacances de Noël",
+      "url": "https://www.largus.fr/actualite-automobile/bison-fute-vendredi-charge-mais-week-end-fluide-pour-le-debut-des-vacances-de-noel-40022407.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Pour le coup d’envoi des congés de Noël, Bison Futé ne voit pas rouge. Hormis quelques difficultés concentrées dans certaines régions le vendredi, le drapeau vert est hissé sur l’ensemble du territoire. Découvrez les prévisions du 18 au 20 décembre 2026.",
+      "publishedAt": "2026-12-17T10:57:00+00:00",
+      "discoveredAt": "2026-12-17T15:56:27.509353+00:00",
+      "topics": [
+        "Entretien"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Mercotte débarque sur ChatGPT pour vous aider à préparer vos desserts de Noël",
+      "url": "https://www.750g.com/mercotte-debarque-sur-chatgpt-pour-vous-aider-a-preparer-vos-desserts-de-noel-a45022.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Envie de réaliser votre bûche de Noël maison cette année ? Mercotte s'associe à ChatGPT pour vous accompagner dans la préparation de dix de ses recettes.",
+      "publishedAt": "2026-12-17T09:30:00+00:00",
+      "discoveredAt": "2026-12-17T15:56:46.945125+00:00",
+      "topics": [
+        "Desserts"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "17 décembre 10h01 Une clause de garantie d'emploi en cas d'incapacité n'interdit pas un licenciement pour inaptitude Social Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/une-clause-de-garantie-d-emploi-en-cas-d-incapacite-n-interdit-pas-un-licenciement-pour-inaptitude-95dcf3a9-26be-45d3-8e2a-4571f624488c",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La convention ou l'accord collectif qui contient une clause de garantie d'emploi interdisant de rompre le contrat de travail d'un salarié",
+      "publishedAt": "2026-12-17T09:01:15+00:00",
+      "discoveredAt": "2026-12-17T15:56:22.749984+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
     {
       "theme": "Cuisine",
       "title": "Mettez les petits plats dans les grands pour les fêtes avec un caviar trompe l'œil… Vous allez vous régaler sans vous ruiner et même les végétariens en redemanderont !",
@@ -14,25 +102,11 @@
     },
     {
       "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-17T07:24:25+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
       "title": "Yangwang U9 Xtreme (2026). Pilotez la voiture la plus rapide du monde… dans Gran Turismo 7",
       "url": "https://www.largus.fr/actualite-automobile/yangwang-u9-xtreme-2026-pilotez-la-voiture-la-plus-rapide-du-monde-dans-gran-turismo-7-40022342.html",
       "source": "L’Argus",
       "sourceKind": "PRESSE AUTO",
-      "summary": "Le jeu vidéo Gran Turismo 7 accueille une mise à jour gratuite comprenant le retour d’un circuit bien connu, une multitude de fonctionnalités additionnelles mais aussi sept nouvelle voitures parmi lesquelles la supercar électrique chinoise Yangwang U9 Xtreme, récemment flashée à plus de 500 km/h.",
+      "summary": "Le jeu vidéo Gran Turismo 7 accueille une mise à jour gratuite comprenant le retour d’un circuit bien connu, une multitude de fonctionnalités additionnelles, mais aussi sept nouvelles voitures parmi lesquelles la supercar électrique chinoise Yangwang U9 Xtreme, récemment flashée à plus de 500 km/h.",
       "publishedAt": "2026-12-17T07:21:00+00:00",
       "discoveredAt": "2026-12-17T08:40:50.386138+00:00",
       "topics": [
@@ -62,6 +136,32 @@
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "discoveredAt": "2026-12-17T08:40:37.075873+00:00",
       "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Comment nous testons - Tables de cuisson à induction - Le protocole",
+      "url": "https://www.quechoisir.org/comment-nous-testons-tables-de-cuisson-a-induction-n14587/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Les performances priment, suivies de la commodité d’emploi, de la consommation électrique et de la sécurité.",
+      "publishedAt": "2026-12-17T04:00:00+00:00",
+      "discoveredAt": "2026-12-17T15:56:28.122602+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Comparatif - Fours encastrables",
+      "url": "https://www.quechoisir.org/comparatif-four-encastrable-n407/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Les fours encastrables pyrolyse multifonctions constituent les deux tiers du marché. Ils séduisent par leur facilité d’entretien et par leur polyvalence qui permettent de cuire plusieurs plats simultanément. Mais les températures ne sont pas toujours respectées : parfois trop chaudes à l’extérieur, elles peuvent également être mal régulées à l’intérieur. Chaque année, Que Choisir teste des dizaines de fours pyrolyse parmi lesquels des modèles à porte abattante, latérale, tiroir ou à chariot sortant, des modèles avec programmes automatiques ou cuisson vapeur. Consultez les résultats de nos tests indépendants et notre avis d’expert.",
+      "publishedAt": "2026-12-17T04:00:00+00:00",
+      "discoveredAt": "2026-12-17T15:56:28.285659+00:00",
+      "topics": [
+        "Entretien"
+      ]
     },
     {
       "theme": "Cuisine",
@@ -14410,22 +14510,12 @@
     },
     {
       "theme": "Paie",
+      "source": "Ministère du Travail",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "theme": "Paie",
       "source": "Assurance Maladie",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Auto",
-      "source": "Sécurité routière",
-      "error": "Remote end closed connection without response"
-    },
-    {
-      "theme": "Auto",
-      "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
