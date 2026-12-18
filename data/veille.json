@@ -1,6 +1,79 @@
 {
-  "generated_at": "2026-12-18T06:50:41.028003+00:00",
+  "generated_at": "2026-12-18T14:09:32.674416+00:00",
   "items": [
+    {
+      "theme": "Cuisine",
+      "title": "Découvrez le délicieux menu de Noël de Loulou Kitchen avec sa recette de chapon à la libanaise",
+      "url": "https://www.750g.com/decouvrez-le-delicieux-menu-de-noel-de-loulou-kitchen-avec-sa-recette-de-chapon-a-la-libanaise-a45027.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Si la volaille est incontournable pour le réveillon de Noël, twistez son assaisonnement cette année grâce à Loulou Kitchen ! Elle vous propose cette savoureuse recette de chapon à la libanaise, ainsi que 6 autres préparations pour un repas de fêtes1",
+      "publishedAt": "2026-12-18T14:00:00+00:00",
+      "discoveredAt": "2026-12-18T14:09:09.680520+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Minima conventionnels inférieurs au SMIC : il est temps d’agir pour les 147 branches concernées",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/minima-conventionnels-inferieurs-au-smic-il-est-temps-dagir-pour-les-147-branches-concernees",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-18T13:30:00+00:00",
+      "discoveredAt": "2026-12-18T14:08:55.919622+00:00",
+      "topics": [
+        "SMIC"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-18T12:24:28+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "18 décembre 12h15 La loi sur le déblocage exceptionnel et l'attractivité de l'épargne salariale est définitivement adoptée Social Paye Projet de texte",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/la-loi-sur-le-deblocage-exceptionnel-et-l-attractivite-de-l-epargne-salariale-est-definitivement-adoptee-0257192d-d460-474a-ada9-fb983183950e",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le 17 décembre 2026, le Parlement a définitivement adopté en première lecture la loi visant à permettre un déblocage exceptionnel de",
+      "publishedAt": "2026-12-18T11:15:00+00:00",
+      "discoveredAt": "2026-12-18T14:08:48.547880+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking du midi",
+      "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-midi-faciles-pour-la-semaine-du-21-au-25-decembre-2026-9569/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-18T08:20:07.760000+00:00",
+      "discoveredAt": "2026-12-18T14:09:31.115645+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "18 décembre 07h56 Le SMIC de Mayotte est de nouveau relevé au 1er janvier 2027 Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/le-smic-de-mayotte-est-de-nouveau-releve-au-1er-janvier-2027",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Après le relèvement anticipé du 1er décembre 2026, un décret publié au Journal officiel du 18 décembre 2026 augmente de nouveau le",
+      "publishedAt": "2026-12-18T06:56:48+00:00",
+      "discoveredAt": "2026-12-18T14:08:50.729855+00:00",
+      "topics": [
+        "SMIC"
+      ]
+    },
     {
       "theme": "Paie",
       "title": "RGDU : les experts préconisent d’abaisser le seuil de sortie à 2 SMIC",
@@ -40,6 +113,57 @@
       "topics": []
     },
     {
+      "theme": "Paie",
+      "title": "Principales dates des déclarations sociales en 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/principales-dates-declarations-sociales-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le 5 ou le 15 de chaque mois, les employeurs doivent transmettre leur déclaration sociale nominative (DSN). À ces échéances mensuelles s’ajoutent plusieurs déclarations annuelles, notamment la DOETH et le solde de la taxe d’apprentissage. Retrouvez le calendrier des déclarations sociales en 2027, les dates de paiement des cotisations Urssaf et les formalités restant à effectuer hors DSN.",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "discoveredAt": "2026-12-18T14:08:45.366912+00:00",
+      "topics": [
+        "DSN",
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Cotisations d’assurance invalidité-décès des professions libérales en 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisations-assurance-invalidite-deces-professions-liberales-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, la cotisation d’assurance invalidité-décès des vétérinaires passe à 590 € par an en classe minimum, contre 390 € en 2026. Pour les autres professions libérales, le montant de la cotisation varie en fonction de l’activité exercée, de la classe de cotisation ou des revenus professionnels. Retrouvez les barèmes et les modalités de calcul applicables en 2027.",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "discoveredAt": "2026-12-18T14:08:45.367081+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Cotisations sociales TNS 2027 : taux et barèmes",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisations-sociales-tns-2027-taux-baremes.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, le plafond annuel de la Sécurité sociale s’élève à 48 900 €, entraînant une revalorisation des seuils de calcul des cotisations sociales des travailleurs non salariés (TNS). Retrouvez les taux de cotisations applicables aux artisans, industriels, commerçants et professions libérales, les assiettes minimales et un exemple de calcul.",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "discoveredAt": "2026-12-18T14:08:45.367550+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking du soir",
+      "url": "https://www.cuisineaz.com/diaporamas/menu-batch-cooking-du-21-au-25-decembre-2026-10-recettes-du-soir-a-faire-en-1-h-seulement-9624/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-18T04:00:08.030000+00:00",
+      "discoveredAt": "2026-12-18T14:09:31.843192+00:00",
+      "topics": []
+    },
+    {
       "theme": "Auto",
       "title": "Actualité - Exosquelette - Gadget coûteux ou véritable aide à la marche ?",
       "url": "https://www.quechoisir.org/actualite-exosquelette-gadget-couteux-ou-veritable-aide-a-la-marche-n180404/",
@@ -51,18 +175,15 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-17T18:23:24+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
+      "theme": "Paie",
+      "title": "Élections CSE : les délais légaux à respecter dans votre processus électoral",
+      "url": "https://www.legisocial.fr/dialogue-social/cse-mise-place-elections/elections-cse-delais-legaux.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les élections du Comité Social et Économique (CSE) sont un moment clé pour les entreprises et leurs salariés. Plusieurs délais légaux doivent impérativement être respectés pour ne pas voir votre élection contestée devant le tribunal judiciaire. Pour découvrir notre document de synthèse, cliquez ici.",
+      "publishedAt": "2026-12-17T23:00:00+00:00",
+      "discoveredAt": "2026-12-18T14:08:45.368043+00:00",
+      "topics": []
     },
     {
       "theme": "Cuisine",
@@ -309,6 +430,17 @@
       "topics": []
     },
     {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking Thermomix",
+      "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-soir-a-faire-au-thermomix-pour-la-semaine-du-21-au-25-decembre-2026-9568/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-16T13:00:08.580000+00:00",
+      "discoveredAt": "2026-12-18T14:09:32.569594+00:00",
+      "topics": []
+    },
+    {
       "theme": "Paie",
       "title": "16 décembre 12h30 Négociations salariales de branche suite au relèvement du SMIC : le ministère du Travail fait le point et manie la carotte et le bâton Social Paye Autres sources",
       "url": "https://www.revue-fiduciaire.com/actualite/article/negociations-salariales-de-branche-suite-au-relevement-du-smic-le-ministere-du-travail-fait-le-point-et-manie-la-carotte-et-le-baton-31ca8d43-be39-4ede-8a0f-4559645adb27",
@@ -444,6 +576,17 @@
         "Rapide",
         "Four"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-12-15T16:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -1306,17 +1449,6 @@
       "summary": "Cette année, pas question de faire exploser votre budget pour régaler vos invités à Noël ! Voici quatre idées d'entrées festives à préparer dès la veille du réveillon.",
       "publishedAt": "2026-12-09T17:00:00+00:00",
       "discoveredAt": "2026-12-09T17:07:04.313506+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-12-09T17:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
       "topics": []
     },
     {
@@ -9421,20 +9553,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Prix Volkswagen ID. Polo. La GTI électrique est maintenant disponible",
-      "url": "https://www.largus.fr/actualite-automobile/prix-volkswagen-id-polo-la-gti-electrique-est-maintenant-disponible-40013526.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Volkswagen lance la version GTI de l’ID. Polo. La citadine électrique sportive rivale des Peugeot E-208 GTI et Alpine A290 est disponible à partir de 41 450 €. La gamme de l’ID. Polo démarre toujours juste sous les 25 000 €.",
-      "publishedAt": "2026-10-19T13:25:00+00:00",
-      "discoveredAt": "2026-10-19T17:38:06.777891+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Cuisine",
       "title": "Analyse socio-économique : l’Anses publie ses neuf premiers référentiels méthodologiques",
       "url": "https://www.anses.fr/fr/actualite/analyse-socio-economique-lanses-publie-ses-neuf-premiers-referentiels-methodologiques",
@@ -9445,33 +9563,6 @@
       "discoveredAt": "2026-10-19T11:01:31.880544+00:00",
       "topics": [
         "Économique"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Essai Lancia Gamma (2026). L’indispensable SUV",
-      "url": "https://www.largus.fr/actualite-automobile/essai-lancia-gamma-2026-lindispensable-suv-40012640.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "À cheval entre le Peugeot 3008 et la DS N°7 dont elle reprend la base technique, la nouvelle Gamma trouve sa propre personnalité et permet à Lancia de se glisser dans le segment porteur des SUV compacts avec des motorisations hybride 48 V et électrique. Mais que vaut-elle volant en mains ?",
-      "publishedAt": "2026-10-19T10:11:00+00:00",
-      "discoveredAt": "2026-10-19T11:00:58.859209+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Mercedes-AMG GT SUV (2026). Photos, performances et prix du tout-chemin électrique musclé",
-      "url": "https://www.largus.fr/actualite-automobile/mercedes-amg-gt-suv-2026-photos-performances-et-prix-du-tout-chemin-electrique-muscle-40013471.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Mercedes-AMG lance son premier SUV, sobrement nommé GT SUV. Exclusivement électrique, ce concurrent du Porsche Cayenne Electric offre jusqu’à 1 169 ch et 700 km d’autonomie WLTP. Produit en Allemagne, il est disponible à partir de 112 350 €.",
-      "publishedAt": "2026-10-19T09:55:00+00:00",
-      "discoveredAt": "2026-10-19T11:00:58.859401+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
       ]
     },
     {
@@ -11922,7 +12013,7 @@
     },
     {
       "theme": "Cuisine",
-      "title": "Recettes de novembre",
+      "title": "Recettes de décembre",
       "url": "https://www.cuisineaz.com/les-aliments-de-saison-en-octobre-p690",
       "source": "CuisineAZ",
       "sourceKind": "RECETTES",
@@ -14549,6 +14640,11 @@
     {
       "theme": "Paie",
       "source": "Assurance Maladie",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Auto",
+      "source": "ADEME",
       "error": "HTTP Error 403: Forbidden"
     },
     {
