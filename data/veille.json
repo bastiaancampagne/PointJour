@@ -1,6 +1,55 @@
 {
-  "generated_at": "2026-12-18T00:52:18.066996+00:00",
+  "generated_at": "2026-12-18T06:50:41.028003+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "RGDU : les experts préconisent d’abaisser le seuil de sortie à 2 SMIC",
+      "url": "https://www.legisocial.fr/actualites-sociales/8294-rgdu-experts-preconisent-abaisser-seuil-sortie-2-smic.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Abaissement du seuil de sortie de la RGDU à 2 SMIC, allègement supplémentaire pour les moins de 25 ans et réforme des modalités de revalorisation du SMIC… Le groupe d’experts sur le SMIC a publié ses recommandations.",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "discoveredAt": "2026-12-18T06:50:00.163824+00:00",
+      "topics": [
+        "SMIC",
+        "RGDU"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Visite de reprise : sans examen médical, le contrat reste suspendu et le licenciement est impossible",
+      "url": "https://www.legisocial.fr/actualites-sociales/8278-visite-reprise-examen-medical-contrat-reste-suspendu-licenciement-impossible.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Par un arrêt du 25 novembre 2026, la Cour de cassation rappelle une règle fondamentale : seule la visite médicale de reprise organisée auprès du médecin du travail met fin à la suspension du contrat de travail consécutive à certains arrêts de travail. Tant que cet examen n'a pas eu lieu, l'employeur ne peut considérer que le salarié a effectivement repris son activité et ne peut lui reprocher une absence injustifiée.",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "discoveredAt": "2026-12-18T06:50:00.163988+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Un syndicat signataire de l’accord de télétravail peut-il réclamer des titres-restaurant ?",
+      "url": "https://www.legisocial.fr/jurisprudences-sociales/1715-syndicat-signataire-accord-teletravail-reclamer-titres-restaurant.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans un arrêt du 9 décembre 2026, la Cour de cassation juge qu’un syndicat signataire d’un accord de télétravail peut agir en justice pour réclamer l’attribution de titres-restaurant aux télétravailleurs, même si cet avantage n’a pas été obtenu lors des négociations. L’absence de disposition dans l’accord collectif ne protège donc pas l’employeur contre une contestation fondée sur le principe d’égalité de traitement.",
+      "publishedAt": "2026-12-18T05:00:00+00:00",
+      "discoveredAt": "2026-12-18T06:50:00.164154+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Actualité - Exosquelette - Gadget coûteux ou véritable aide à la marche ?",
+      "url": "https://www.quechoisir.org/actualite-exosquelette-gadget-couteux-ou-veritable-aide-a-la-marche-n180404/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Une ceinture, deux moteurs alimentés par une batterie et des sangles autour des cuisses. Les exosquelettes de marche et de randonnée ont fait leur apparition dans les rayons de magasins de sport comme Decathlon ou Au Vieux Campeur. Vendus entre 900 € et 2 000 €, ils promettent de faciliter la marche, notamment en montée. Nous avons essayé un modèle et interrogé des utilisateurs pour en savoir plus. Décryptage en neuf questions.",
+      "publishedAt": "2026-12-18T03:00:00+00:00",
+      "discoveredAt": "2026-12-18T06:50:17.732059+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -9546,17 +9595,6 @@
       "topics": [
         "DSN"
       ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Actualité - Prise en main de la voiture autonome Denza Z9GT (vidéo)",
-      "url": "https://www.quechoisir.org/actualite-prise-en-main-de-la-voiture-autonome-denza-z9gt-video-n178802/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "En 2027, Denza, la marque haut de gamme du constructeur chinois BYD, proposera une mise à jour pour rendre sa berline Z9GT autonome. Efficace à Paris, le système pris en main en version encore non définitive s’est montré un tantinet trop prévenant.",
-      "publishedAt": "2026-10-19T01:00:00+00:00",
-      "discoveredAt": "2026-10-19T04:59:02.044705+00:00",
-      "topics": []
     },
     {
       "theme": "Cuisine",
