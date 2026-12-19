@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:26:46.876382+00:00",
+  "generated_at": "2026-12-19T19:14:00.170270+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,11 +8,24 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-19T12:24:11+00:00",
+      "publishedAt": "2026-12-19T18:24:01+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "2 desserts en 1 pour le réveillon de Noël avec la savoureuse bûche tiramisu de Julie Andrieu",
+      "url": "https://www.750g.com/2-desserts-en-1-pour-le-reveillon-de-noel-avec-la-savoureuse-buche-tiramisu-de-julie-andrieu-a45026.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Cette année pour Noël, misez sur un dessert qui change un peu de la traditionnelle bûche grâce à cette version tiramisu. Elle est proposée par Julie Andrieu sur son compte Instagram, et elle fait très envie !",
+      "publishedAt": "2026-12-19T16:00:00+00:00",
+      "discoveredAt": "2026-12-19T19:13:56.115309+00:00",
+      "topics": [
+        "Desserts"
       ]
     },
     {
@@ -14597,11 +14610,6 @@
     {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "Manger Bouger",
       "error": "HTTP Error 403: Forbidden"
     },
     {
