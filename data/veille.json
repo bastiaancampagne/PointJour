@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:43:35.374250+00:00",
+  "generated_at": "2026-12-20T13:38:39.500826+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,7 +8,7 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-19T18:24:01+00:00",
+      "publishedAt": "2026-12-20T12:23:55+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
@@ -9299,19 +9299,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Essai longue distance Omoda 9 PHEV (2026) : notre avis après 1 500 km",
-      "url": "https://www.largus.fr/actualite-automobile/essai-longue-distance-omoda-9-phev-2026-notre-avis-apres-1-500-km-40010028.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Long de 4,77 m, bardé d’équipements et animé par une mécanique hybride rechargeable de 537 ch, l’Omoda 9 vise sans complexe le segment des grands SUV familiaux. Nous avons testé les capacités de ce chinois au long d'un périple et vérifié s'il tenait sa promesse des 1 100 km d'autonomie.",
-      "publishedAt": "2026-10-21T09:55:00+00:00",
-      "discoveredAt": "2026-10-21T14:00:18.817430+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "21 octobre 11h01 Activité partielle et violences des 17 et 18 octobre 2026 : le ministère du Travail diffuse des précisions et annonce un zéro reste à charge Social Paye Autres sources",
       "url": "https://www.revue-fiduciaire.com/actualite/article/activite-partielle-et-violences-des-17-et-18-octobre-2026-le-ministere-du-travail-diffuse-des-precisions-et-annonce-un-zero-reste-a-charge",
@@ -14588,11 +14575,6 @@
     {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
