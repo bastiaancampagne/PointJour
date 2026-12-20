@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:38:39.500826+00:00",
+  "generated_at": "2026-12-20T18:42:38.654698+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,7 +8,7 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-20T12:23:55+00:00",
+      "publishedAt": "2026-12-20T18:24:02+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
@@ -9242,17 +9242,6 @@
       "topics": [
         "Entretien"
       ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Sécurité routière : quels sont les véhicules qui ont le plus d’accidents ?",
-      "url": "https://www.largus.fr/actualite-automobile/securite-routiere-quels-sont-les-vehicules-qui-ont-le-plus-daccidents-40014034.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Les bilans de sécurité routière mettent systématiquement en avant le comportement humain (vitesse, alcool, stupéfiants…) pour expliquer les causes d’accidents de la circulation. Mais dans 10 000 cas, c’est le véhicule lui-même qui est en cause. Quels sont les modèles les plus impliqués ? Réponses.",
-      "publishedAt": "2026-10-21T16:02:00+00:00",
-      "discoveredAt": "2026-10-21T18:50:16.530631+00:00",
-      "topics": []
     },
     {
       "theme": "Paie",
