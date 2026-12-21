@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-21T02:25:41.210876+00:00",
+  "generated_at": "2026-12-21T09:27:03.774023+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "Bulletins de paie : changements à anticiper au 1er janvier 2027",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19192",
+      "source": "Service-Public Pro",
+      "sourceKind": "OFFICIEL",
+      "summary": "Bulletin de paie : de nouvelles obligations pour les entreprises",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-21T09:25:32.444164+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,12 +19,62 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-20T18:24:02+00:00",
+      "publishedAt": "2026-12-21T07:24:02+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
       ]
+    },
+    {
+      "theme": "Paie",
+      "title": "21 décembre 08h00 La LFSS 2027 réforme la réduction générale dégressive unique de cotisations patronales (RGDU) en défaveur des employeurs Social Paye Projet de texte LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/la-lfss-2027-reforme-la-reduction-generale-degressive-unique-de-cotisations-patronales-rgdu-en-defaveur-des-employeurs",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adoptée le 18 décembre 2027, la loi de financement de la sécurité sociale (LFSS) pour 2027 modifie la définition de",
+      "publishedAt": "2026-12-21T07:00:00+00:00",
+      "discoveredAt": "2026-12-21T09:26:10.632084+00:00",
+      "topics": [
+        "RGDU",
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Versement mobilité 2027 : une table unique pour les taux du VM, du VMA et du VMRR",
+      "url": "https://www.legisocial.fr/actualites-sociales/8295-versement-mobilite-2027-table-unique-taux-vm-vma-vmrr.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "À l’occasion de l’évolution des taux de versement mobilité au 1er janvier 2027, l’Urssaf met à disposition une nouvelle table de référence regroupant les taux du VM, du VMA et du VMRR. Quelles sont les conséquences en paie et en DSN ?",
+      "publishedAt": "2026-12-21T05:00:00+00:00",
+      "discoveredAt": "2026-12-21T09:26:07.767935+00:00",
+      "topics": [
+        "DSN",
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Management toxique et harcèlement moral : responsabilités et obligations de l’employeur",
+      "url": "https://www.legisocial.fr/actualites-sociales/7667-management-toxique-harcelement-moral-responsabilites-obligations-employeur.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans le cadre de la prévention des risques psychosociaux, le comportement managérial constitue un levier essentiel de qualité de vie au travail. Or, certaines pratiques, lorsqu’elles deviennent répétitives et délétères, peuvent transformer un manager en source de souffrance pour ses collaborateurs. Ce phénomène, qualifié de « management toxique », n’est pas seulement une problématique de gestion humaine : il peut engager la responsabilité juridique de l’employeur.",
+      "publishedAt": "2026-12-21T05:00:00+00:00",
+      "discoveredAt": "2026-12-21T09:26:07.768157+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Recrutement et collecte d’informations sur les candidats : cadre légal et bonnes pratiques",
+      "url": "https://www.legisocial.fr/actualites-sociales/7672-recrutement-collecte-informations-candidats-cadre-legal-bonnes-pratiques.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans le cadre d’un processus de recrutement, il est fréquent qu’un employeur cherche à obtenir des renseignements sur un candidat, que ce soit auprès de son réseau professionnel ou via des sources accessibles en ligne. Si cette démarche peut sembler anodine, elle est encadrée par des règles strictes issues du Code du travail et du Règlement général sur la protection des données (RGPD).",
+      "publishedAt": "2026-12-21T05:00:00+00:00",
+      "discoveredAt": "2026-12-21T09:26:07.768367+00:00",
+      "topics": []
     },
     {
       "theme": "Cuisine",
@@ -26,6 +87,19 @@
       "discoveredAt": "2026-12-19T19:13:56.115309+00:00",
       "topics": [
         "Desserts"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Insolite. Une Mercedes Classe S 600 de 1997 vendue près des 740 000 € en Arabie Saoudite",
+      "url": "https://www.largus.fr/actualite-automobile/insolite-une-mercedes-classe-s-600-de-1997-vendue-pres-des-740-000-e-en-arabie-saoudite-40022802.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Une Mercedes Classe S 600 Type 140 de 1997 a battu un record d’adjudication pour ce modèle lors d’une vente aux enchères XXL organisée les 5 et 6 décembre 2026 à Riyad, en Arabie Saoudite. Cette voiture, vendue près de 740 000 €, cache une particularité qui n’a pas de prix. Explications.",
+      "publishedAt": "2026-12-19T11:03:00+00:00",
+      "discoveredAt": "2026-12-21T09:26:17.417341+00:00",
+      "topics": [
+        "Achat"
       ]
     },
     {
@@ -9122,19 +9196,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Bison Futé. Quelles prévisions de trafic pour ce deuxième week-end des vacances d’automne ?",
-      "url": "https://www.largus.fr/actualite-automobile/bison-fute-quelles-previsions-de-trafic-pour-ce-deuxieme-week-end-des-vacances-dautomne-40014083.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Le deuxième week-end des vacances d’automne (23 au 25 octobre) devrait connaître une circulation dense, en particulier le vendredi. En dehors de cette journée, Bison Futé annonce un trafic habituel sur l’ensemble du territoire et dans les deux sens. Voici le détail des prévisions.",
-      "publishedAt": "2026-10-22T08:38:00+00:00",
-      "discoveredAt": "2026-10-22T13:58:40.011329+00:00",
-      "topics": [
-        "Entretien"
-      ]
-    },
-    {
       "theme": "Cuisine",
       "title": "Envie de sucre : pourquoi ce gâteau sans farine ni beurre fait un carton chez les nutritionnistes",
       "url": "https://www.750g.com/https://cuisine.750g.com/articles/envie-de-sucre-pourquoi-ce-gateau-sans-farine-ni-beurre-fait-un-carton-chez-les-nutritionnistes-a44707.htm",
@@ -9183,17 +9244,6 @@
       "topics": [
         "Ruptures"
       ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Fermeture de l’A13 (2026). Durée et cause des travaux, déviations et pétition : tout ce qu’il faut savoir",
-      "url": "https://www.largus.fr/actualite-automobile/fermeture-de-la13-2026-duree-et-cause-des-travaux-deviations-et-petition-tout-ce-quil-faut-savoir-40000197.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "De novembre 2026 à août 2027, la circulation sera coupée pour travaux dans le tunnel de Saint-Cloud sur l’A13 dans le sens Paris-province. Cette situation annonce d’importantes difficultés de circulation, deux ans après une fermeture d'urgence due à un affaissement et des fissures sur la chaussée.",
-      "publishedAt": "2026-10-22T07:13:00+00:00",
-      "discoveredAt": "2026-10-22T07:48:00.863454+00:00",
-      "topics": []
     },
     {
       "theme": "Paie",
