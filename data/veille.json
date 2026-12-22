@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-22T17:04:11.978358+00:00",
+  "generated_at": "2026-12-22T22:17:57.824844+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-22T18:24:04+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Stationnement. Voici comment contester efficacement un FPS",
+      "url": "https://www.largus.fr/actualite-automobile/stationnement-voici-comment-contester-efficacement-un-fps-40023367.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "À l’image des contraventions au Code de la route, les forfaits de post-stationnement (FPS) sont contestables. Encore faut-il suivre une procédure complexe pouvant parfois dissuader d’introduire un recours pourtant légitime. Voici la marche à suivre pour mettre toutes les chances de son côté.",
+      "publishedAt": "2026-12-22T17:03:00+00:00",
+      "discoveredAt": "2026-12-22T22:17:08.140221+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Scoop Cupra Raval Delta (2027). Le petit SUV électrique premium et sportif se précise",
@@ -11,20 +36,6 @@
       "publishedAt": "2026-12-22T16:08:00+00:00",
       "discoveredAt": "2026-12-22T17:02:59.275160+00:00",
       "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-22T15:23:55+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
         "Carburant"
       ]
     },
@@ -14791,6 +14802,11 @@
       "theme": "Paie",
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Paie",
+      "source": "Agirc-Arrco",
+      "error": "<urlopen error timed out>"
     },
     {
       "theme": "Auto",
