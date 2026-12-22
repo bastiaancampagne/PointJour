@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:56:13.919351+00:00",
+  "generated_at": "2026-12-22T02:18:34.222894+00:00",
   "items": [
     {
       "theme": "Cuisine",
@@ -9214,33 +9214,6 @@
       "publishedAt": "2026-10-23T03:00:04.990000+00:00",
       "discoveredAt": "2026-10-23T13:40:33.191853+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Comment nous testons - Pâtes à tartiner - Le protocole",
-      "url": "https://www.quechoisir.org/comment-nous-testons-pates-a-tartiner-le-protocole-n73939/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Nous avons testé 30 pâtes à tartiner à base de cacahuètes, noisettes, pistaches ou amandes. La majorité des références étudiées sont à la noisette et au cacao, comme le célèbre Nutella. D’autres sont des purées 100 % oléagineux ou des préparations sucrées. Elles sont vendues en supermarché ou en magasin bio, de marques nationales, de distributeur, aussi bien bio que conventionnelles. Des analyses nutritionnelles, sensorielles et une recherche des contaminants ont été menées en laboratoire. Une revue de la liste des ingrédients et des mentions de l’emballage a également été réalisée.",
-      "publishedAt": "2026-10-23T01:00:00+00:00",
-      "discoveredAt": "2026-10-23T07:46:03.034441+00:00",
-      "topics": [
-        "Réparation"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Guide d'achat - Comment bien choisir son foie gras",
-      "url": "https://www.quechoisir.org/guide-d-achat-foie-gras-n5079/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Oie ou canard, entier ou bloc, frais, mi-cuit ou en conserve… ou préférer un foie gras cru à préparer soi-même. Pas facile de s'y retrouver entre les différentes dénominations et les modes de préparation. Nos conseils pour choisir en connaissance de cause.",
-      "publishedAt": "2026-10-23T01:00:00+00:00",
-      "discoveredAt": "2026-10-23T13:39:56.518472+00:00",
-      "topics": [
-        "Achat",
-        "Réparation"
-      ]
     },
     {
       "theme": "Paie",
