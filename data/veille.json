@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-22T22:17:57.824844+00:00",
+  "generated_at": "2026-12-23T02:42:54.158111+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Enquête - Argent de poche - Un pas vers l’autonomie",
+      "url": "https://www.quechoisir.org/enquete-argent-de-poche-un-pas-vers-l-autonomie-n180164/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Qu’il serve à financer des bonbons, une console de jeux ou le permis de conduire, l’argent de poche donné à un enfant contribue à son apprentissage de l’autonomie et de la gestion d’un budget. Gros plan sur les outils à disposition des parents.",
+      "publishedAt": "2026-12-23T02:00:00+00:00",
+      "discoveredAt": "2026-12-23T02:42:11.765403+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Enquête - Inondations - Après l’eau, un déluge de déchets",
+      "url": "https://www.quechoisir.org/enquete-inondations-apres-l-eau-un-deluge-de-dechets-n180276/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Quand les eaux se retirent, les sinistrés découvrent un autre désastre : des tonnes d’objets et de matériel devenus inutilisables qu’il faut évacuer. Meubles, électroménager, vêtements, véhicules, stocks professionnels, produits toxiques… Le nettoyage après une inondation tourne vite au casse-tête. Une experte en risques majeurs, climatiques et résilience des territoires brosse un panorama des défis logistiques et financiers, et des pistes à suivre pour les anticiper.",
+      "publishedAt": "2026-12-23T02:00:00+00:00",
+      "discoveredAt": "2026-12-23T02:42:11.765849+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
