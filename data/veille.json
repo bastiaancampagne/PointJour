@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-23T10:34:10.986040+00:00",
+  "generated_at": "2026-12-23T18:02:36.307942+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-23T15:24:21+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Une seule tablette pour toute la tablée ! Cette recette XXL va faire fondre les amateurs de chocolat",
+      "url": "https://www.750g.com/une-seule-tablette-pour-toute-la-tablee-cette-recette-xxl-va-faire-fondre-les-amateurs-de-chocolat-a45041.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Pour les fêtes, chaque détail compte ! De l'entrée, au dessert, en passant par le café ! Si on vous proposait de préparer une petite bouchée pour une grande tablée sans multiplier les portions? Voici une tablette géante au chocolat qui se partage di1",
+      "publishedAt": "2026-12-23T14:00:00+00:00",
+      "discoveredAt": "2026-12-23T18:02:15.156808+00:00",
+      "topics": [
+        "Desserts"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Essai Skoda Octavia Combi full hybride (2027) : mieux que le diesel ?",
+      "url": "https://www.largus.fr/actualite-automobile/essai-skoda-octavia-combi-full-hybride-2027-mieux-que-le-diesel-40020283.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "La Skoda Octavia reçoit le premier moteur full hybride de la marque. Proposé en variantes de 136 et 170 ch, ce bloc a l'ambition de remplacer le diesel à court terme. Peut-il vraiment l’égaler en agrément et sobriété ? Notre réponse avec l'essai de l'Octavia HEV en version break Combi.",
+      "publishedAt": "2026-12-23T10:58:00+00:00",
+      "discoveredAt": "2026-12-23T18:01:52.336780+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
     {
       "theme": "Cuisine",
       "title": "Vous n'avez jamais préparé vos pommes de terre de cette façon ! Découvrez la recette parfaite pour accompagner votre volaille de Noël",
@@ -35,20 +75,6 @@
       "publishedAt": "2026-12-23T07:47:00+00:00",
       "discoveredAt": "2026-12-23T10:33:31.333392+00:00",
       "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-23T07:24:30+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
         "Carburant"
       ]
     },
@@ -145,6 +171,30 @@
       "summary": "Vos collaborateurs peuvent exprimer des désirs d’évolution de carrière en interne ou en externe. Accompagner les souhaits d'évolution professionnelle constitue une dimension essentielle du management et de la politique de fidélisation des talents.",
       "publishedAt": "2026-12-23T05:00:00+00:00",
       "discoveredAt": "2026-12-23T10:33:17.453034+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Contribution patronale sur l’indemnité de mise à la retraite en 2027 : taux de 40 %",
+      "url": "https://www.legisocial.fr/reperes-sociaux/contribution-patronale-indemnite-mise-retraite-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, l’employeur verse à l’Urssaf une contribution de 40 % sur la part de l’indemnité de mise à la retraite exonérée de cotisations sociales. À compter du 1er janvier 2027, cette exonération est limitée à un plafond annuel de la Sécurité sociale, soit 48 900 €. Découvrez les modalités de calcul de cette contribution patronale.",
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T18:01:40.613261+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Point de retraite complémentaire Agirc-Arrco 2027 : 1,4587 €",
+      "url": "https://www.legisocial.fr/reperes-sociaux/point-retraite-complementaire-agirc-arrco-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Au 1er janvier 2027, la valeur du point Agirc-Arrco est de 1,4587 €. Cette valeur permet de calculer le montant de la retraite complémentaire des salariés du secteur privé. Découvrez le prix d’achat du point en 2027 et les modalités de calcul des points de retraite complémentaire à partir du salaire brut.",
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T18:01:40.613773+00:00",
       "topics": []
     },
     {
@@ -9323,17 +9373,6 @@
       "topics": [
         "Desserts"
       ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Essai extrême : l’Alpine A110 R Ultime au Nürburgring !",
-      "url": "https://www.largus.fr/actualite-automobile/essai-extreme-lalpine-a110-r-ultime-au-nurburgring-40013562.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Fidèle à son passé « rallye » à sa sortie en 2017, l’Alpine A110 moderne s’est peu à peu orientée vers le circuit. La preuve avec cette série d’adieu A110 R Ultime, conçue comme une voiture de piste homologuée pour la route. Voyons voir sur la boucle nord du Nürburgring, où une surprise nous attendait...",
-      "publishedAt": "2026-10-24T14:38:00+00:00",
-      "discoveredAt": "2026-10-24T16:46:07.163975+00:00",
-      "topics": []
     },
     {
       "theme": "Cuisine",
