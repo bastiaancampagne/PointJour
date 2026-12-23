@@ -1,6 +1,152 @@
 {
-  "generated_at": "2026-12-23T02:42:54.158111+00:00",
+  "generated_at": "2026-12-23T10:34:10.986040+00:00",
   "items": [
+    {
+      "theme": "Cuisine",
+      "title": "Vous n'avez jamais préparé vos pommes de terre de cette façon ! Découvrez la recette parfaite pour accompagner votre volaille de Noël",
+      "url": "https://www.750g.com/vous-n-avez-jamais-prepare-vos-pommes-de-terre-de-cette-facon-decouvrez-la-recette-parfaite-pour-accompagner-votre-volaille-de-noel-a45039.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Pour accompagner une volaille de Noël, les pommes de terre ont plus d'un tour dans leur sac. Cette année, oubliez les pommes de terre sautées et les gratins classiques. Avec cette découpe en accordéon, elles deviennent fondantes, parfumées et jolime1",
+      "publishedAt": "2026-12-23T09:00:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:53.621822+00:00",
+      "topics": [
+        "Four"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Repas de Noël : peut-on vraiment tout préparer 48 heures à l'avance ? La réponse va vous surprendre !",
+      "url": "https://www.750g.com/repas-de-noel-peut-on-vraiment-tout-preparer-48-heures-a-l-avance-la-reponse-va-vous-surprendre-a45032.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Entre les courses, les préparatifs et les cuissons, le repas de Noël peut vite devenir un marathon. Pourtant, avec un peu d'organisation, il est possible de s'épargner bien des efforts. Encore faut-il savoir ce qui supporte vraiment d'attendre…",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:53.733609+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Rimac Nevera (2021-2026). Quel héritage pour l’hypercar électrique de tous les records ?",
+      "url": "https://www.largus.fr/actualite-automobile/rimac-nevera-2021-2026-quel-heritage-pour-lhypercar-electrique-de-tous-les-records-40023410.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "La production de la Rimac Nevera a cessé. L’hypercar électrique de quelque 2 000 ch a battu moult records et permis à Rimac de s’imposer comme constructeur, équipementier et groupe technologique, jusqu’à prendre le contrôle de Bugatti. Mais son segment de marché peine toujours à attirer.",
+      "publishedAt": "2026-12-23T07:47:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:31.333392+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-23T07:24:30+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "23 décembre 08h15 Régime des IJSS maladie et AT/MP, allocations chômage : les lois de budget pour 2027 serrent la vis Social Paye Projet de texte Loi de finances pour 2027 LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/regime-des-ijss-maladie-et-at-mp-allocations-chomage-les-lois-de-budget-pour-2027-serrent-la-vis",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adoptées le 18 décembre 2026, les lois de finances (LF) et de financement de la sécurité sociale (LFSS) pour 2027",
+      "publishedAt": "2026-12-23T07:15:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:20.726914+00:00",
+      "topics": [
+        "IJSS"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Attestation employeur : un document bientôt remis directement par France Travail",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/attestation-employeur-un-document-bientot-remis-directement-par-france-travail",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-23T07:12:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:27.216282+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "23 décembre 08h00 Doit-on prendre en compte la PPV dans le calcul du montant global des rémunérations versées aux 5 ou 10 personnes les mieux rémunérées ? Compta-Audit Autres sources",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/doit-on-prendre-en-compte-la-ppv-dans-le-calcul-du-montant-global-des-remunerations-versees-aux-5-ou-10-personnes-les-mieux-remunerees",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le régime d’exonération de la PPV n’affecte pas sa nature : elle constitue une rémunération. À ce titre, elle doit être",
+      "publishedAt": "2026-12-23T07:00:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:22.654793+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "23 décembre 08h00 Rachat des jours de repos, plan de partage de la valorisation de l’entreprise, contrat de valorisation de l’expérience : la LFSS 2027 prolonge plusieurs règles Social Paye Projet de texte LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/rachat-des-jours-de-repos-plan-de-partage-de-la-valorisation-de-l-entreprise-contrat-de-valorisation-de-l-experience-la-lfss-2027-prolonge-plusieurs-regles-834e524b-d067-48ac-85a9-30050469aded",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adoptée le 18 décembre 2026, la loi de financement de la sécurité sociale (LFSS) pour 2027 pérennise le dispositif de",
+      "publishedAt": "2026-12-23T07:00:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:24.375718+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Net-entreprises précise comment déclarer la PPVE en DSN",
+      "url": "https://www.legisocial.fr/actualites-sociales/8297-net-entreprises-precise-comment-declarer-ppve-dsn.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Montant net social, abattement pour frais professionnels, contribution patronale de 30 %… Net-entreprises apporte plusieurs précisions sur les modalités déclaratives de la prime de partage de la valorisation de l’entreprise (PPVE) en DSN.",
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:17.452434+00:00",
+      "topics": [
+        "DSN",
+        "Net social"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Entretien d’embauche : les questions interdites par le Code du travail",
+      "url": "https://www.legisocial.fr/actualites-sociales/7671-entretien-embauche-questions-interdites-code-travail.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Lors d’un recrutement, l’employeur est tenu de respecter un principe fondamental : seules les informations directement liées à l’emploi proposé ou à l’évaluation des compétences professionnelles du candidat peuvent être demandées. Toute question d’ordre personnel est strictement prohibée.",
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:17.452605+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Indemnités de rupture 2027 : plafond d’exonération de 48 900 €",
+      "url": "https://www.legisocial.fr/reperes-sociaux/indemnites-rupture-2027-plafond-exoneration-48-900.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, le régime social et fiscal des indemnités de rupture évolue. Le plafond d’exonération est désormais fixé à 48 900 €, soit un plafond annuel de la Sécurité sociale. Licenciement, rupture conventionnelle, départ ou mise à la retraite… Découvrez les règles d’exonération applicables selon le motif de rupture du contrat de travail.",
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:17.452769+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Répondre à un souhait d’évolution d’un salarié en 2027",
+      "url": "https://www.legisocial.fr/actualites-sociales/7673-repondre-souhait-evolution-salarie.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Vos collaborateurs peuvent exprimer des désirs d’évolution de carrière en interne ou en externe. Accompagner les souhaits d'évolution professionnelle constitue une dimension essentielle du management et de la politique de fidélisation des talents.",
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T10:33:17.453034+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Enquête - Argent de poche - Un pas vers l’autonomie",
@@ -22,20 +168,6 @@
       "publishedAt": "2026-12-23T02:00:00+00:00",
       "discoveredAt": "2026-12-23T02:42:11.765849+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-22T18:24:04+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
     },
     {
       "theme": "Auto",
@@ -14824,11 +14956,6 @@
       "theme": "Paie",
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Paie",
-      "source": "Agirc-Arrco",
-      "error": "<urlopen error timed out>"
     },
     {
       "theme": "Auto",
