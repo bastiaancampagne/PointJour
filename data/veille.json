@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-23T23:22:08.811602+00:00",
+  "generated_at": "2026-12-24T03:34:26.514465+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Actualité - Automédication – Les pastilles contre le mal de gorge sont-elles vraiment efficaces ?",
+      "url": "https://www.quechoisir.org/actualite-automedication-les-pastilles-contre-le-mal-de-gorge-sont-elles-vraiment-efficaces-n180484/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Drill, Strepsils, Lysopaïne : on connaît le nom de ces pastilles contre le mal de gorge sans toujours savoir ce qu’il y a dedans. Ces médicaments sont-ils efficaces ? Valent-ils leur prix ? Quels sont les meilleurs moyens de soulager une gorge irritée ?",
+      "publishedAt": "2026-12-24T02:00:00+00:00",
+      "discoveredAt": "2026-12-24T03:33:56.576848+00:00",
+      "topics": [
+        "Achat"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Conseils - Garantie légale de conformité - Ce que le vendeur ne peut pas vous refuser",
+      "url": "https://www.quechoisir.org/conseils-garantie-legale-de-conformite-ce-que-le-vendeur-ne-peut-pas-vous-refuser-n180460/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Un produit défectueux, un appareil qui tombe en panne, un vendeur qui refuse une prise en charge… La garantie légale de conformité vous protège lors de l’achat d’un produit et impose des obligations aux vendeurs professionnels. Encore faut-il connaître vos droits pour les faire valoir ! Produits neufs, d’occasion ou reconditionnés, délais de garantie, preuve du défaut, réparation, remplacement ou remboursement : Que Choisir Ensemble décrypte les règles applicables afin de vous aider à faire face aux professionnels récalcitrants.",
+      "publishedAt": "2026-12-24T02:00:00+00:00",
+      "discoveredAt": "2026-12-24T03:33:56.577020+00:00",
+      "topics": [
+        "Achat",
+        "Réparation"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -15000,11 +15027,6 @@
       "theme": "Paie",
       "source": "Agirc-Arrco",
       "error": "<urlopen error timed out>"
-    },
-    {
-      "theme": "Auto",
-      "source": "Sécurité routière",
-      "error": "Remote end closed connection without response"
     },
     {
       "theme": "Auto",
