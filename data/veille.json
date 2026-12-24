@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-24T11:47:52.620299+00:00",
+  "generated_at": "2026-12-24T19:05:31.903601+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-24T18:24:00+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Lucid Gravity (2026). Le SUV électrique californien franchit la barre record des 1 000 km d’autonomie",
+      "url": "https://www.largus.fr/actualite-automobile/lucid-gravity-2026-le-suv-electrique-californien-franchit-la-barre-record-des-1-000-km-dautonomie-40023590.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Lucid se fait remarquer avant son arrivée sur notre marché en 2027. Le SUV familial Gravity vient en effet de signer un record d’autonomie dans l’Hexagone en parcourant plus de 1 000 km sans recharge. Une première pour un SUV électrique qui vaut au modèle de faire son entrée au Guinness des records.",
+      "publishedAt": "2026-12-24T13:09:00+00:00",
+      "discoveredAt": "2026-12-24T19:04:40.827005+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
     {
       "theme": "Paie",
       "title": "24 décembre 09h00 Le projet de décret sur la baisse de la cotisation maladie et le paramétrage 2027 de la RGDU Paye Projet de texte",
@@ -101,6 +128,30 @@
       "topics": []
     },
     {
+      "theme": "Paie",
+      "title": "Contribution à la formation professionnelle continue 2027 : 0,55 % ou 1 % selon l’effectif",
+      "url": "https://www.legisocial.fr/reperes-sociaux/contribution-formation-professionnelle-continue-2027-055-1-effectif.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, l’employeur calcule la contribution à la formation professionnelle au taux de 0,55 % ou de 1 % selon l’effectif de l’entreprise. En cas d’embauche en CDD, la rémunération du salarié entre, sauf exception, dans le calcul de deux contributions. Comment déterminer la base de chacune et quel montant déclarer en DSN ?",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T19:04:28.742024+00:00",
+      "topics": [
+        "DSN"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Épargne salariale 2027 : abondement du PEE limité à 3 912 € et du PERCO à 7 824 €",
+      "url": "https://www.legisocial.fr/reperes-sociaux/epargne-salariale-2027-abondement-pee-limite.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, l’abondement de l’employeur est plafonné à 3 912 € pour le PEE et à 7 824 € pour le PERCO, soit respectivement 8 % et 16 % du plafond annuel de la Sécurité sociale. Une seconde limite s’applique, l’abondement ne pouvant excéder le triple du versement du salarié. Retrouvez les règles de calcul et un exemple d’application en paie.",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T19:04:28.742144+00:00",
+      "topics": []
+    },
+    {
       "theme": "Auto",
       "title": "Actualité - Automédication – Les pastilles contre le mal de gorge sont-elles vraiment efficaces ?",
       "url": "https://www.quechoisir.org/actualite-automedication-les-pastilles-contre-le-mal-de-gorge-sont-elles-vraiment-efficaces-n180484/",
@@ -125,20 +176,6 @@
       "topics": [
         "Achat",
         "Réparation"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-23T18:23:57+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
       ]
     },
     {
@@ -15043,6 +15080,19 @@
     },
     {
       "theme": "Cuisine",
+      "title": "Tartiflette facile et rapide",
+      "url": "https://www.cuisineaz.com/recettes/tartiflette-facile-et-rapide-123185.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Finies les petites salades composées de l'été ! Pour affronter le froid rude de l’hiver, rien ne vaut la générosité de la tartiflette. Originaire de Savoie, ce...",
+      "publishedAt": "2026-06-09T03:03:44.450000+00:00",
+      "discoveredAt": "2026-12-24T19:05:28.581324+00:00",
+      "topics": [
+        "Rapide"
+      ]
+    },
+    {
+      "theme": "Cuisine",
       "title": "Plat de poisson à préparer à l'avance : gratin de cabillaud",
       "url": "https://www.cuisineaz.com/recettes/soupe-de-courge-butternut-a-tomber-par-terre-123009.aspx",
       "source": "CuisineAZ",
@@ -15104,7 +15154,7 @@
     {
       "theme": "Paie",
       "source": "URSSAF",
-      "error": "Remote end closed connection without response"
+      "error": "<urlopen error timed out>"
     },
     {
       "theme": "Paie",
@@ -15112,18 +15162,13 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "theme": "Paie",
+      "source": "Agirc-Arrco",
+      "error": "<urlopen error timed out>"
+    },
+    {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "Manger Bouger",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
