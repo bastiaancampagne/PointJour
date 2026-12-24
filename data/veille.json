@@ -1,6 +1,105 @@
 {
-  "generated_at": "2026-12-24T03:34:26.514465+00:00",
+  "generated_at": "2026-12-24T11:47:52.620299+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "24 décembre 09h00 Le projet de décret sur la baisse de la cotisation maladie et le paramétrage 2027 de la RGDU Paye Projet de texte",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/le-projet-de-decret-sur-la-baisse-de-la-cotisation-maladie-et-le-parametrage-2027-de-la-rgdu",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le projet de décret sur le paramétrage de la réduction générale dégressive unique de cotisations patronales (RGDU) au 1er janvier 2027",
+      "publishedAt": "2026-12-24T08:00:00+00:00",
+      "discoveredAt": "2026-12-24T11:47:41.014627+00:00",
+      "topics": [
+        "RGDU",
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Une bûche de Noël façon Ferrero Rocher : le dessert irrésistible qui va voler la vedette au repas",
+      "url": "https://www.750g.com/une-buche-de-noel-facon-ferrero-rocher-le-dessert-irresistible-qui-va-voler-la-vedette-au-repas-a45042.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Le réveillon, c'est ce soir ! Si vous n'avez pas encore trouvé d'idée de dessert, cette bûche façon Rocher Ferrero va vous sauver la mise. Succès assuré !",
+      "publishedAt": "2026-12-24T08:00:00+00:00",
+      "discoveredAt": "2026-12-24T11:47:50.078471+00:00",
+      "topics": [
+        "Desserts"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Prix Leapmotor B03 (2026). Gamme et équipements de la petite compacte électrique",
+      "url": "https://www.largus.fr/actualite-automobile/prix-leapmotor-b03-2026-gamme-et-equipements-de-la-petite-compacte-electrique-40023565.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Leapmotor complète sa gamme française avec la B03. Cette petite compacte électrique affichée 23 400 €, voire 21 900 € jusqu’à fin mars 2027 grâce à une remise. Concurrente d’une Renault 5 autant que d’une Hyundai Ioniq 3, la chinoise jouit d’un équipement complet.",
+      "publishedAt": "2026-12-24T07:57:00+00:00",
+      "discoveredAt": "2026-12-24T11:47:44.898776+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Réforme des titres restaurant : dématérialisation, courses alimentaires pérennisées et fin des avantages pour les employeurs",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/reforme-des-titres-restaurant-perennisation-de-leur-usage-etendu-et-fin-des-remises-commerciales-accordees-par-les-emetteurs",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-24T07:22:00+00:00",
+      "discoveredAt": "2026-12-15T21:55:18.217522+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Calcul de la retraite en 2027 : jusqu’à 2 037,50 € par mois",
+      "url": "https://www.legisocial.fr/reperes-sociaux/calcul-retraite-2027-retraite-base.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, le montant maximal de la retraite de base s’élève à 2 037,50 € bruts par mois, hors majorations et surcote. Quel salaire faut-il percevoir pour valider un trimestre de retraite ? Combien coûte le rachat d’un trimestre de stage en entreprise ? Retrouvez les montants et les règles de calcul applicables en 2027.",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T11:47:38.916310+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Noël au bureau : quand la magie des fêtes rencontre le droit du travail",
+      "url": "https://www.legisocial.fr/actualites-sociales/8269-noel-bureau-magie-fetes-rencontre-droit-travail.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "À l'approche des fêtes, les entreprises rivalisent d'imagination pour créer de la convivialité : primes, cadeaux, repas, arbres de Noël ou soirées de Nouvel An. Mais lorsque la magie des fêtes rencontre le droit du travail, les juges ne sont jamais très loin.",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T11:47:38.916465+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "PLF et PLFSS 2027 adoptés : quelles sont les principales mesures en paie ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/8298-plf-plfss-2027-adoptes-quelles-sont-principales-mesures-paie.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le PLF et le PLFSS pour 2027 ont été définitivement adoptés le 18 décembre 2026. RGDU, prime de partage de la valeur, indemnités de rupture, IJSS… Tour d’horizon des principales mesures qui pourraient impacter la paie en 2027.",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T11:47:38.916572+00:00",
+      "topics": [
+        "RGDU",
+        "IJSS"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Mise à la retraite par l’employeur en 2027 : à partir de 67 ans",
+      "url": "https://www.legisocial.fr/reperes-sociaux/mise-retraite-employeur-2027-67-ans.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "À 67 ans, un salarié peut refuser la mise à la retraite proposée par son employeur. Ce n’est qu’à partir de 70 ans que ce dernier peut lui imposer de quitter l’entreprise. En 2027, à quelle date faut-il interroger le salarié et comment calculer l’indemnité à lui verser à la rupture du contrat ?",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T11:47:38.916696+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Actualité - Automédication – Les pastilles contre le mal de gorge sont-elles vraiment efficaces ?",
@@ -720,6 +819,17 @@
     },
     {
       "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-12-18T09:07:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
       "title": "Menu Batch Cooking du midi",
       "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-midi-faciles-pour-la-semaine-du-21-au-25-decembre-2026-9569/interne/1.aspx",
       "source": "CuisineAZ",
@@ -1260,17 +1370,6 @@
       ]
     },
     {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-12-15T16:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
-      "topics": []
-    },
-    {
       "theme": "Auto",
       "title": "Airbags Takata. Stellantis va indemniser des propriétaires de véhicules ayant fait l’objet d’un stop drive",
       "url": "https://www.largus.fr/actualite-automobile/airbags-takata-stellantis-va-indemniser-des-proprietaires-de-vehicules-ayant-fait-lobjet-dun-stop-drive-40022114.html",
@@ -1323,17 +1422,6 @@
       "summary": "Le designer automobile de l'équipe Alpine, Stéphan Barral, également photographe chasseur de prototypes, est décédé. L’A110 moderne lui doit beaucoup, et L’argus a pu vous révéler de très nombreux scoops grâce à ses clichés.",
       "publishedAt": "2026-12-15T07:52:00+00:00",
       "discoveredAt": "2026-12-15T21:55:21.180353+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Paie",
-      "title": "Réforme des titres restaurant : dématérialisation, courses alimentaires pérennisées et fin des avantages pour les employeurs",
-      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/reforme-des-titres-restaurant-perennisation-de-leur-usage-etendu-et-fin-des-remises-commerciales-accordees-par-les-emetteurs",
-      "source": "Éditions Tissot",
-      "sourceKind": "EXPERT PAIE",
-      "summary": "",
-      "publishedAt": "2026-12-15T07:15:00+00:00",
-      "discoveredAt": "2026-12-15T21:55:18.217522+00:00",
       "topics": []
     },
     {
@@ -15024,13 +15112,18 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "theme": "Paie",
-      "source": "Agirc-Arrco",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "theme": "Auto",
       "source": "ADEME",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "Manger Bouger",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
