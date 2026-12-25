@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-25T06:38:44.923538+00:00",
+  "generated_at": "2026-12-25T15:01:50.265408+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-25T12:24:02+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
     {
       "theme": "Paie",
       "title": "Comment utiliser les tests salivaires pour détecter la consommation de drogues dans l’entreprise ?",
@@ -46,20 +60,6 @@
       "publishedAt": "2026-12-25T05:00:00+00:00",
       "discoveredAt": "2026-12-25T06:38:07.021466+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-24T18:24:00+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
     },
     {
       "theme": "Auto",
@@ -902,17 +902,6 @@
     },
     {
       "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-12-18T09:07:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Cuisine",
       "title": "Menu Batch Cooking du midi",
       "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-midi-faciles-pour-la-semaine-du-21-au-25-decembre-2026-9569/interne/1.aspx",
       "source": "CuisineAZ",
@@ -1436,6 +1425,17 @@
       "summary": "Après le compromis trouvé en commission mixte paritaire, la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du",
       "publishedAt": "2026-12-15T16:15:00+00:00",
       "discoveredAt": "2026-12-16T09:56:07.051724+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-12-15T16:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
       "topics": []
     },
     {
@@ -9398,19 +9398,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Le chinois Chery finalise son petit SUV à moins de 20 000 € pour l’Europe",
-      "url": "https://www.largus.fr/actualite-automobile/le-chinois-chery-finalise-son-petit-suv-a-moins-de-20-000-e-pour-leurope-40014567.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Nous nous sommes rendus chez Chery en Chine pour découvrir la maquette de son futur modèle de segment B qui sera révélé fin 2027. Ce petit SUV électrique ou hybride s’annonce prometteur et pas cher. Il devrait être produit en Europe.",
-      "publishedAt": "2026-10-26T14:42:00+00:00",
-      "discoveredAt": "2026-10-26T20:40:11.021175+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "26 octobre 12h57 Complémentaires santé : le Conseil constitutionnel censure la mesure de gel du montant des cotisations de la LFSS 2026 Social Paye Journal officiel LFSS 2026",
       "url": "https://www.revue-fiduciaire.com/actualite/article/complementaires-sante-le-conseil-constitutionnel-censure-la-mesure-de-gel-du-montant-des-cotisations-de-la-lfss-2026",
@@ -9421,20 +9408,6 @@
       "discoveredAt": "2026-10-26T20:39:57.849871+00:00",
       "topics": [
         "Cotisations"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Prix Renault Trafic (2026). Les versions fourgon et combi gardent leur diesel mais gagnent des équipements",
-      "url": "https://www.largus.fr/actualite-automobile/prix-renault-trafic-2026-les-versions-fourgon-et-combi-gardent-leur-diesel-mais-gagnent-des-equipements-40014525.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Le Renault Trafic thermique reçoit quelques évolutions techniques ainsi que de nouveaux équipements, en version tourisme comme en utilitaire et ce, pour perdurer encore quelques années. La première débute à 42 900 € TTC quand la seconde réclame 33 900 € HT.",
-      "publishedAt": "2026-10-26T11:57:00+00:00",
-      "discoveredAt": "2026-10-26T20:40:11.021298+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
       ]
     },
     {
@@ -9470,17 +9443,6 @@
       "summary": "",
       "publishedAt": "2026-10-26T07:36:00+00:00",
       "discoveredAt": "2026-10-26T20:40:06.644595+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Dartz Nightshark VI (2026). Le grand SUV blindé du jeu vidéo Grand Theft Auto Online devient réalité",
-      "url": "https://www.largus.fr/actualite-automobile/dartz-nightshark-vi-2026-le-grand-suv-blinde-du-jeu-video-grand-theft-auto-online-devient-realite-40014409.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Le constructeur letton Dartz a fabriqué un exemplaire du HVY Nightshark, le SUV blindé apparu dans le jeu vidéo GTA Online en 2017. Cette réalisation extravagante fera sa première apparition publique à Miami durant la semaine où sortira Grand Theft Auto VI, le 19 novembre 2026.",
-      "publishedAt": "2026-10-26T07:22:00+00:00",
-      "discoveredAt": "2026-10-26T20:40:11.021429+00:00",
       "topics": []
     },
     {
