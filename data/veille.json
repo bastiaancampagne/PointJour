@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:01:50.265408+00:00",
+  "generated_at": "2026-12-25T20:47:50.199180+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,10 +8,23 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-25T12:24:02+00:00",
+      "publishedAt": "2026-12-25T18:23:57+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Essai longue distance Dacia Striker Hybrid 150 4x4 (2027) : notre verdict après 2 300 km",
+      "url": "https://www.largus.fr/actualite-automobile/essai-longue-distance-dacia-striker-hybrid-150-4x4-2027-notre-verdict-apres-2-300-km-40022068.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Après le Dacia Striker hybride 155, au tour de la version hybride 150 4 x 4 de subir l’épreuve de notre test longue distance de 2 300 km. Une variante mue par un original système intégral à train arrière électrique, dont la carrière risque toutefois d’être obérée par un choix technique surprenant…",
+      "publishedAt": "2026-12-25T15:58:00+00:00",
+      "discoveredAt": "2026-12-25T20:47:13.019016+00:00",
+      "topics": [
         "Carburant"
       ]
     },
@@ -902,6 +915,17 @@
     },
     {
       "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-12-18T09:07:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
       "title": "Menu Batch Cooking du midi",
       "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-midi-faciles-pour-la-semaine-du-21-au-25-decembre-2026-9569/interne/1.aspx",
       "source": "CuisineAZ",
@@ -1425,17 +1449,6 @@
       "summary": "Après le compromis trouvé en commission mixte paritaire, la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du",
       "publishedAt": "2026-12-15T16:15:00+00:00",
       "discoveredAt": "2026-12-16T09:56:07.051724+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-12-15T16:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
       "topics": []
     },
     {
@@ -9370,17 +9383,6 @@
       "summary": "À la suite des violences urbaines des 17 et 18 octobre 2026, le ministère du Travail précise les conditions de recours à l’activité partielle pour les entreprises impactées. Un dispositif exceptionnel de prise en charge intégrale est également annoncé pour les entreprises de moins de 250 salariés ayant subi des dommages matériels. Un décret est attendu.",
       "publishedAt": "2026-10-27T05:00:00+00:00",
       "discoveredAt": "2026-10-27T06:28:44.927185+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Citroën ë-C3 Aircross : un lecteur de L'argus victime d'un défaut de conformité de sa batterie",
-      "url": "https://www.largus.fr/actualite-automobile/citroen-e-c3-aircross-un-lecteur-de-largus-victime-dun-defaut-de-conformite-de-sa-batterie-40014503.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Propriétaire d’un Citroën ë-C3 Aircross depuis décembre 2025, un lecteur de L'argus a découvert, rapport officiel à l’appui, une capacité de sa batterie de seulement 32,2 kWh nets contre 43,8 kWh annoncés. Il dénonce une autonomie décevante, mais aussi une dégradation précoce. Or, pour le moment, Citroën et Stellantis restent muets.",
-      "publishedAt": "2026-10-26T17:04:00+00:00",
-      "discoveredAt": "2026-10-26T20:40:11.021044+00:00",
       "topics": []
     },
     {
