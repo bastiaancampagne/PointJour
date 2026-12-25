@@ -1,6 +1,52 @@
 {
-  "generated_at": "2026-12-24T23:43:03.235751+00:00",
+  "generated_at": "2026-12-25T06:38:44.923538+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "Comment utiliser les tests salivaires pour détecter la consommation de drogues dans l’entreprise ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/7050-comment-utiliser-tests-salivaires-detecter-consommation-drogues-entreprise.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La consommation de drogue sur le lieu de travail constitue une faute justifiant une sanction disciplinaire pouvant aller jusqu’au licenciement. Quelles sont les obligations de l'employeur en 2027 ? Peut-il imposer un dépistage de stupéfiants ? Quels salariés peuvent être contrôlés ?",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "discoveredAt": "2026-12-25T06:38:07.021082+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Devoir de vigilance et intelligence artificielle : une responsabilité sous-estimée aux conséquences juridiques majeures",
+      "url": "https://www.legisocial.fr/actualites-sociales/7652-devoir-vigilance-intelligence-artificielle-responsabilite-estimee-consequences-juridiques-majeures.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Depuis la loi du 27 mars 2017, les groupes de plus de 5 000 salariés doivent publier un plan de vigilance. Un rapport du collectif Intérêt à agir révèle que, sur 11 plans étudiés, 10 omettent les risques liés à l’IA, alors que ces technologies sont déjà déployées dans la logistique, la santé ou les RH. L’article expose les lacunes, les enjeux juridiques et cite l’exemple de Teleperformance, qui a intégré des mesures spécifiques, pour aider les entreprises à anticiper leur responsabilité.",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "discoveredAt": "2026-12-25T06:38:07.021258+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Rappel de salaire sur plusieurs mois : un seul bulletin de paie suffit",
+      "url": "https://www.legisocial.fr/jurisprudences-sociales/1716-rappel-salaire-plusieurs-mois-bulletin-paie.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans un arrêt du 18 novembre 2026, la Cour de cassation rappelle que l’employeur condamné à verser un rappel de salaire sur plusieurs mois peut établir un seul bulletin de paie rectificatif. Encore faut-il que celui-ci précise les périodes auxquelles se rapportent les différentes sommes versées.",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "discoveredAt": "2026-12-25T06:38:07.021362+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Épargne salariale : le Parlement vote un déblocage exceptionnel jusqu’à 7 500 €",
+      "url": "https://www.legisocial.fr/actualites-sociales/8299-epargne-salariale-parlement-vote-deblocage-exceptionnel-7-500.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le Parlement a définitivement adopté, le 17 décembre 2026, la loi prévoyant un déblocage exceptionnel de l’épargne salariale dans la limite de 7 500 €. De nouveaux cas de déblocage anticipé et une obligation d’information des employeurs sont également prévus.",
+      "publishedAt": "2026-12-25T05:00:00+00:00",
+      "discoveredAt": "2026-12-25T06:38:07.021466+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -9488,19 +9534,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Comment nous testons - Barres de son - Le protocole",
-      "url": "https://www.quechoisir.org/comment-nous-testons-barres-de-son-le-protocole-n15051/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "La qualité audio des barres de son est prépondérante dans l’évaluation. La facilité d’emploi, la consommation électrique et les fonctions multimédias complètent l’évaluation.",
-      "publishedAt": "2026-10-26T04:00:00+00:00",
-      "discoveredAt": "2026-10-26T20:40:11.613431+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Cuisine",
       "title": "Oubliez la sauce tomate : l'astuce de génie des Italiens pour sublimer vos pâtes avec du chou-fleur",
       "url": "https://www.750g.com/oubliez-la-sauce-tomate-l-astuce-de-genie-des-italiens-pour-sublimer-vos-pates-avec-du-chou-fleur-a44781.htm",
@@ -15169,11 +15202,6 @@
     {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
