@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-26T08:55:35.818118+00:00",
+  "generated_at": "2026-12-26T15:52:49.597238+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Essais automobiles : nos six voitures préférées de l’année 2026",
+      "url": "https://www.largus.fr/actualite-automobile/essais-automobiles-nos-six-voitures-preferees-de-lannee-2026-40023581.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Toutes ennuyeuses, les autos modernes ? Pas selon nos journalistes essayeurs, qui ont sélectionné 6 modèles enthousiasmants parmi les 160 testés en 2026. Retrouvez en vidéo leurs voitures « coup de cœur » qui s'échangent entre 16 000 € et… 300 000 € !",
+      "publishedAt": "2026-12-26T15:32:00+00:00",
+      "discoveredAt": "2026-12-26T15:52:04.342564+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,11 +19,24 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-26T07:24:28+00:00",
+      "publishedAt": "2026-12-26T15:24:13+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Économique, gourmande et originale, cette truite Wellington a tout pour devenir la star de votre repas du Nouvel An",
+      "url": "https://www.750g.com/economique-gourmande-et-originale-cette-truite-wellington-a-tout-pour-devenir-la-star-de-votre-repas-du-nouvel-an-a45046.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Le repas de Noël est à peine terminé, et il est déjà temps de penser à votre menu du Nouvel An. Ce Wellington de truite va assurément bluffer vos invités !",
+      "publishedAt": "2026-12-26T11:00:00+00:00",
+      "discoveredAt": "2026-12-26T15:52:31.301235+00:00",
+      "topics": [
+        "Économique"
       ]
     },
     {
@@ -9281,33 +9305,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Prix Renault Twingo Réversible (2026). La citadine électrique disponible en version utilitaire",
-      "url": "https://www.largus.fr/actualite-automobile/prix-renault-twingo-reversible-2026-la-citadine-electrique-disponible-en-version-utilitaire-40014717.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "La version société de la Renault Twingo E-Tech est désormais disponible à la commande à partir de 17 900 € HT. Cette variante Réversible, destinée aux professionnels, complète la gamme utilitaire électrique du constructeur.",
-      "publishedAt": "2026-10-27T14:03:00+00:00",
-      "discoveredAt": "2026-10-27T19:32:19.999472+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Acheter une voiture : le crédit auto est-il le bon choix ?",
-      "url": "https://www.largus.fr/actualite-automobile/acheter-une-voiture-le-credit-auto-est-il-le-bon-choix-40014739.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Mensualité, durée, coût total : tout ce qu'il faut comparer avant de souscrire un crédit auto. Simulations chiffrées et points de vigilance pour faire le bon choix.",
-      "publishedAt": "2026-10-27T12:00:00+00:00",
-      "discoveredAt": "2026-10-27T13:26:09.314731+00:00",
-      "topics": [
-        "Achat"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "Obligation de prévention du harcèlement moral et délai de prescription de l'action du salarié",
       "url": "https://www.legisocial.fr/jurisprudences-sociales/1700-obligation-prevention-harcelement-moral-delai-prescription-action-salariearie.html",
@@ -9351,17 +9348,6 @@
       "summary": "Diverses mesures ont été annoncées pour aider les employeurs et les travailleurs indépendants à surmonter les conséquences des",
       "publishedAt": "2026-10-27T11:00:00+00:00",
       "discoveredAt": "2026-10-27T13:26:00.886931+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Citroën 2CV (1949-1990). Les séries spéciales et éditions limitées de la Deudeuche en images",
-      "url": "https://www.largus.fr/actualite-automobile/citroen-2cv-1949-1990-les-series-speciales-et-editions-limitees-de-la-deudeuche-en-images-40014581.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "La Citroën 2CV n’en finit pas de faire l’actualité. Après la révélation de la 2CV Concept le 12 octobre au Mondial de Paris 2026, la mythique française sera mise à l’honneur lors du Salon Epoqu’auto (6-8 novembre), qui réunira le concept et les principales séries spéciales ayant jalonné sa longue carrière.",
-      "publishedAt": "2026-10-27T10:48:00+00:00",
-      "discoveredAt": "2026-10-27T13:26:09.314902+00:00",
       "topics": []
     },
     {
