@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:29:45.331918+00:00",
+  "generated_at": "2026-12-26T08:55:35.818118+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,8 +8,22 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-25T18:23:57+00:00",
+      "publishedAt": "2026-12-26T07:24:28+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Actualité - Microvoitures électriques – Les nouvelles citadines de demain ?",
+      "url": "https://www.quechoisir.org/actualite-microvoitures-electriques-les-nouvelles-citadines-de-demain-n180496/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Avec l’annonce de l’octroi d’une prime CEE de 2 000 € pour l’achat d’un quadricycle électrique lourd L7 en 2027, le gouvernement suscite l’espoir de toute une filière. Coup de projecteur sur ces véhicules intermédiaires entre la voiture sans permis et l’automobile classique, appelés à remplacer en partie les citadines.",
+      "publishedAt": "2026-12-26T02:00:00+00:00",
+      "discoveredAt": "2026-12-26T08:54:53.078360+00:00",
       "topics": [
         "Achat",
         "Carburant"
