@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:48:19.393131+00:00",
+  "generated_at": "2026-12-27T19:04:20.326304+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,12 +8,23 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-27T12:24:11+00:00",
+      "publishedAt": "2026-12-27T18:23:54+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Petit coup de mou après les fêtes ? Oubliez le bouillon détox, cette soupe repas va vous faire du bien !",
+      "url": "https://www.750g.com/petit-coup-de-mou-apres-les-fetes-oubliez-le-bouillon-detox-cette-soupe-repas-va-vous-faire-du-bien-a45049.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Vous avez fait quelques excès et abusé des bonnes choses lors des fêtes de fin d'année ? Pour vous remettre sur pied, voici une soupe à la fois légère et réconfortante qui va vous donner le coup de boost dont vous avez besoin !",
+      "publishedAt": "2026-12-27T18:00:00+00:00",
+      "discoveredAt": "2026-12-27T19:04:00.257211+00:00",
+      "topics": []
     },
     {
       "theme": "Cuisine",
@@ -9046,43 +9057,6 @@
       "topics": [
         "Ruptures"
       ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Essai Omoda 4 hybride (2027). Crossover de conquête",
-      "url": "https://www.largus.fr/actualite-automobile/essai-omoda-4-hybride-2027-crossover-de-conquete-40015056.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "La marque Omoda Jaecoo poursuit son offensive en Europe avec ce nouveau crossover compact Omoda 4 aux traits acérés. L’argus est allé sur ses terres, en Chine, pour le tester en avant-première en attendant son arrivée en France au premier trimestre 2027.",
-      "publishedAt": "2026-10-28T17:55:00+00:00",
-      "discoveredAt": "2026-10-28T18:58:44.868146+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Aston Martin Valhalla Spider (2026). La supercar britannique enlève le haut et pointe à 350 km/h",
-      "url": "https://www.largus.fr/actualite-automobile/aston-martin-valhalla-spider-2026-la-supercar-britannique-enleve-le-haut-et-pointe-a-350-km-h-40015067.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Aston Martin dévoile la version Spider de la Valhalla. Animée par le V8 hybride rechargeable maison de plus de 1 000 ch, la supercar britannique à ciel ouvert promet des performances identiques à celles du coupé. La voici en détail avant son arrivée sur nos routes au cours du troisième trimestre 2027.",
-      "publishedAt": "2026-10-28T17:02:00+00:00",
-      "discoveredAt": "2026-10-28T18:58:44.868382+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Route des châteaux du Médoc : un road trip au départ de Bordeaux",
-      "url": "https://www.largus.fr/actualite-automobile/route-des-chateaux-du-medoc-un-road-trip-au-depart-de-bordeaux-40015017.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Au départ de Bordeaux, la route des châteaux du Médoc se parcourt en voiture le long de l'estuaire de la Gironde, de la D2 jusqu'au bac de Lamarque, le temps d'une journée ou d'un week-end.",
-      "publishedAt": "2026-10-28T17:00:00+00:00",
-      "discoveredAt": "2026-10-28T18:58:44.868539+00:00",
-      "topics": []
     },
     {
       "theme": "Cuisine",
