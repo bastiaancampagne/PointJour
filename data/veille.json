@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:10:25.424536+00:00",
+  "generated_at": "2026-12-27T13:48:19.393131+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,7 +8,7 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-26T18:24:03+00:00",
+      "publishedAt": "2026-12-27T12:24:11+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
@@ -862,6 +862,17 @@
       ]
     },
     {
+      "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-12-19T16:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
+    },
+    {
       "theme": "Auto",
       "title": "Insolite. Une Mercedes Classe S 600 de 1997 vendue près des 740 000 € en Arabie Saoudite",
       "url": "https://www.largus.fr/actualite-automobile/insolite-une-mercedes-classe-s-600-de-1997-vendue-pres-des-740-000-e-en-arabie-saoudite-40022802.html",
@@ -960,17 +971,6 @@
       "summary": "Le 17 décembre 2026, le Parlement a définitivement adopté en première lecture la loi visant à permettre un déblocage exceptionnel de",
       "publishedAt": "2026-12-18T11:15:00+00:00",
       "discoveredAt": "2026-12-18T14:08:48.547880+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-12-18T09:07:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
       "topics": []
     },
     {
@@ -9177,17 +9177,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "60 ans de Toyota Corolla. Comment la compacte japonaise est devenue un best-seller mondial",
-      "url": "https://www.largus.fr/actualite-automobile/60-ans-de-toyota-corolla-comment-la-compacte-japonaise-est-devenue-un-best-seller-mondial-40014834.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "La Toyota Corolla a 60 ans en 2026 et détient depuis près de trente ans le titre de voiture la plus vendue du monde, avec plus de 57 millions d’unités produites à ce jour. Ce succès, Toyota l’a construit en adaptant la gamme et la production du modèle à ses marchés de destination. Rétrospective.",
-      "publishedAt": "2026-10-28T10:43:00+00:00",
-      "discoveredAt": "2026-10-28T13:17:25.142034+00:00",
-      "topics": []
-    },
-    {
       "theme": "Paie",
       "title": "28 octobre 10h54 Congé supplémentaire de naissance : pour les employeurs, un nouveau formulaire déclaratif à partir du 1er novembre 2026 Social Paye Autres sources",
       "url": "https://www.revue-fiduciaire.com/actualite/article/conge-supplementaire-de-naissance-pour-les-employeurs-un-nouveau-formulaire-declaratif-a-partir-du-1er-novembre-2026-959e6df5-d63f-44bd-9e7b-9eb4de0303e0",
@@ -15116,7 +15105,7 @@
     {
       "theme": "Paie",
       "source": "URSSAF",
-      "error": "Remote end closed connection without response"
+      "error": "<urlopen error timed out>"
     },
     {
       "theme": "Paie",
