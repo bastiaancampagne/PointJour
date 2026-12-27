@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:54:19.170284+00:00",
+  "generated_at": "2026-12-27T06:10:25.424536+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -9221,17 +9221,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "SUV compacts qui s'adaptent à la ville ou à l'autoroute : consommation réelle à 130 km/h",
-      "url": "https://www.largus.fr/actualite-automobile/suv-compacts-qui-sadaptent-a-la-ville-ou-a-lautoroute-consommation-reelle-a-130-km-h-40012924.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Le choix d'un véhicule familial impose de concilier deux environnements de conduite très différents. La recherche de polyvalence exige un gabarit capable de circuler facilement dans les rues étroites lors des trajets urbains quotidiens, tout en offrant le confort et l'autonomie nécessaires sur les grands axes routiers.",
-      "publishedAt": "2026-10-28T06:00:00+00:00",
-      "discoveredAt": "2026-10-28T13:17:25.142149+00:00",
-      "topics": []
-    },
-    {
       "theme": "Paie",
       "title": "Les conditions de validité d'une clause de non-concurrence sont très strictes",
       "url": "https://www.legisocial.fr/actualites-sociales/6895-conditions-validite-clause-concurrence-sont-strictes.html",
@@ -9252,19 +9241,6 @@
       "publishedAt": "2026-10-28T05:00:00+00:00",
       "discoveredAt": "2026-10-28T05:59:25.500824+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Comment nous testons - Aspirateurs balais rechargeables",
-      "url": "https://www.quechoisir.org/comment-nous-testons-aspirateurs-balais-rechargeables-n14903/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Nous testons régulièrement les aspirateurs balais sans fil proposés dans le commerce. Les performances d’aspiration sont déterminantes mais nous mesurons également leur autonomie, leur rapidité de chargement ou leur niveau sonore, tout en évaluant également leur facilité d’utilisation et d’entretien.",
-      "publishedAt": "2026-10-28T04:00:00+00:00",
-      "discoveredAt": "2026-10-28T18:58:45.881427+00:00",
-      "topics": [
-        "Entretien"
-      ]
     },
     {
       "theme": "Paie",
@@ -15140,7 +15116,7 @@
     {
       "theme": "Paie",
       "source": "URSSAF",
-      "error": "<urlopen error timed out>"
+      "error": "Remote end closed connection without response"
     },
     {
       "theme": "Paie",
@@ -15155,16 +15131,6 @@
     {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "Manger Bouger",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
