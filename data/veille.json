@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-28T03:03:46.477904+00:00",
+  "generated_at": "2026-12-28T12:01:16.062319+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "28 décembre 11h00 Saisie des rémunérations : revalorisation du barème au 1er janvier 2027 Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/saisie-des-remunerations-revalorisation-du-bareme-au-1er-janvier-2027",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Un décret publié le 24 décembre 2026 a revalorisé le barème des saisies sur rémunération à effet du 1er janvier 2027.",
+      "publishedAt": "2026-12-28T10:00:00+00:00",
+      "discoveredAt": "2026-12-28T12:00:20.187587+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,11 +19,73 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-27T18:23:54+00:00",
+      "publishedAt": "2026-12-28T07:24:06+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "28 décembre 08h00 La réduction de cotisations patronales « sapeurs-pompiers volontaires » pérennisée par la LFSS 2027 Paye Projet de texte LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/la-reduction-de-cotisations-patronales-sapeurs-pompiers-volontaires-perennisee-par-la-lfss-2027",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La loi de financement de la sécurité sociale (LFSS) pour 2027 pérennise la réduction de cotisations patronales dont bénéficient les",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "discoveredAt": "2026-12-28T12:00:22.333339+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "RGPD, email, caméra… idées reçues sur le contrôle des salariés",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/rgpd-email-camera-idees-recues-sur-le-controle-des-salaries",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "discoveredAt": "2026-12-28T12:00:26.038039+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Inspection du travail : étendue des pouvoirs de contrôle et délit d’obstacle",
+      "url": "https://www.legisocial.fr/actualites-sociales/7651-inspection-travail-etendue-pouvoirs-controle-delit-obstacle.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les agents de contrôle de l’inspection du travail jouent un rôle fondamental dans la garantie du respect du droit du travail. Pour les employeurs, faire obstacle à leurs vérifications constitue une infraction pénale passible d’un an d’emprisonnement et de 37 500 euros d’amende.",
+      "publishedAt": "2026-12-28T05:00:00+00:00",
+      "discoveredAt": "2026-12-28T12:00:16.962315+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Le contrôle URSSAF : entre pouvoir d’investigation et garanties procédurales",
+      "url": "https://www.legisocial.fr/actualites-sociales/7660-controle-urssaf-pouvoir-investigation-garanties-procedurales.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le contrôle URSSAF est un outil puissant de vérification du respect des obligations sociales des employeurs.",
+      "publishedAt": "2026-12-28T05:00:00+00:00",
+      "discoveredAt": "2026-12-28T12:00:16.962557+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "RGDU et PLFSS 2027 : les nouvelles règles de calcul",
+      "url": "https://www.legisocial.fr/actualites-sociales/8300-rgdu-plfss-2027-nouvelles-regles-calcul.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le PLFSS 2027 prévoit de modifier les modalités de calcul de la réduction générale dégressive unique (RGDU). L’intéressement, la participation et les abondements de l’employeur pourraient désormais impacter le montant des allègements de cotisations patronales.",
+      "publishedAt": "2026-12-28T05:00:00+00:00",
+      "discoveredAt": "2026-12-28T12:00:16.962756+00:00",
+      "topics": [
+        "RGDU",
+        "Cotisations"
       ]
     },
     {
@@ -89,6 +162,17 @@
       ]
     },
     {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking du midi",
+      "url": "https://www.cuisineaz.com/diaporamas/batch-cooking-10-recettes-du-midi-faciles-pour-la-semaine-du-28-decembre-2026-au-1-janvier-2027-9571/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-25T08:20:07.680000+00:00",
+      "discoveredAt": "2026-12-28T12:01:15.237029+00:00",
+      "topics": []
+    },
+    {
       "theme": "Paie",
       "title": "Comment utiliser les tests salivaires pour détecter la consommation de drogues dans l’entreprise ?",
       "url": "https://www.legisocial.fr/actualites-sociales/7050-comment-utiliser-tests-salivaires-detecter-consommation-drogues-entreprise.html",
@@ -132,6 +216,17 @@
       "summary": "Le Parlement a définitivement adopté, le 17 décembre 2026, la loi prévoyant un déblocage exceptionnel de l’épargne salariale dans la limite de 7 500 €. De nouveaux cas de déblocage anticipé et une obligation d’information des employeurs sont également prévus.",
       "publishedAt": "2026-12-25T05:00:00+00:00",
       "discoveredAt": "2026-12-25T06:38:07.021466+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Menu Batch Cooking du soir",
+      "url": "https://www.cuisineaz.com/diaporamas/menu-batch-cooking-du-28-decembre-2026-au-1-janvier-2027-10-recettes-du-soir-a-faire-en-1-h-seulement-9630/interne/1.aspx",
+      "source": "CuisineAZ",
+      "sourceKind": "RECETTES",
+      "summary": "Cuisine AZ, 101 000 délicieuses idées et recettes de cuisine classées par themes ou par catégories , avec photos, faciles ou techniques, 100% testées et validées par nos soins.",
+      "publishedAt": "2026-12-25T04:00:06.800000+00:00",
+      "discoveredAt": "2026-12-28T12:01:15.948209+00:00",
       "topics": []
     },
     {
@@ -15079,7 +15174,7 @@
     {
       "theme": "Paie",
       "source": "URSSAF",
-      "error": "<urlopen error timed out>"
+      "error": "Remote end closed connection without response"
     },
     {
       "theme": "Paie",
@@ -15087,28 +15182,8 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "theme": "Paie",
-      "source": "Agirc-Arrco",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "theme": "Auto",
-      "source": "Sécurité routière",
-      "error": "Remote end closed connection without response"
-    },
-    {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "Manger Bouger",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
