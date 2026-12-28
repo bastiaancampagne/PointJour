@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:05:33.308497+00:00",
+  "generated_at": "2026-12-28T03:03:46.477904+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -873,6 +873,17 @@
       ]
     },
     {
+      "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-12-19T16:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
+    },
+    {
       "theme": "Auto",
       "title": "Insolite. Une Mercedes Classe S 600 de 1997 vendue près des 740 000 € en Arabie Saoudite",
       "url": "https://www.largus.fr/actualite-automobile/insolite-une-mercedes-classe-s-600-de-1997-vendue-pres-des-740-000-e-en-arabie-saoudite-40022802.html",
@@ -971,17 +982,6 @@
       "summary": "Le 17 décembre 2026, le Parlement a définitivement adopté en première lecture la loi visant à permettre un déblocage exceptionnel de",
       "publishedAt": "2026-12-18T11:15:00+00:00",
       "discoveredAt": "2026-12-18T14:08:48.547880+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-12-18T09:07:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
       "topics": []
     },
     {
@@ -15093,7 +15093,22 @@
     },
     {
       "theme": "Auto",
+      "source": "Sécurité routière",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "theme": "Auto",
       "source": "ADEME",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "Manger Bouger",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
