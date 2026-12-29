@@ -1,6 +1,198 @@
 {
-  "generated_at": "2026-12-29T04:51:18.288717+00:00",
+  "generated_at": "2026-12-29T13:49:43.356960+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2026-12-29T12:24:28+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Volkswagen ID. Up (2027). Voici le nom de la future petite citadine électrique à moins de 20 000 €",
+      "url": "https://www.largus.fr/actualite-automobile/volkswagen-id-up-2027-voici-le-nom-de-la-future-petite-citadine-electrique-a-moins-de-20-000-e-40023710.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Volkswagen confirme l’appellation ID. Up de sa prochaine citadine électrique de segment A. Cette petite sœur de l’ID. Polo, future rivale de la Renault Twingo E-Tech, prendra donc la suite de l’e-Up!. Elle doit être lancée en 2027 avec un prix de base tout juste inférieur à 20 000 €.",
+      "publishedAt": "2026-12-29T11:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:49:06.413777+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Réveillon du 31 sans alcool : toutes nos idées de boissons festives pour trinquer à minuit… avec une recette de cocktail en bonus !",
+      "url": "https://www.750g.com/reveillon-du-31-sans-alcool-toutes-nos-idees-de-boissons-festives-pour-trinquer-a-minuit-avec-une-recette-de-cocktail-en-bonus-a45059.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "La fête du 31 décembre est souvent synonyme de soirée alcoolisée. Si vous ne buvez pas d'alcool mais n'avez pas pour autant envie de trinquer au multifruits, voici quelques idées de boissons sans alcool mais néanmoins festives et savoureuses.",
+      "publishedAt": "2026-12-29T11:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:49:31.055864+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "29 décembre 09h39 La LFSS 2027 facilite le parcours des salariés effectuant un don d'organes ou de moelle osseuse Social Paye Projet de texte LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/la-lfss-2027-facilite-le-parcours-des-salaries-effectuant-un-don-d-organes-ou-de-moelle-osseuse-be706b58-5157-48c8-9716-5b90c9ff1684",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adoptée le 18 décembre 2026, la loi de financement de la sécurité sociale (LFSS) pour 2027 consacre le statut du donneur",
+      "publishedAt": "2026-12-29T08:39:27+00:00",
+      "discoveredAt": "2026-12-29T13:48:59.200355+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Epargne salariale : vers un déblocage exceptionnel et de nouvelles obligations à la charge de l’employeur",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/epargne-salariale-vers-un-deblocage-exceptionnel-et-de-nouvelles-obligations-a-la-charge-de-lemployeur",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-29T08:30:00+00:00",
+      "discoveredAt": "2026-12-29T13:49:03.247322+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "29 décembre 08h32 Compte personnel de formation : ce qui change sur le reste à charge avec la loi de finances pour 2027 Social Paye Projet de texte Loi de finances pour 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/compte-personnel-de-formation-ce-qui-change-sur-le-reste-a-charge-avec-la-loi-de-finances-pour-2027",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adoptée le 18 décembre 2026, la loi de finances pour 2027 module le reste à charge des salariés qui mobilisent leur",
+      "publishedAt": "2026-12-29T07:32:53+00:00",
+      "discoveredAt": "2026-12-29T13:49:01.249655+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Saisie et cession sur salaire 2027",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/saisie-et-cession-sur-salaire",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-29T06:30:00+00:00",
+      "discoveredAt": "2026-12-29T13:49:03.247415+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "CDD successifs sur un même poste : attention au respect du délai de carence",
+      "url": "https://www.legisocial.fr/actualites-sociales/8283-cdd-successifs-poste-attention-respect-delai-carence.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le recours au contrat à durée déterminée répond à des besoins temporaires de l'entreprise. Pour éviter qu'un employeur ne pourvoie durablement un emploi par une succession de contrats précaires, le Code du travail encadre strictement les possibilités d'enchaîner plusieurs CDD sur un même poste.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:48:56.581934+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Frais de télétravail 2027 : jusqu’à 2,70 € par jour exonérés de cotisations",
+      "url": "https://www.legisocial.fr/reperes-sociaux/frais-teletravail-2027-270-jour-exoneres-cotisations.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "2,70 € par jour télétravaillé, dans la limite de 59,40 € par mois. C’est le plafond d’exonération à retenir en 2027 pour les frais de télétravail lorsque l’employeur choisit le forfait journalier de droit commun. Comment calculer l’allocation mensuelle pour un salarié qui télétravaille deux jours par semaine ? Quelle part du loyer peut être remboursée sur justificatifs ?",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:48:56.582144+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Déblocage exceptionnel de l’épargne salariale jusqu’à 7 500 € : le Parlement adopte la proposition de loi",
+      "url": "https://www.legisocial.fr/actualites-sociales/8303-deblocage-exceptionnel-epargne-salariale-7-500-parlement-adopte-proposition-loi.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le Parlement a définitivement adopté la proposition de loi relative au déblocage exceptionnel de l’épargne salariale. Outre la possibilité de débloquer jusqu’à 7 500 €, le texte prévoit deux nouveaux cas de déblocage anticipé et une obligation d’information à la charge de l’employeur.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:48:56.582351+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Avantage en nature repas 2027 : 5,60 € par repas",
+      "url": "https://www.legisocial.fr/reperes-sociaux/avantage-nature-repas-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, l’avantage en nature repas est estimé à 5,60 € par repas. À la cantine, une participation du salarié de 2,80 € suffit pour que l’employeur puisse négliger cet avantage. Dans les hôtels, cafés et restaurants, le calcul repose sur le minimum garanti, soit 4,39 € par repas au 1er janvier.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:48:56.582521+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Avantage en nature NTIC 2027 : un forfait annuel de 10 %",
+      "url": "https://www.legisocial.fr/reperes-sociaux/avantage-nature-ntic-2027-forfait-annuel.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, l’avantage en nature NTIC peut être évalué forfaitairement à 10 % du prix d’achat TTC du matériel ou du coût annuel de l’abonnement. L’employeur peut également opter pour une évaluation au réel. Découvrez les modalités de calcul de cet avantage en nature et son traitement sur le bulletin de paie.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:48:56.582677+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Avantage en nature logement 2027 : barème et calcul selon les 8 tranches de salaire",
+      "url": "https://www.legisocial.fr/reperes-sociaux/avantage-nature-logement-2027-bareme-calcul-8-tranches-salaire.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, le barème de l’avantage en nature logement comporte 8 tranches de rémunération, déterminées en fonction du plafond mensuel de la Sécurité sociale de 4 075 €. Retrouvez les montants forfaitaires selon le salaire brut et le nombre de pièces principales du logement, les modalités d’évaluation au réel et un exemple de calcul en paie.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:48:56.582844+00:00",
+      "topics": [
+        "PMSS"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Allocations forfaitaires pour frais professionnels 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/allocations-forfaitaires-frais-professionnels-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "21,80 € par repas, c’est la limite d’exonération de cotisations sociales en 2027 pour un salarié en déplacement contraint de déjeuner au restaurant. Retrouvez les barèmes des allocations forfaitaires pour frais de repas, de grand déplacement et de mobilité professionnelle, revalorisés de 1,7 % au 1er janvier 2027.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:48:56.583001+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Barème des indemnités kilométriques 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/bareme-indemnites-kilometriques-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Une majoration de 20 % s’applique aux indemnités kilométriques des véhicules 100 % électriques. Pour les autres véhicules, le montant du remboursement dépend notamment de la puissance fiscale et du nombre de kilomètres parcourus à titre professionnel. Retrouvez le barème kilométrique 2027 des voitures et des deux-roues ainsi que les conditions d’exonération de cotisations sociales.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:48:56.583174+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Limites d’exonération des indemnités de petit déplacement dans le BTP en 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/limites-exoneration-indemnites-petit-deplacement-btp-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "10,40 € par repas sur chantier, c’est la limite d’exonération retenue en 2027 pour un ouvrier du BTP qui ne peut pas rentrer déjeuner et n’est pas contraint de manger au restaurant. Pour les frais de transport, le plafond dépend du kilométrage aller-retour. L’indemnité de trajet, quant à elle, entre intégralement dans le salaire brut soumis à cotisations.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T13:48:56.583343+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Actualité - Perte d'autonomie - Quelles solutions pour payer la facture ?",
@@ -11,20 +203,6 @@
       "publishedAt": "2026-12-29T02:00:00+00:00",
       "discoveredAt": "2026-12-29T04:51:04.499061+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-28T18:23:55+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
     },
     {
       "theme": "Auto",
@@ -1093,17 +1271,6 @@
       "topics": [
         "Desserts"
       ]
-    },
-    {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-12-19T16:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
-      "topics": []
     },
     {
       "theme": "Auto",
@@ -8966,19 +9133,6 @@
       "topics": []
     },
     {
-      "theme": "Auto",
-      "title": "Tesla (2026). Une mise à jour spécial Halloween",
-      "url": "https://www.largus.fr/actualite-automobile/tesla-2026-une-mise-a-jour-special-halloween-40015558.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "À l’occasion d’Halloween, Tesla propose une mise à jour disponible gratuitement sur tous ses modèles. Au menu de ce nouveau mode : des sons terrifiants, un inédit show de lumière ou encore un costume de fantôme pour le véhicule.",
-      "publishedAt": "2026-10-30T13:13:00+00:00",
-      "discoveredAt": "2026-10-30T16:04:38.871027+00:00",
-      "topics": [
-        "Achat"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "30 octobre 12h55 Intempéries en Corse : l’Urssaf et le CPSTI en soutien des professionnels impactés Paye Autres sources",
       "url": "https://www.revue-fiduciaire.com/actualite/article/intemperies-en-corse-l-urssaf-et-le-cpsti-en-soutien-des-professionnels-impactes",
@@ -9025,19 +9179,6 @@
       "publishedAt": "2026-10-30T09:30:04.930000+00:00",
       "discoveredAt": "2026-11-02T18:36:49.088947+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Enchères. Françaises rares et voitures de stars à Epoqu’auto 2026",
-      "url": "https://www.largus.fr/actualite-automobile/encheres-francaises-rares-et-voitures-de-stars-a-epoquauto-2026-40015488.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Osenat tiendra deux ventes aux enchères automobiles à Lyon les 7 et 8 novembre prochains dans le cadre du Salon Epoqu’auto 2026. D’une dépanneuse Citroën de 1930 à une Renault Mégane RS R26.R de 2008 en passant par la Peugeot 505 de Valéry Giscard d’Estaing, la sélection est variée.",
-      "publishedAt": "2026-10-30T09:27:00+00:00",
-      "discoveredAt": "2026-10-30T16:04:38.871312+00:00",
-      "topics": [
-        "Réparation"
-      ]
     },
     {
       "theme": "Cuisine",
@@ -15214,6 +15355,17 @@
     },
     {
       "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2024-10-27T14:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
       "title": "20 recettes de gâteaux Halloween terrifiants !",
       "url": "https://www.marmiton.org/recettes/album1391011/20-recettes-de-gateaux-halloween-terrifiants-0.html",
       "source": "Marmiton",
@@ -15259,23 +15411,8 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "theme": "Paie",
-      "source": "Agirc-Arrco",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "Manger Bouger",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
