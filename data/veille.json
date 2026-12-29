@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-29T13:49:43.356960+00:00",
+  "generated_at": "2026-12-29T21:29:24.788094+00:00",
   "items": [
+    {
+      "theme": "Paie",
+      "title": "Attestation France Travail : simplification des modalités de remise au salarié",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19205",
+      "source": "Service-Public Pro",
+      "sourceKind": "OFFICIEL",
+      "summary": "L'employeur n'aura plus à remettre au salarié l'attestation France Travail à compter du 1er juillet 2027",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-29T21:26:43.033484+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,12 +19,34 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-29T12:24:28+00:00",
+      "publishedAt": "2026-12-29T18:24:01+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
       ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Renault Laguna II (2000-2007). Il y a 25 ans, elle devenait la référence d’Euro NCAP... et maintenant ?",
+      "url": "https://www.largus.fr/actualite-automobile/renault-laguna-ii-2000-2007-il-y-a-25-ans-elle-devenait-la-reference-deuro-ncap-et-maintenant-40023858.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "En 2001, la Renault Laguna de 2e génération devint la première voiture à obtenir un score de 5 étoiles sur 5 aux crash-tests d’Euro NCAP. Vingt-cinq ans plus tard, les critères de notation ont tant évolué qu’il devient de plus en plus difficile d’y voir clair.",
+      "publishedAt": "2026-12-29T16:24:00+00:00",
+      "discoveredAt": "2026-12-29T21:28:41.346051+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Ferrari break, Fiat Panda de luxe, Range Rover coupé… les réalisations uniques du carrossier Niels van Roij",
+      "url": "https://www.largus.fr/actualite-automobile/ferrari-break-fiat-panda-de-luxe-range-rover-coupe-les-realisations-uniques-du-carrossier-niels-van-roij-40023797.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Le designer et carrossier néerlandais Niels van Roij propose des versions originales, uniques et très exclusives de véhicules parfois inattendus. D’une Ferrari 550 Maranello recarrossée en break à une Fiat Panda 4x4 restomod grand luxe en passant par un Range Rover trois portes, (re)découvrez ses créations.",
+      "publishedAt": "2026-12-29T14:17:00+00:00",
+      "discoveredAt": "2026-12-29T21:28:41.346225+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -192,6 +225,17 @@
       "topics": [
         "Cotisations"
       ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Barème de saisie sur rémunération 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/bareme-saisie-remuneration-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "149,17 € par mois et par personne à charge, c’est la majoration à appliquer à chaque seuil du barème de saisie sur rémunération en 2027. Comment déterminer la part saisissable du salaire net et le montant à verser au salarié ? Retrouvez les barèmes mensuel et annuel ainsi qu’un exemple de calcul pour un salaire net de 2 000 €.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T21:28:28.527328+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -1271,6 +1315,17 @@
       "topics": [
         "Desserts"
       ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2026-12-19T16:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
     },
     {
       "theme": "Auto",
@@ -9082,33 +9137,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Carburant. TotalEnergies plafonne le prix du diesel à 2,15 €/l dans ses stations Access dès le 31 octobre",
-      "url": "https://www.largus.fr/actualite-automobile/carburants-totalenergies-plafonne-le-prix-du-diesel-a-215-e-l-dans-ses-stations-access-des-le-31-octobre-40015712.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "TotalEnergies a décidé de ne pas attendre les bénéfices du déblocage stratégique de 10 millions de barils de gazole par le gouvernement pour abaisser les prix à la pompe. Dès le samedi 31 octobre, le diesel sera plafonné à 2,15 €/l dans ses 705 stations Access.",
-      "publishedAt": "2026-10-30T16:39:00+00:00",
-      "discoveredAt": "2026-10-30T20:57:21.209979+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "BMW M. Un million de sportives Motorsport sont sorties d’usine",
-      "url": "https://www.largus.fr/actualite-automobile/bmw-m-un-million-de-sportives-motorsport-sont-sorties-dusine-40015572.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "BMW Motorsport annonce avoir produit un million de véhicules depuis sa fondation en 1972 comme département sportif du constructeur. De la 3.0 CSL à la future iM3 électrique en passant par les M5, Z3 M et autre XM, cette division a élaboré une large gamme de sportives routières.",
-      "publishedAt": "2026-10-30T15:13:00+00:00",
-      "discoveredAt": "2026-10-30T16:04:38.870836+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Cuisine",
       "title": "Oubliez la pâte feuilletée : ce gâteau invisible aux pommes ultra-fondant est le dessert parfait et léger pour l'automne",
       "url": "https://www.750g.com/oubliez-la-pate-feuilletee-ce-gateau-invisible-aux-pommes-ultra-fondant-est-le-dessert-parfait-et-leger-pour-l-automne-a44812.htm",
@@ -15355,17 +15383,6 @@
     },
     {
       "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2024-10-27T14:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Cuisine",
       "title": "20 recettes de gâteaux Halloween terrifiants !",
       "url": "https://www.marmiton.org/recettes/album1391011/20-recettes-de-gateaux-halloween-terrifiants-0.html",
       "source": "Marmiton",
@@ -15409,6 +15426,11 @@
       "theme": "Paie",
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Paie",
+      "source": "Agirc-Arrco",
+      "error": "<urlopen error timed out>"
     },
     {
       "theme": "Auto",
