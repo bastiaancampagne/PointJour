@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:29:24.788094+00:00",
+  "generated_at": "2026-12-30T02:55:12.602015+00:00",
   "items": [
     {
       "theme": "Paie",
@@ -1315,17 +1315,6 @@
       "topics": [
         "Desserts"
       ]
-    },
-    {
-      "theme": "Cuisine",
-      "title": "sauces icon Sauces",
-      "url": "https://www.750g.com/recettes-sauces/",
-      "source": "750g",
-      "sourceKind": "RECETTES",
-      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
-      "publishedAt": "2026-12-19T16:00:00+00:00",
-      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
-      "topics": []
     },
     {
       "theme": "Auto",
@@ -12892,7 +12881,7 @@
     },
     {
       "theme": "Cuisine",
-      "title": "Nos recettes de Noël",
+      "title": "Les recettes de Noël",
       "url": "https://www.750g.com/evt/noel/",
       "source": "750g",
       "sourceKind": "RECETTES",
@@ -15383,6 +15372,17 @@
     },
     {
       "theme": "Cuisine",
+      "title": "sauces icon Sauces",
+      "url": "https://www.750g.com/recettes-sauces/",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Découvrez nos meilleures recettes de sauces à faire à la maison que ce soit des sauces à base de tomates comme la sauce bolognaise ou des sauces pour accompagner votre viande ou votre poisson.",
+      "publishedAt": "2024-10-27T14:00:00+00:00",
+      "discoveredAt": "2026-09-18T22:49:20.865081+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Cuisine",
       "title": "20 recettes de gâteaux Halloween terrifiants !",
       "url": "https://www.marmiton.org/recettes/album1391011/20-recettes-de-gateaux-halloween-terrifiants-0.html",
       "source": "Marmiton",
@@ -15435,6 +15435,16 @@
     {
       "theme": "Auto",
       "source": "ADEME",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "Manger Bouger",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
