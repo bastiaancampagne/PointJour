@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-31T08:07:29.579023+00:00",
+  "generated_at": "2026-12-31T16:37:20.427004+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Scoop BMW. La future Série 4 Coupé thermique révélée très en avance ?",
+      "url": "https://www.largus.fr/actualite-automobile/scoop-bmw-la-future-serie-4-coupe-thermique-revelee-tres-en-avance-40024096.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Des images de brevet déposées par BMW révèlent un coupé thermique qui pourrait être le concept d’une version Alpina de la future Série 4 (G52). Cette dernière cohabiterait avec une i4 électrique. Elle pourrait être lancée en 2029.",
+      "publishedAt": "2026-12-31T16:08:00+00:00",
+      "discoveredAt": "2026-12-31T16:36:39.696160+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -8,12 +21,61 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-31T07:24:25+00:00",
+      "publishedAt": "2026-12-31T15:24:07+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
       ]
+    },
+    {
+      "theme": "Auto",
+      "title": "GPL. Carburant indisponible dans de nombreuses stations TotalEnergies",
+      "url": "https://www.largus.fr/actualite-automobile/gpl-carburant-indisponible-dans-de-nombreuses-stations-totalenergies-40024075.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "TotalEnergies a suspendu la distribution de GPL dans 250 des 400 stations de son réseau français qui en proposent habituellement, à cause d’une hausse de cas de brûlures par le froid. Anticipez donc votre plein, et n’oubliez pas les précautions à prendre.",
+      "publishedAt": "2026-12-31T13:34:00+00:00",
+      "discoveredAt": "2026-12-31T16:36:39.696323+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "31 décembre 13h15 Les lois de finances et de financement de la sécurité sociale pour 2027 sont publiées, leurs volets RH et paye échappent à la censure Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/les-lois-de-finances-et-de-financement-de-la-securite-sociale-pour-2027-sont-publiees-leurs-volets-rh-et-paye-echappent-a-la-censure",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La barrière du Conseil constitutionnel ayant été franchie, les lois de finances (LF) et de financement de la sécurité sociale (LFSS)",
+      "publishedAt": "2026-12-31T12:15:00+00:00",
+      "discoveredAt": "2026-12-31T16:36:31.316734+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Auto",
+      "title": "Essai Jaecoo 5 Électrique (2027) : encore plus fort que la version hybride ?",
+      "url": "https://www.largus.fr/actualite-automobile/essai-jaecoo-5-electrique-2027-encore-plus-fort-que-la-version-hybride-40023681.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Portée par le succès du Jaecoo 5 hybride, la marque Omoda-Jaecoo récidive avec une version 100 % électrique de son SUV compact. Avec 400 km d’autonomie WLTP, un équipement pléthorique et un prix de 32 490 €, le Jaecoo s'intercale entre les français Citroën ë-C3 Aircross et Peugeot e-2008.",
+      "publishedAt": "2026-12-31T11:02:00+00:00",
+      "discoveredAt": "2026-12-31T16:36:39.696488+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "31 décembre 09h00 L’aide exceptionnelle à l'embauche d'apprentis est reconduite pour les contrats débutant en 2027 Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/l-aide-exceptionnelle-a-l-embauche-d-apprentis-est-reconduite-pour-les-contrats-debutant-en-2027",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Début mars 2026, l'aide exceptionnelle à l'embauche d'apprentis a été réactivée selon certaines nouvelles modalités pour les contrats",
+      "publishedAt": "2026-12-31T08:00:00+00:00",
+      "discoveredAt": "2026-12-31T16:36:33.069644+00:00",
+      "topics": []
     },
     {
       "theme": "Paie",
@@ -9005,19 +9067,6 @@
       "publishedAt": "2026-11-01T18:00:00+00:00",
       "discoveredAt": "2026-11-01T21:19:16.678122+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Essai Volkswagen Golf Hybrid 170 ch (2026) : VW réussit-il son retour au full hybride ?",
-      "url": "https://www.largus.fr/actualite-automobile/essai-volkswagen-golf-hybrid-170-ch-2026-vw-reussit-il-son-retour-a-lhybride-40014836.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Volkswagen retrouve enfin un moteur full hybride avec un système inédit sans boîte de vitesses. La marque promet des consommations plus basses pour la Golf et le T-Roc qui héritent de ce moteur affichant jusqu'à 170 ch. Réalité ou effet d’annonce ? Premier verdict avec l'essai de la Golf Hybrid 170.",
-      "publishedAt": "2026-11-01T11:00:00+00:00",
-      "discoveredAt": "2026-11-01T16:54:17.790172+00:00",
-      "topics": [
-        "Carburant"
-      ]
     },
     {
       "theme": "Cuisine",
