@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:05:03.063857+00:00",
+  "generated_at": "2027-01-01T21:01:05.187981+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,11 +8,24 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2027-01-01T12:23:54+00:00",
+      "publishedAt": "2027-01-01T18:23:48+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
         "Carburant"
+      ]
+    },
+    {
+      "theme": "Cuisine",
+      "title": "Pas envie de passer la soirée en cuisine ? Voici comment préparer des boulettes de viande moelleuses au four sans les dessécher !",
+      "url": "https://www.750g.com/pas-envie-de-passer-la-soiree-en-cuisine-voici-comment-preparer-des-boulettes-de-viande-moelleuses-au-four-sans-les-dessecher-a45058.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "Chouette, des boulettes ! Ce plat familial plait en général à tous… sauf quand les boulettes sont un peu sèches. Découvrez nos astuces pour avoir l'assurance de servir des boulettes hyper moelleuses et goûteuses.",
+      "publishedAt": "2027-01-01T17:00:00+00:00",
+      "discoveredAt": "2027-01-01T21:00:58.705649+00:00",
+      "topics": [
+        "Four"
       ]
     },
     {
@@ -8970,20 +8983,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Carburant. Vers une baisse des prix à la pompe de 0,18 €/l grâce à la libération de 10 millions de barils de gazole ?",
-      "url": "https://www.largus.fr/actualite-automobile/carburant-vers-une-baisse-des-prix-a-la-pompe-de-018-e-l-grace-a-la-liberation-de-10-millions-de-barils-de-gazole-40015940.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "La libération des barils de gazole issus des stocks stratégiques a débuté le 1er novembre. Cette action est censée faire baisser les prix à la pompe jusqu’à 0,18 €/l dans les prochains jours. Une réduction des tarifs qui s’annonce donc progressive mais qui pourrait bien ne concerner que les gros distributeurs.",
-      "publishedAt": "2026-11-02T17:05:00+00:00",
-      "discoveredAt": "2026-11-02T18:36:16.171672+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Cuisine",
       "title": "C'est l'un des étoilés les plus abordables de France : à Bordeaux, ce chef propose un menu complet à 28 €",
       "url": "https://www.750g.com/c-est-l-un-des-etoiles-les-plus-abordables-de-france-a-bordeaux-ce-chef-propose-un-menu-complet-a-28-a44834.htm",
@@ -8992,41 +8991,6 @@
       "summary": "On s'est tous déjà imaginés manger dans un restaurant étoilé. Mais le porte-monnaie ne suit pas forcément. Mais ça, c'était avant ! Car figurez-vous que manger dans un restaurant étoilé sans exploser son budget, c'est possible. À Bordeaux, le chef A1",
       "publishedAt": "2026-11-02T17:00:00+00:00",
       "discoveredAt": "2026-11-02T18:36:28.521463+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Voiture de l’Année 2027. Voici la liste des 7 modèles finalistes, tous électriques",
-      "url": "https://www.largus.fr/actualite-automobile/voiture-de-lannee-2027-voici-la-liste-des-7-modeles-finalistes-tous-electriques-40015771.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Pour la première fois, la phase finale de l’élection de la Voiture européenne de l’année ne mettra en concurrence que des électriques. En effet, du BMW iX3 au Volvo EX60 en passant par la Renault Twingo E-Tech et la VW ID. Polo, aucune thermique ne figure dans la liste des 7 finalistes de cette édition 2027.",
-      "publishedAt": "2026-11-02T16:43:00+00:00",
-      "discoveredAt": "2026-11-02T18:36:16.171777+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Immatriculation. Les données de près de 14 millions de plaques volées lors d’une cyberattaque",
-      "url": "https://www.largus.fr/actualite-automobile/immatriculation-les-donnees-de-pres-de-14-millions-de-plaques-volees-lors-dune-cyberattaque-40015798.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Un hacker serait récemment parvenu à dérober les données de près de 14 millions de plaques d’immatriculation auprès d’une plate-forme de réservation en ligne de contrôles techniques. Le point sur la situation, les arnaques qui risquent d’en découler et sur les moyens de s’en prémunir.",
-      "publishedAt": "2026-11-02T15:07:00+00:00",
-      "discoveredAt": "2026-11-02T18:36:16.171944+00:00",
-      "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Avis d’éligibilité de la FFVE. Un nouveau service pour protéger les collectionneurs de véhicules anciens",
-      "url": "https://www.largus.fr/actualite-automobile/avis-deligibilite-de-la-ffve-un-nouveau-service-pour-proteger-les-collectionneurs-de-vehicules-anciens-40015802.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "La FFVE (Fédération Française des Véhicules d'Epoque) lance un nouveau dispositif destiné à protéger les passionnés d’automobiles anciennes : l’Avis d’éligibilité pour l’obtention de l’attestation de la FFVE. Ce service permet de confirmer la validité administrative et technique de tout projet de restauration avant de débuter les travaux.",
-      "publishedAt": "2026-11-02T14:44:00+00:00",
-      "discoveredAt": "2026-11-02T18:36:16.172038+00:00",
       "topics": []
     },
     {
@@ -15667,6 +15631,11 @@
     {
       "theme": "Auto",
       "source": "ADEME",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "theme": "Cuisine",
+      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
