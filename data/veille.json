@@ -1,6 +1,81 @@
 {
-  "generated_at": "2027-01-01T03:57:20.687118+00:00",
+  "generated_at": "2027-01-01T13:05:03.063857+00:00",
   "items": [
+    {
+      "theme": "Auto",
+      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
+      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
+      "source": "Que Choisir",
+      "sourceKind": "PRESSE",
+      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
+      "publishedAt": "2027-01-01T12:23:54+00:00",
+      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
+      "topics": [
+        "Achat",
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Auto",
+      "title": "Stage de pilotage : j’ai (ré)appris le Nürburgring en Porsche 911 Turbo S",
+      "url": "https://www.largus.fr/actualite-automobile/stage-de-pilotage-jai-reappris-le-nurburgring-en-porsche-911-turbo-s-40023633.html",
+      "source": "L’Argus",
+      "sourceKind": "PRESSE AUTO",
+      "summary": "Moyennant 3 399 €, le média allemand Sport Auto organise des stages de perfectionnement de deux jours sur l'impitoyable boucle Nord du Nürburgring. Nous y avons participé en Porsche 911, et pas la moindre : une Turbo S hybride de 711 ch ! Récit.",
+      "publishedAt": "2027-01-01T10:57:00+00:00",
+      "discoveredAt": "2027-01-01T13:04:16.569029+00:00",
+      "topics": [
+        "Carburant"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "Le barème des saisies sur salaire est revalorisé au 1er janvier 2027",
+      "url": "https://www.legisocial.fr/actualites-sociales/8313-bareme-saisies-salaire-revalorise-1er-janvier-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le nouveau barème des saisies et cessions des rémunérations applicable au 1er janvier 2027 est paru au Journal officiel du 24 décembre. Quels sont les nouveaux seuils à prendre en compte en paie ?",
+      "publishedAt": "2027-01-01T05:00:00+00:00",
+      "discoveredAt": "2027-01-01T13:04:04.196333+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Comment gérer les heures de délégation des membres du CSE pendant les congés payés ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/3425-heures-delegation-membres-cse-conges-payes.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les membres du CSE peuvent prendre des heures de délégation durant leurs congés payés. Ces heures doivent leur être rémunérées mais ne peuvent pas être cumulées avec l’indemnité de congés payés.",
+      "publishedAt": "2027-01-01T05:00:00+00:00",
+      "discoveredAt": "2027-01-01T13:04:04.196484+00:00",
+      "topics": [
+        "Congés"
+      ]
+    },
+    {
+      "theme": "Paie",
+      "title": "L'attestation d'assurance chômage ne sera plus délivrée par l'employeur à partir du 1er juillet 2027",
+      "url": "https://www.legisocial.fr/actualites-sociales/8301-attestation-assurance-chomage-ne-delivree-employeur-partir-1er-juillet-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Renommée en « document d'assurance chômage », l'attestation d'assurance chômage sera délivrée par France Travail à partir du 1er juillet 2027 et non plus par l'employeur.",
+      "publishedAt": "2027-01-01T05:00:00+00:00",
+      "discoveredAt": "2027-01-01T13:04:04.196608+00:00",
+      "topics": []
+    },
+    {
+      "theme": "Paie",
+      "title": "Solde de tout compte remis trop tôt : un licenciement sans cause réelle et sérieuse",
+      "url": "https://www.legisocial.fr/jurisprudences-sociales/1717-solde-compte-remis-tot-licenciement-cause-reelle-serieuse.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans un arrêt du 16 décembre 2026, la Cour de cassation rappelle que la remise des documents de fin de contrat avant l’envoi de la lettre de licenciement constitue un licenciement sans cause réelle et sérieuse. Une vigilance particulière s’impose donc lors du traitement des sorties en paie.",
+      "publishedAt": "2027-01-01T05:00:00+00:00",
+      "discoveredAt": "2027-01-01T13:04:04.196750+00:00",
+      "topics": [
+        "Ruptures"
+      ]
+    },
     {
       "theme": "Cuisine",
       "title": "Voir les autres ingrédients du mois",
@@ -11,20 +86,6 @@
       "publishedAt": null,
       "discoveredAt": "2027-01-01T03:57:08.721794+00:00",
       "topics": []
-    },
-    {
-      "theme": "Auto",
-      "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
-      "url": "https://www.quechoisir.org/carte-interactive-prix-carburants-n99140/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2026-12-31T18:24:00+00:00",
-      "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
-      "topics": [
-        "Achat",
-        "Carburant"
-      ]
     },
     {
       "theme": "Auto",
@@ -8992,19 +9053,6 @@
       "discoveredAt": "2026-11-03T09:47:29.012771+00:00",
       "topics": [
         "Cotisations"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Volkswagen ID. Golf (2030). Développement suspendu pour la future compacte électrique",
-      "url": "https://www.largus.fr/actualite-automobile/volkswagen-id-golf-2030-developpement-suspendu-pour-la-future-compacte-electrique-40015749.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Volkswagen met en pause le développement de la Golf 9 électrique, nommée ID. Golf, en raison de ses difficultés financières. Le SUV électrique ID. Roc la précédera pour inaugurer la plate-forme SSP. La compacte n’est plus attendue avant 2030... au plus tôt.",
-      "publishedAt": "2026-11-02T11:54:00+00:00",
-      "discoveredAt": "2026-11-02T18:36:16.172136+00:00",
-      "topics": [
-        "Carburant"
       ]
     },
     {
