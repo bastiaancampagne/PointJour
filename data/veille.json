@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-31T22:49:41.824465+00:00",
+  "generated_at": "2027-01-01T03:57:20.687118+00:00",
   "items": [
+    {
+      "theme": "Cuisine",
+      "title": "Voir les autres ingrédients du mois",
+      "url": "https://www.750g.com/ingredients/janvier.htm",
+      "source": "750g",
+      "sourceKind": "RECETTES",
+      "summary": "A chaque saison ses produits : tous les ingrédients du mois de janvier",
+      "publishedAt": null,
+      "discoveredAt": "2027-01-01T03:57:08.721794+00:00",
+      "topics": []
+    },
     {
       "theme": "Auto",
       "title": "Carte interactive - Carte gratuite du prix des carburants - Trouvez le carburant le moins cher près de chez vous",
@@ -43,7 +54,7 @@
     },
     {
       "theme": "Paie",
-      "title": "31 décembre 13h15 Les lois de finances et de financement de la sécurité sociale pour 2027 sont publiées, leurs volets RH et paye échappent à la censure Social Paye Journal officiel",
+      "title": "31 décembre 2026 13h15 Les lois de finances et de financement de la sécurité sociale pour 2027 sont publiées, leurs volets RH et paye échappent à la censure Social Paye Journal officiel",
       "url": "https://www.revue-fiduciaire.com/actualite/article/les-lois-de-finances-et-de-financement-de-la-securite-sociale-pour-2027-sont-publiees-leurs-volets-rh-et-paye-echappent-a-la-censure",
       "source": "RF Paye",
       "sourceKind": "EXPERT PAIE",
@@ -68,7 +79,7 @@
     },
     {
       "theme": "Paie",
-      "title": "31 décembre 09h00 L’aide exceptionnelle à l'embauche d'apprentis est reconduite pour les contrats débutant en 2027 Social Paye Journal officiel",
+      "title": "31 décembre 2026 09h00 L’aide exceptionnelle à l'embauche d'apprentis est reconduite pour les contrats débutant en 2027 Social Paye Journal officiel",
       "url": "https://www.revue-fiduciaire.com/actualite/article/l-aide-exceptionnelle-a-l-embauche-d-apprentis-est-reconduite-pour-les-contrats-debutant-en-2027",
       "source": "RF Paye",
       "sourceKind": "EXPERT PAIE",
@@ -9042,19 +9053,6 @@
       "discoveredAt": "2026-11-02T07:49:44.984683+00:00",
       "topics": [
         "IJSS"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Actualité - Volkswagen Golf Hybride - Premières impressions",
-      "url": "https://www.quechoisir.org/actualite-volkswagen-golf-hybride-premieres-impressions-n179178/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "La Golf revient avec une nouvelle motorisation full hybrid intéressante à conduire malgré un défaut de bruit à haut régime. Elle permet de réduire le malus écologique appliqué à la compacte qui conserve un bel agrément sur route.",
-      "publishedAt": "2026-11-02T02:00:00+00:00",
-      "discoveredAt": "2026-11-02T07:50:02.637360+00:00",
-      "topics": [
-        "Carburant"
       ]
     },
     {
