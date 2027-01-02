@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:09:03.895861+00:00",
+  "generated_at": "2027-01-02T09:28:18.250563+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8,7 +8,7 @@
       "source": "Que Choisir",
       "sourceKind": "PRESSE",
       "summary": "Où faire son plein de carburant ? Que Choisir vous livre les tarifs à jour des carburants et les écarts par rapport au prix moyen de votre département. Grâce à notre carte interactive, comparez en quelques clics les stations-services proches de chez vous et faites le plein d'économies !",
-      "publishedAt": "2027-01-01T18:23:48+00:00",
+      "publishedAt": "2027-01-02T07:24:22+00:00",
       "discoveredAt": "2026-09-18T22:48:52.838071+00:00",
       "topics": [
         "Achat",
@@ -8774,19 +8774,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Rappel Volkswagen/Cupra. Problème de batterie haute tension sur les véhicules électriques",
-      "url": "https://www.largus.fr/actualite-automobile/rappel-volkswagen-cupra-probleme-de-batterie-haute-tension-sur-les-vehicules-electriques-30046319.html",
-      "source": "L’Argus",
-      "sourceKind": "PRESSE AUTO",
-      "summary": "Le groupe Volkswagen rappelle près de 100 000 véhicules électriques en Europe en raison d’un problème de batterie haute tension. Toute la gamme Volkswagen ID. est concernée, ainsi que la Cupra Born. En France, quelques milliers de véhicules produits entre février 2022 et juin 2025 sont touchés.",
-      "publishedAt": "2026-11-03T08:55:00+00:00",
-      "discoveredAt": "2026-11-03T09:48:52.137964+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Paie",
       "title": "3 novembre 09h00 Maladie professionnelle « hors tableaux » : l'employeur peut désormais contester le taux d'incapacité « prévisible » ayant justifié la saisine du CRRMP Social Paye Jurisprudence",
       "url": "https://www.revue-fiduciaire.com/actualite/article/maladie-professionnelle-hors-tableaux-l-employeur-peut-desormais-contester-le-taux-d-incapacite-previsible-ayant-justifie-la-saisine-du-crrmp",
@@ -8954,19 +8941,6 @@
       "discoveredAt": "2026-11-03T17:58:25.912293+00:00",
       "topics": [
         "Cotisations"
-      ]
-    },
-    {
-      "theme": "Auto",
-      "title": "Comparatif - Lave-vaisselle",
-      "url": "https://www.quechoisir.org/comparatif-lave-vaisselle-n41/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "Plus de la moitié des ménages sont équipés d’un lave-vaisselle. Qu’ils soient en pose libre, encastrables ou semi-encastrables, il existe une multitude de modèles et il peut être difficile de s’y retrouver. Pour vous aider dans votre choix, nos experts ont testé en laboratoire des appareils de marques telles que Bosch, Brandt, Siemens ou encore Miele et Whirlpool selon des critères précis. Nombre de couverts, efficacité de nettoyage, de rinçage et de séchage, consommation électrique et d’eau, niveau sonore ou commodité d’emploi font ainsi partie des éléments pris en compte par nos experts.",
-      "publishedAt": "2026-11-03T04:00:00+00:00",
-      "discoveredAt": "2026-11-03T17:58:50.592714+00:00",
-      "topics": [
-        "Carburant"
       ]
     },
     {
