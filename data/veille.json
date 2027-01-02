@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:01:05.187981+00:00",
+  "generated_at": "2027-01-02T02:09:03.895861+00:00",
   "items": [
     {
       "theme": "Auto",
@@ -8970,19 +8970,6 @@
       ]
     },
     {
-      "theme": "Auto",
-      "title": "Actualité - Crevettes d’élevage : des pratiques cruelles, des engagements inégaux",
-      "url": "https://www.quechoisir.org/actualite-crevettes-d-elevage-des-pratiques-cruelles-des-engagements-inegaux-n179190/",
-      "source": "Que Choisir",
-      "sourceKind": "PRESSE",
-      "summary": "​​​​​​Retrait des globes oculaires des femelles reproductrices, abattage sans étourdissement électrique préalable… L’ONG ICAW alerte sur les conditions d’élevage des crevettes et distribue bons et mauvais points, selon le niveau d’engagement des distributeurs à ce sujet.",
-      "publishedAt": "2026-11-03T02:00:00+00:00",
-      "discoveredAt": "2026-11-03T09:48:53.166364+00:00",
-      "topics": [
-        "Carburant"
-      ]
-    },
-    {
       "theme": "Cuisine",
       "title": "C'est l'un des étoilés les plus abordables de France : à Bordeaux, ce chef propose un menu complet à 28 €",
       "url": "https://www.750g.com/c-est-l-un-des-etoiles-les-plus-abordables-de-france-a-bordeaux-ce-chef-propose-un-menu-complet-a-28-a44834.htm",
@@ -15631,11 +15618,6 @@
     {
       "theme": "Auto",
       "source": "ADEME",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "theme": "Cuisine",
-      "source": "CuisineAZ",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
